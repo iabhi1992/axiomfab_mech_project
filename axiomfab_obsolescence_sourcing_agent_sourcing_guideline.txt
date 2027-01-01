@@ -1,0 +1,96 @@
+AXIOMFAB SYSTEMS
+ALTERNATE SOURCING GUIDELINE
+
+Document No.   : GDL-SC-034
+Revision       : Q2-2024
+Effective Date : 01 April 2024
+Owner          : Strategic Sourcing
+Applies To     : Component Engineering, Strategic Sourcing, Supplier Quality
+Review Cycle   : Quarterly
+Read With      : POL-SC-021 Obsolescence Management Policy
+
+
+1. PURPOSE
+
+1.1 This guideline explains how an alternate part is identified, checked and compared with the part it would replace.
+1.2 It applies to every substitution proposed for a part that is NRND, EOL, LTB or Obsolete.
+
+
+2. FORM, FIT AND FUNCTION
+
+2.1 Form means the physical characteristics of the part: package, shape, dimensions and mass.
+2.2 Fit means the ability of the part to connect to or be installed in the next higher assembly without changing that assembly.
+2.3 Function means the ability of the part to perform the same task within the same electrical, mechanical, thermal and chemical limits.
+2.4 Component Engineering records form-fit-function candidates by giving them the same alternate group ID in the component master. Parts with no group ID have no reviewed candidates.
+2.5 Sharing a group ID makes a part a candidate. It does not make the part acceptable. Section 3 must still be applied.
+2.6 A candidate must never be proposed from general knowledge, a web search or a similar description. If it is not in the component master, it is not a candidate.
+
+
+3. ACCEPTANCE CHECKS
+
+3.1 A candidate is an acceptable alternate only when all of the following are true:
+    (a) it has the same alternate group ID as the original part;
+    (b) its lifecycle status is Active;
+    (c) its manufacturer is Approved in Section 4, or is Conditional and the stated condition is met;
+    (d) it is recorded as RoHS compliant;
+    (e) its package matches the original, where both packages are recorded;
+    (f) its unit cost and lead time are recorded.
+3.2 If a check fails because a value is blank, the candidate is treated as not acceptable until the value is supplied. The missing field must be named in the recommendation.
+3.3 Cost does not decide whether a candidate is acceptable. Cost decides whether the case is escalated, as set out in POL-SC-021 Section 5.
+
+
+4. APPROVED VENDOR LIST (AVL)
+
+    Manufacturer         Also recorded as    AVL status
+    Texas Instruments    TI                  Approved
+    Analog Devices       ADI                 Approved
+    Murata               -                   Approved
+    TDK                  -                   Approved
+    Vishay               -                   Approved
+    Omron                -                   Approved
+    Parker               -                   Approved
+    Swagelok             -                   Approved
+    Festo                -                   Approved
+    Bosch                -                   Conditional
+    Generic              -                   Not approved
+    Unknown or blank     -                   Not approved
+
+4.1 Bosch parts may replace Standard and Cosmetic parts only. They may not replace a Critical or Safety-Critical part until the supplier audit is closed.
+4.2 A manufacturer that does not appear in this list is Not approved.
+4.3 Only Supplier Quality may change an AVL status.
+
+
+5. COST COMPARISON
+
+5.1 All comparisons are made in INR at the council's quarterly planning rates. For Q2-2024 the rates are 1 USD = INR 83.50 and 1 EUR = INR 90.00.
+5.2 When the cost value itself carries a currency symbol or code, that symbol or code decides the currency, even if the currency column says something else. When neither gives a currency, treat the cost as INR.
+5.3 One lakh is 100,000. A cost written as 1.25 lakh is INR 125,000.
+5.4 Unit-cost delta in percent = (candidate cost - original cost) / original cost x 100.
+5.5 Annualized cost impact = (candidate cost - original cost) x annual usage of the original part.
+5.6 A zero or negative unit cost is a data error and is treated as missing.
+
+
+6. LEAD-TIME COMPARISON
+
+6.1 Lead times are compared in whole weeks. Convert days to weeks by dividing by 7 and rounding up.
+6.2 When a supplier quotes a range, use the longest value and note that it came from a range.
+6.3 A lead time given as a number with no unit is in weeks.
+6.4 Lead-time delta in weeks = candidate lead time - original lead time. A positive value means the candidate takes longer.
+6.5 When the candidate takes more than 8 weeks longer than the original, the recommendation must include a bridging-stock note.
+6.6 The lead time shown for an Obsolete part is historical. It may be reported, but it must not be used to claim that the part can still be supplied.
+
+
+7. DOCUMENTING A RECOMMENDATION
+
+7.1 A substitution recommendation must state the original and candidate part numbers, the result of each check in Section 3.1, the cost and lead-time deltas, and the annualized cost impact.
+7.2 Every candidate that was considered must be listed. Give the reason for each rejection.
+7.3 Each policy statement must cite its document number and section, for example POL-SC-021 Section 4.
+7.4 First article inspection is required before an approved substitute is fitted to a shipping tool. Safety-Critical substitutes also need a requalification test on the affected platform.
+
+
+8. REVISION HISTORY
+
+    Q1-2024   Bosch moved from Approved to Conditional.
+    Q2-2024   Planning exchange rates updated. Bridging-stock note (6.5) added.
+
+End of GDL-SC-034
