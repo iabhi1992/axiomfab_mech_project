@@ -1,0 +1,36 @@
+AXIOMFAB SYSTEMS — OBSOLESCENCE MANAGEMENT POLICY
+Document: POL-OBS-003 | Revision: Q2-2024 | Owner: Component Engineering
+
+1. PURPOSE AND SCOPE
+1.1 This policy governs the handling of end-of-life (EOL) and obsolete components
+    used on AxiomFab equipment BOMs.
+
+2. TRIGGERS
+2.1 An EOL notice (PDN/PCN) from a supplier, a Supplier EOL reason code, or a
+    detected last-order date triggers this policy.
+
+3. LAST-TIME-BUY (LTB)
+3.1 On receipt of an EOL notice, Component Engineering shall calculate a
+    last-time-buy quantity to cover forecast demand plus service demand for a
+    minimum of 5 years, unless a qualified substitute is already approved.
+3.2 The LTB quantity requires finance approval when it exceeds the cost threshold
+    defined by the CCB.
+3.3 LTB stock is held as controlled inventory and drawn down only against released
+    demand.
+
+4. SUBSTITUTION AND REDESIGN
+4.1 A form-fit-function (FFF) equivalent substitute is preferred over an LTB when
+    one is qualified per the Alternate Sourcing Guideline.
+4.2 If no FFF substitute exists, a Design Change is raised to redesign the affected
+    assembly before LTB stock is exhausted.
+
+5. RISK CLASSIFICATION
+5.1 Single-sourced obsolete components on a critical module are classified High risk
+    and reviewed monthly until resolved.
+5.2 Components with a qualified substitute are classified Low risk.
+
+6. DISPOSITION OF EXISTING STOCK
+6.1 Existing stock of an obsolete part is dispositioned Use-As-Is until depleted,
+    provided it still meets the released specification.
+6.2 Non-conforming obsolete stock follows the disposition rules in SOP-ENG-014
+    Section 4.

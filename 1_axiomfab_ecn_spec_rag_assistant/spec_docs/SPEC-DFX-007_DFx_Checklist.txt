@@ -1,0 +1,41 @@
+AXIOMFAB SYSTEMS — DESIGN-FOR-X (DFx) SIGN-OFF CHECKLIST
+Document: SPEC-DFX-007 | Revision: Q2-2024 | Owner: NPI Engineering
+
+1. PURPOSE
+1.1 This checklist defines the Design-for-X items that must be signed off before a
+    virtual design review (VR) gate is passed for any new or changed module.
+
+2. VIRTUAL REVIEW ENTRY CRITERIA
+2.1 A DFx checklist is mandatory for every Design Change entering a VR gate.
+2.2 Each item is signed off by its named owner; unsigned items block the gate.
+
+3. DESIGN FOR MANUFACTURABILITY (DFM)
+3.1 All machined features are within standard shop tolerance capability.
+3.2 No feature requires a non-standard or single-source process without an approved
+    alternate-sourcing plan.
+3.3 Fastener callouts use the approved-fastener list; the vacuum chamber
+    sub-assembly permits only A4-70 stainless or better fasteners.
+
+4. DESIGN FOR ASSEMBLY (DFA)
+4.1 Assembly sequence is documented and free of blind or tool-inaccessible joints.
+4.2 Torque specs are defined for all threaded joints and captured on the work
+    instruction.
+
+5. DESIGN FOR TEST (DFT)
+5.1 Each electrical sub-assembly exposes test points for in-circuit verification.
+5.2 The RF-match module defines a calibration and verification procedure before
+    integration.
+
+6. DESIGN FOR SERVICEABILITY (DFS)
+6.1 Field-replaceable units (FRUs) are identified and removable without full tool
+    teardown.
+6.2 Mean-time-to-repair (MTTR) target is stated and reviewed.
+
+7. DESIGN FOR RELIABILITY (DFR)
+7.1 Critical components carry a documented derating and expected life.
+7.2 Any single point of failure is identified and either mitigated or accepted by
+    the CCB with rationale.
+
+8. SIGN-OFF
+8.1 The VR gate is passed only when every applicable item in Sections 3-7 is signed
+    off by its owner and recorded against the ECN.

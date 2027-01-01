@@ -4,11 +4,20 @@ A five-part project series set at **AxiomFab Systems**, a manufacturer of semico
 
 | Part | Folder | Topic | Status |
 |---|---|---|---|
-| 1 | `1_axiomfab_ecn_spec_rag_assistant/` | ECN & specification RAG assistant | Coming soon |
+| 1 | [`1_axiomfab_ecn_spec_rag_assistant/`](1_axiomfab_ecn_spec_rag_assistant/) | Engineering change & manufacturing spec RAG assistant | Available |
 | 2 | [`2_axiomfab_obsolescence_sourcing_agent/`](2_axiomfab_obsolescence_sourcing_agent/) | Obsolescence & alternate-sourcing agent (RAG + tool-calling agent + guardrails) | Available |
 | 3 | [`3_axiomfab_ecr_triage_multiagent/`](3_axiomfab_ecr_triage_multiagent/) | ECR triage & impact-assessment multi-agent system | Available |
 | 4 | [`4_axiomfab_design_review_graphrag/`](4_axiomfab_design_review_graphrag/) | NPI virtual design-review copilot (GraphRAG + drawings) | Available |
 | 5 | [`5_axiomfab_llmops_production_capstone/`](5_axiomfab_llmops_production_capstone/) | Production LLMOps for the engineering assistant (capstone) | Available |
+
+## Part 1: Engineering Change & Manufacturing Spec RAG Assistant
+
+| File | Contents |
+|---|---|
+| `main_axiomfab_ecn_spec_rag_assistant.ipynb` | Project notebook |
+| `axiomfab_ecn_register_raw.csv` | Simulated ECN / ECR register (raw) |
+| `spec_docs/` | Four spec documents for RAG: SOP-ENG-014, SPEC-DFX-007, POL-OBS-003, GDL-SRC-011 |
+| `Data_Gen/ECN_ECR_register_data_gen.ipynb` | Notebook that generated the register and spec documents |
 
 ## Part 2: Obsolescence & Alternate-Sourcing Agent
 

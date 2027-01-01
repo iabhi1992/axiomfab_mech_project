@@ -1,0 +1,59 @@
+AXIOMFAB SYSTEMS — ENGINEERING CHANGE (ECR/ECN) PROCESS SOP
+Document: SOP-ENG-014 | Revision: Q2-2024 | Owner: Change Control Board (CCB)
+
+1. PURPOSE AND SCOPE
+1.1 This SOP defines how engineering changes are raised, reviewed, dispositioned,
+    and released for semiconductor equipment product structures.
+1.2 It applies to all released part numbers, assemblies, and controlled documents
+    carried on any AxiomFab tool platform Bill of Materials (BOM).
+1.3 It does not cover software-only releases, which follow SOP-SW-021.
+
+2. CHANGE CLASSIFICATION
+2.1 Design Change: any change to form, fit, or function of a released part or
+    assembly. Requires full CCB review and updated drawings.
+2.2 Doc Only: correction to a document (typo, clarification, format) with no
+    impact to form, fit, or function. May be approved by the MEA without full CCB.
+2.3 Deviation: a temporary, time-boxed departure from the released configuration.
+    Maximum validity is 90 days or 50 units, whichever comes first (see 6.4).
+2.4 Supplier Change: a change originating from a supplier (process, site, or
+    sub-tier). Requires re-qualification per the Alternate Sourcing Guideline.
+
+3. ROLES AND RESPONSIBILITIES
+3.1 Requestor: raises the ECR, states the problem, proposed change, and reason code.
+3.2 Manufacturing Engineering Approver (MEA): assesses producibility and line impact.
+3.3 Change Control Board (CCB): the sole authority that approves and releases a
+    Design Change. No automated system may approve a change.
+3.4 Quality: mandatory reviewer for any change with a Scrap or Rework disposition,
+    or any change carrying a Safety reason code.
+
+4. DISPOSITION DEFINITIONS
+4.1 Use-As-Is (UAI): existing material is acceptable without modification; requires
+    engineering justification recorded in the ECN.
+4.2 Rework: material is brought to the new configuration by a defined rework
+    instruction. Requires Quality sign-off (see 3.4).
+4.3 Scrap: material cannot be used and is dispositioned for disposal. Requires
+    Quality sign-off and cost-impact capture.
+4.4 Return to Vendor (RTV): non-conforming supplier material is returned under an
+    RMA. Requires a linked supplier corrective action.
+
+5. DOCUMENTATION REQUIRED BEFORE RELEASE
+5.1 A Design Change shall not be released to production until ALL of the following
+    are complete: (a) updated drawing/model at the new revision, (b) redlined BOM,
+    (c) CCB approval record, (d) effectivity/cut-in defined, and (e) disposition of
+    affected in-process and field material.
+5.2 A Doc Only change requires only the updated document and MEA approval.
+5.3 All approvals must be captured in the PLM with a traceable approver identity.
+
+6. EFFECTIVITY AND CUT-IN RULES
+6.1 Effectivity date must be on or after the ECR raise date. A record failing this
+    rule is a data error and must be corrected before release.
+6.2 Cut-in is defined by serial number or date, whichever the platform BOM uses.
+6.3 Old-revision material already in the field is governed by the disposition in
+    Section 4 and, if applicable, a field-service bulletin.
+6.4 A Deviation automatically expires at 90 days or 50 units and cannot be renewed
+    more than once without a permanent Design Change.
+
+7. AUDITABILITY
+7.1 Every released change must cite its ECN number and the SOP section used to
+    justify the disposition.
+7.2 The CCB may request the full change history for any part during audit.

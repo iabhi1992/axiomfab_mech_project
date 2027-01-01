@@ -1,0 +1,33 @@
+AXIOMFAB SYSTEMS — ALTERNATE SOURCING GUIDELINE
+Document: GDL-SRC-011 | Revision: Q2-2024 | Owner: Supplier Quality Engineering
+
+1. PURPOSE
+1.1 This guideline defines how an alternate vendor or alternate part is qualified as
+    equivalent to a released source.
+
+2. APPROVED VENDOR LIST (AVL)
+2.1 Only vendors on the AVL may supply production material.
+2.2 Adding a vendor to the AVL requires a Supplier Change ECN and a passed
+    qualification per Section 4.
+
+3. FORM-FIT-FUNCTION (FFF) EQUIVALENCE
+3.1 An alternate part is FFF-equivalent only if it matches the released part on:
+    (a) physical interface and mounting (form), (b) envelope and mating dimensions
+    (fit), and (c) electrical/mechanical performance across the full spec (function).
+3.2 Any deviation on form, fit, or function disqualifies the part as a drop-in and
+    requires a Design Change.
+
+4. QUALIFICATION REQUIREMENTS
+4.1 First-article inspection (FAI) is mandatory for every alternate part.
+4.2 Critical modules additionally require a reliability/life test and, for the
+    RF-match and ESC/Chuck modules, an on-tool verification run.
+4.3 Qualification results are recorded and linked to the Supplier Change ECN.
+
+5. DUAL SOURCING
+5.1 Critical single-sourced parts should be dual-sourced where a qualified FFF
+    equivalent exists.
+5.2 Both sources must be maintained on the AVL and periodically re-verified.
+
+6. TRACEABILITY
+6.1 Each qualified alternate cites the originating Supplier Change ECN and the FAI
+    record number.
