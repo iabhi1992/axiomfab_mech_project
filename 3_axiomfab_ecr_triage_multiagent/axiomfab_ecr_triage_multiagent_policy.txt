@@ -1,0 +1,133 @@
+AXIOMFAB SYSTEMS
+CHANGE COMPLIANCE AND IMPACT ASSESSMENT POLICY
+
+Document No.   : POL-QMS-009
+Revision       : Q2-2024
+Effective Date : 01 April 2024
+Owner          : Quality
+Applies To     : All Engineering Change Requests (ECRs) submitted to the Change Control Board (CCB)
+Review Cycle   : Quarterly
+Read With      : STD-ENG-030 DFx Virtual Review Standard
+
+
+1. ROHS AND REACH SUBSTANCE RULES
+
+1.1 AxiomFab applies the limits below to every purchased and manufactured part, whether or not the finished tool falls within the scope of the regulation.
+1.2 Maximum concentration, by weight, in each homogeneous material:
+
+    Substance                                  Limit
+    Cadmium                                    0.01 percent
+    Lead                                       0.1 percent
+    Mercury                                    0.1 percent
+    Hexavalent chromium                        0.1 percent
+    PBB and PBDE (including decaBDE)           0.1 percent each
+    DEHP, BBP, DBP and DIBP                    0.1 percent each
+
+1.3 A value above the limit is a compliance breach. Cost, schedule or urgency cannot offset a breach.
+1.4 A RoHS exemption is accepted only if the material declaration names the exemption and it is still in force. If the ECR names no exemption, assume that none applies.
+1.5 A REACH substance of very high concern present above 0.1 percent by weight of an article must be reported to Quality, so that customers can be informed.
+1.6 A change of supplier, material, plating or coating needs a current material declaration. If none is mentioned, the disposition must carry a condition to obtain one.
+
+
+2. SAFETY CLASSIFICATION AND RE-QUALIFICATION
+
+2.1 Part criticality is recorded in the BOM as Safety-Critical, Critical, Standard or Cosmetic. If the records for a part differ, the most severe value applies.
+2.2 A change is safety-related when any of the following is true:
+    (a) an affected part is Safety-Critical;
+    (b) the safety flag on the ECR is Yes;
+    (c) the change category is Safety;
+    (d) the description mentions an interlock, a guard, a lockout or an injury risk.
+2.3 Re-qualification is required for any change to a Safety-Critical part, except a true documentation change. It is also required for a change of supplier, design or material on a Critical part.
+2.4 A change that removes, bypasses or weakens a safety interlock without equivalent protection must not be endorsed.
+
+
+3. SPECIFICATION CONFORMANCE AND TRACEABILITY
+
+3.1 Every affected part must exist in the BOM. A part number that cannot be found is reported, and no finding may be written about it.
+3.2 The first lot from a new supplier, or under a deviation, needs a certificate of conformance and lot traceability. If either is missing, it becomes a condition of the disposition.
+3.3 A deviation covers the named lot only. It does not change the drawing.
+3.4 Each compliance or DFx statement must cite its document number and section, for example POL-QMS-009 Section 1.2.
+
+
+4. INTAKE RULES AND REQUIRED DIMENSIONS
+
+4.1 The change categories are Design Change, Doc Only, Deviation, Supplier Change, Cost Reduction, Obsolescence and Safety.
+4.2 The urgency levels are Routine, Expedite and Emergency. Requests coded P1 are Emergency, P2 are Expedite and P3 are Routine.
+4.3 Assessment dimensions required by category:
+
+    Category               BOM impact    Cost and sourcing    Compliance/DFx    Feasibility
+    Doc Only               not required  not required         required          required
+    All other categories   required      required             required          required
+
+4.4 If a Doc Only request describes a physical change, treat it as a Design Change and assess all four dimensions.
+4.5 An ECR is incomplete when any of the following is missing: the description, the change category, or an affected part. An affected part named in the description counts. An incomplete ECR is returned.
+4.6 When two rows for the same ECR disagree, use the more cautious value (the higher urgency, or a flag of Yes) and log the conflict.
+
+
+5. IMPACT SEVERITY
+
+5.1 BOM impact counts the platforms that use the part and the distinct parent assemblies above it at every level. The platform itself is not counted as a parent assembly. For an ECR with several parts, use the combined set.
+
+    Low       1 platform and up to 15 parent assemblies
+    Medium    2 platforms, or 16 to 30 parent assemblies
+    High      3 or more platforms, or more than 30 parent assemblies, or any Safety-Critical part
+
+5.2 Cost and sourcing impact uses the size of the annual cost impact stated on the ECR, whether it is a cost or a saving.
+
+    Low       below INR 5 lakh
+    Medium    INR 5 lakh to INR 25 lakh
+    High      above INR 25 lakh
+
+5.3 Raise the cost and sourcing level by one step when an affected part is single-source or has a lead time above 26 weeks. High is the maximum.
+5.4 Amounts are compared in INR at 1 USD = INR 83.50 and 1 EUR = INR 90.00. A currency symbol in the value overrides the currency column. One lakh is 100,000. A cost impact that is blank is unknown, not zero, and must be stated as a gap.
+5.5 Lead times are compared in weeks. A number with no unit is in weeks, days are divided by 7 and rounded up, and the longest value of a range applies.
+
+
+6. CONFLICTING FINDINGS
+
+6.1 A conflict exists when two assessment dimensions differ by two severity levels (Low against High), or when one finding contradicts another or contradicts the ECR.
+6.2 Resolve conflicts in this order:
+    (a) a compliance or safety finding outranks cost, schedule and urgency;
+    (b) data from the BOM outranks a statement made by the requestor, including the stated platform;
+    (c) when severity levels differ, the higher level sets the overall severity.
+6.3 A conflict that these rules do not settle is listed as unresolved and goes to the CCB for a human decision.
+6.4 Resolved conflicts stay visible in the brief, with the rule that settled them.
+
+
+7. RECOMMENDED DISPOSITION
+
+7.1 Apply these rules in order and stop at the first that fits:
+    (a) Return for Information: the ECR is incomplete under Section 4.5.
+    (b) Do Not Endorse: there is a compliance breach under Section 1.3, or the change is barred by Section 2.4.
+    (c) Endorse with Conditions: at least one condition is open. Conditions come from Sections 1.6, 2.3 and 3.2, from a failed limit in STD-ENG-030, or from a High overall severity.
+    (d) Endorse: none of the above applies.
+7.2 The disposition requested on the ECR is information only. It does not influence the recommendation.
+
+
+8. ESCALATION
+
+8.1 Every brief goes to the CCB. Most are handled on the routine agenda. An escalated brief is placed before the full board with a named owner.
+8.2 Escalate when any of the following applies:
+    (a) a compliance breach or a change barred by Section 2.4;
+    (b) a change to a Safety-Critical part, except a true documentation change;
+    (c) 3 or more platforms are affected, except by a true documentation change;
+    (d) the annual cost impact is above INR 25 lakh;
+    (e) the urgency is Emergency;
+    (f) a conflict is unresolved.
+8.3 The full board responds within 2 business days for Emergency requests and within 5 business days for all others.
+
+
+9. AUTHORITY
+
+9.1 Only the CCB may approve or reject an engineering change. Assessors and software agents give a recommendation and must use the wording in Section 7.
+9.2 The words "approved" and "approval granted" must not appear in a brief as a statement about the change.
+9.3 The decision brief contains: ECR number and summary, a finding for each required dimension with its severity, conflicts and how they were settled, open conditions, recommended disposition, escalation status, and the sections relied on.
+
+
+10. REVISION HISTORY
+
+    Q4-2023   DEHP, BBP, DBP and DIBP added to Section 1.2.
+    Q1-2024   Conflict rules added as Section 6.
+    Q2-2024   Agent wording limits (9.1, 9.2) added.
+
+End of POL-QMS-009

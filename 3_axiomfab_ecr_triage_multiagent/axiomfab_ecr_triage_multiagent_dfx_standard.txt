@@ -1,0 +1,94 @@
+AXIOMFAB SYSTEMS
+DFX VIRTUAL REVIEW STANDARD
+
+Document No.   : STD-ENG-030
+Revision       : Q2-2024
+Effective Date : 01 April 2024
+Owner          : Manufacturing Engineering
+Applies To     : Design, Manufacturing, Service and Documentation reviewers
+Review Cycle   : Quarterly
+Read With      : POL-QMS-009 Change Compliance and Impact Assessment Policy
+
+
+1. PURPOSE AND SCOPE
+
+1.1 DFx means design for excellence. In this standard it covers fit, BOM accuracy, serviceability and manufacturability.
+1.2 A virtual review uses the 3D model, the drawing, the BOM and the ECR text. It takes place before any part is ordered or modified.
+1.3 The review identifies problems and open items. It does not approve the change.
+
+
+2. WHEN A REVIEW IS REQUIRED
+
+    Category            Sections to apply
+    Design Change       3, 4, 5 and 6
+    Obsolescence        3, 4, 5 and 6
+    Safety              3, 4, 5 and 6
+    Supplier Change     4 and 6
+    Cost Reduction      3, 4 and 6
+    Deviation           3 and 6
+    Doc Only            4
+
+2.1 When the DFx flag on the ECR is Yes, apply all four sections, whatever the category.
+2.2 When a value needed for a check is not given in the ECR, record the check as an open item. Do not estimate the value.
+
+
+3. FIT AND INTERFERENCE
+
+3.1 Minimum clearance between parts that do not move relative to each other is 1.5 mm.
+3.2 Minimum clearance to a moving part is 5.0 mm across its full travel.
+3.3 The check must include thermal growth at the highest operating temperature of the module.
+3.4 A replacement part with different outer dimensions needs a new interference check, even if its mounting points are the same.
+3.5 Sign-off: Design Engineer.
+
+
+4. BOM ACCURACY
+
+4.1 Every affected part number must match a released entry in the BOM.
+4.2 Quantities and parent assemblies must be updated at every level where the part is used.
+4.3 A part used on more than one platform must be reviewed for each platform.
+4.4 For a documentation change, the reviewer confirms that form, fit and function are unchanged.
+4.5 Sign-off: Configuration Analyst.
+
+
+5. SERVICEABILITY
+
+5.1 A part that is replaced in the field must be replaceable within 45 minutes by one trained technician.
+5.2 Service access must leave at least 300 mm of hand and tool clearance in front of the fasteners.
+5.3 A unit heavier than 16 kg needs a lifting point or a two-person handling instruction.
+5.4 Surfaces above 60 degrees Celsius that can be touched during service need a guard, a label or a cool-down lockout.
+5.5 Sign-off: Field Service Engineer.
+
+
+6. MANUFACTURABILITY
+
+6.1 The supplier or the shop must show that the process can hold the drawing tolerance. The minimum process capability index (Cpk) is 1.33 for critical dimensions.
+6.2 First article inspection is required after a change of supplier, process, material or tooling. Three pieces are measured against the full drawing.
+6.3 A lead time above 26 weeks needs a supply bridge plan before the change is released.
+6.4 Assembly instructions, fixtures and test procedures affected by the change must be listed.
+6.5 Sign-off: Manufacturing Engineer.
+
+
+7. FEASIBILITY RATING
+
+7.1 The manufacturing review ends with one of three ratings:
+
+    Feasible                    All applicable checks pass and there are no open items.
+    Feasible with Conditions    No limit is failed beyond correction, but one or more items are open.
+    Not Feasible                The change cannot be built as described.
+
+7.2 A failed numeric limit in Section 3 or Section 5 gives a rating of Feasible with Conditions if the ECR can be corrected. The condition must name the limit and the value given in the ECR.
+7.3 An open item that only needs a routine sign-off is listed in the brief. It is not a condition under POL-QMS-009 Section 7.
+
+
+8. RECORDING THE REVIEW
+
+8.1 Each item is recorded as Pass, Fail, Open or Not Applicable, with the section number of this standard.
+8.2 A reviewer comments only on items within the sign-off role named in the section.
+
+
+9. REVISION HISTORY
+
+    Q1-2024   Service time limit reduced from 60 to 45 minutes.
+    Q2-2024   Section 7.3 added to separate routine sign-offs from conditions.
+
+End of STD-ENG-030
