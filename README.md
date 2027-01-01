@@ -12,6 +12,8 @@ A five-part hands-on project series set at **AxiomFab Systems**, a fictional man
 | 4 | [NPI Virtual Design-Review Copilot](4_axiomfab_design_review_graphrag/) | A copilot that answers relational design-review questions and writes a DFx findings report grounded in a product graph and drawings | Knowledge graph, GraphRAG, multimodal retrieval |
 | 5 | [Production LLMOps Capstone](5_axiomfab_llmops_production_capstone/) | The engineering assistant turned into a versioned, monitored production service | FastAPI, containers, tracing, evaluation gates, PII protection, cost control, canary releases |
 
+Each project folder has its own README with the business problem, goals, architecture, stages, targets and files.
+
 ## Repository Structure
 
 ```
