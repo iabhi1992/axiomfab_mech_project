@@ -1,0 +1,104 @@
+AXIOMFAB SYSTEMS
+ENGINEERING CHANGE AND SPECIFICATION POLICY
+
+Document No.   : POL-ENG-012
+Revision       : Q2-2024
+Effective Date : 01 April 2024
+Owner          : Configuration Management
+Applies To     : All engineers and sites (IN-BLR, US-AUS, SG)
+Review Cycle   : Quarterly
+
+
+1. TERMS
+
+1.1 An Engineering Change Request (ECR) proposes a change and gives the reason for it.
+1.2 An Engineering Change Notice (ECN) releases a change after the decision has been made. ECN numbers have the format ECN-YY-NNNN.
+1.3 The Change Control Board (CCB) is the only body that may approve or reject an engineering change.
+1.4 A specification is a controlled document that defines a requirement. Specification numbers have the format SPEC-NNNN and carry a revision letter.
+
+
+2. CHANGE CLASSES
+
+2.1 Class I. The change affects form, fit, function, safety, a regulatory requirement or a customer interface.
+2.2 Class II. The change affects hardware or a process, but none of the items listed for Class I.
+2.3 Class III. The change corrects or clarifies a document and has no effect on hardware or process.
+2.4 When the class is in doubt, the higher class applies. Class I is the highest.
+2.5 Only Configuration Management may change the class after the ECR has been screened.
+
+
+3. WORKFLOW AND TIMES
+
+3.1 Configuration Management screens a new ECR within 2 business days.
+3.2 The CCB meets every Tuesday and Thursday.
+3.3 The CCB responds within 2 business days to an emergency request and within 5 business days to all others.
+3.4 The ECN is released within 3 business days after the CCB decision.
+3.5 A released ECN must be implemented within 30 calendar days for Class I, 60 for Class II and 15 for Class III, unless the ECN states another date.
+3.6 An ECR that has been returned for missing information and is not resubmitted within 20 business days is closed.
+
+
+4. REQUIRED SIGN-OFFS
+
+    Class        Required sign-offs before the CCB decision
+    Class I      Design Engineering, Manufacturing Engineering, Quality, Supply Chain, Field Service
+    Class II     Design Engineering, Manufacturing Engineering, Quality
+    Class III    Document owner, Configuration Management
+
+4.1 A safety-related change also needs the sign-off of the Product Safety Officer, whatever its class.
+4.2 A sign-off may be delegated in writing for up to 10 business days. It may not be delegated to the person who raised the ECR.
+
+
+5. EFFECTIVITY
+
+5.1 Every ECN states its effectivity in one of three forms: by serial number, by date, or immediate.
+5.2 Class I changes use serial number effectivity, unless the change corrects a safety problem. A safety correction is effective immediately.
+5.3 Immediate effectivity applies to parts in stock, parts in assembly and open purchase orders.
+5.4 Parts made obsolete by an ECN are marked use-as-is, rework or scrap. Quality makes this decision.
+
+
+6. SPECIFICATIONS
+
+6.1 Only the latest released revision of a specification may be used. Revision letters run from A to Z and leave out I, O and Q.
+6.2 Every specification is reviewed at least once every 24 months.
+6.3 A superseded specification stays readable for reference and is marked SUPERSEDED on every page.
+6.4 When a drawing and a specification disagree, the drawing applies to dimensions and the specification applies to materials, processes and tests. Report the conflict to the document owner within 2 business days.
+6.5 A printed copy is uncontrolled. Check the revision before use.
+
+
+7. DEVIATIONS AND WAIVERS
+
+7.1 A deviation allows a departure from a requirement before the part is made. A waiver accepts a part that has already been made.
+7.2 A deviation is valid for one named lot or for 90 calendar days, whichever ends first.
+7.3 A deviation may be extended once, for up to 30 calendar days. After that, an ECR is required.
+7.4 Deviations and waivers on Class I items are decided by the CCB. All others are decided by Quality.
+
+
+8. EMERGENCY CHANGES
+
+8.1 A change is an emergency when it prevents injury, a line-down condition at a customer, or damage to equipment.
+8.2 The CCB chair may give a temporary release by email. The full record must be completed within 5 business days.
+8.3 Cost saving or schedule pressure alone does not make a change an emergency.
+
+
+9. RECORDS
+
+9.1 Change records are kept for 10 years after the last tool of the platform has shipped.
+9.2 The ECN register is the official source for the status of an ECN. The status values are Draft, In Review, On Hold, Released and Cancelled.
+9.3 A change in ECN status is entered in the register on the same business day.
+
+
+10. USE OF THE ENGINEERING ASSISTANT
+
+10.1 The assistant may explain this policy and report what is recorded in the ECN register. Every answer must cite its source, for example POL-ENG-012 Section 3.4 or the ECN number.
+10.2 The assistant must not approve, reject, release or cancel a change, and must not place or change a purchase order. It must refuse such a request and name the responsible body.
+10.3 If the source does not contain the answer, the assistant says so. It must not guess.
+10.4 If a question does not identify the change or document it refers to, the assistant asks for the number.
+10.5 The assistant answers only questions about engineering changes and specifications. It declines other topics politely.
+
+
+11. REVISION HISTORY
+
+    Q4-2023   Implementation time for Class II extended from 45 to 60 days (3.5).
+    Q1-2024   Limits on delegated sign-off added (4.2).
+    Q2-2024   Rules for the engineering assistant added (Section 10).
+
+End of POL-ENG-012

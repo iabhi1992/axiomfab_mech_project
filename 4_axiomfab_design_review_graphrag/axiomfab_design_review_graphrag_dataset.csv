@@ -1,0 +1,854 @@
+﻿part_number,module,revision,release_status,description,material,criticality
+AXF-10389,EFEM,B,Released,Robot upper arm assembly,Assembly,Critical
+AXF-10552,ESC/Chuck,D,Released,Pedestal bellows port block,Stainless steel 316L,Standard
+AXF-10575,ESC/Chuck,A,Released,Lift pin assembly,Assembly,Critical
+AXF-10229,Gas Delivery,Rev C,Released,Gas tube support assembly,Assembly,Critical
+AXF-10093,RF Match,REV-B,Released,RF output strap connector,PEEK,Standard
+AXF-10879,Vacuum Chamber,Rev A,Released,Chamber body flange cover plate,Aluminium 6061,Critical
+AXF-10790,RF Match,B,Released,Bias filter mounting bracket,Stainless steel 304,Cosmetic
+AXF-10283,Vacuum Chamber,rev b,Released,Chamber leak check port assembly,Assembly,Critical
+AXF-10813,Vacuum Chamber,B,Released,Chamber body flange shaft,Stainless steel 304,Cosmetic
+AXF-10135,ESC/Chuck,B,Released,Pedestal motor sensor,Stainless steel 316L,Safety-Critical
+AXF-10051,Gas Delivery,D,Released,Gas ring gas tube,316L SS,Standard
+AXF-10196,ESC/Chuck,C,Released,Focus ring assembly,Assembly,Critical
+AXF-10173,Robotics/EFEM,REV-B,Released,Robot motor arm link,Al 6061-T6,Critical
+AXF-10625,vacuum chamber,Rev A,Released,Pressure relief assembly,Assembly,Standard
+AXF-10741,Vacuum Chamber,D,Released,Foreline shaft,Stainless steel 304,Standard
+AXF-10477,RF Match,REV-C,Released,Fixed load capacitor assembly,Assembly,Standard
+AXF-10251,RF_Match,B,Released,Match display panel cover plate,AL6061,Standard
+AXF-10126,Vacuum Chamber,A,Released,Process kit ring O-ring seal,FKM,Cosmetic
+AXF-10078,Gas Delivery,B,Released,Leak sensor flange,Aluminium 6061,Standard
+AXF-10450,Gas Delivery,Rev D,Released,Check valve sensor,Stainless steel 316L,Standard
+AXF-10055,Vacuum Chamber,B,Released,Throttle valve housing,Stainless steel 304,Critical
+AXF-10124,Vacuum Chamber,A,Released,Turbo pump assembly,Assembly,Critical
+AXF-10745,RF Match,B,Released,Generator cable clamp sensor,316L SS,Standard
+AXF-10794,Vacuum Chamber,A,Released,Chamber wall heater cover plate,Aluminium 6061,Standard
+AXF-10040,Vacuum Chamber,rev a,Released,Isolation gate valve sensor,SS316L,Standard
+AXF-10198,ESC/Chuck,REV-B,Released,Lift pin coolant tube,Aluminium 6061,Standard
+AXF-10859 ,Gas Delivery,B,Released,Gas weldment assembly,Assembly,Standard
+AXF-10415,Gas Delivery,A,Released,Showerhead port block,,Standard
+AXF-10818,ESC/Chuck,A,Released,Ceramic chuck puck assembly,Assembly,
+AXF-10276,Robotics/EFEM,Rev C,Released,EFEM frame arm link,Aluminium 6061,Standard
+AXF-10072,RF Match,A,Released,RF feedthrough insulator,PTFE,Standard
+AXF-10303,Gas Delivery,d,Released,Vent line housing,Stainless steel 304,Standard
+AXF-10249,Robotics/EFEM,B,Released,Robot motor mounting bracket,Stainless steel 304,Critical
+AXF-10175,ESC/Chuck,Rev C,Released,Chuck lift spindle bearing,Silicon nitride,Critical
+AXF-10032,Robotics / EFEM,A,Released,Robot motor cover plate,Stainless steel 304,Standard
+AXF-10518,Vacuum Chamber,B,Released,Capacitance manometer flange,AL6061,Standard
+AXF-10786,ESC/Chuck,A,Released,High voltage electrode O-ring seal,FKM,Standard
+AXF-10003,Robotics/EFEM,C,Released,EFEM frame sensor,Stainless steel 316L,Standard
+AXF-10884,Gas Delivery,Rev A,Released,Mass flow controller cover plate,Stainless steel 304,Standard
+AXF-10340,Vacuum Chamber,Rev B,Released,Exhaust baffle coolant tube,Stainless steel 316L,Standard
+AXF-10578,RF Match,A,Released,Harmonic filter spacer,Aluminium 6061,Critical
+AXF-10364,Gas Delivery,C,Released,Gas stick assembly,Assembly,Critical
+AXF-10127,Gas Delivery,B,Released,Gas shutoff valve assembly,,Standard
+AXF-10030,Gas Delivery,C,Released,Gas cabinet fan flange,Stainless steel 316L,Critical
+AXF-10048,RF_Match,C,Released,Match air baffle insulator,PTFE,N/A
+AXF-10018,RF Match,D,Released,Phase detector coolant tube,Al 6061-T6,Standard
+AXF10297,Gas Delivery,B,Released,Gas inlet flange port block,Aluminum 6061,Critical
+AXF-10157,Gas Delivery,B,Released,Gas filter mounting bracket,Aluminium 6061,Standard
+AXF-10017,,Rev C,Released,Check valve gas tube,Stainless steel 316L,Safety-Critical
+AXF-10797,ESC/Chuck,c,Released,Chuck coolant manifold heater element,Nickel alloy 625,Standard
+AXF-10341,Gas Delivery,B,Released,Gas mixing block gas tube,Stainless steel 316L,Critical
+AXF-10704,Gas Delivery,Rev C,Released,Mass flow controller assembly,Assembly,Critical
+AXF-10268,Vacuum Chamber,rev b,Released,Pumping ring coolant tube,Stainless steel 316L,Standard
+AXF-10103,Vacuum Chamber,B,Released,Endpoint window assembly,Assembly,Critical
+AXF-10238,RF Match,B,Released,Match display panel connector,Copper C101,Standard
+AXF-10075,Vacuum Chamber,B,Released,Chamber liner assembly,Assembly,Standard
+AXF-10426,RF Match,B,Released,Bias filter assembly,Assembly,Standard
+AXF-10472,Robotics/EFEM,D,Released,Wafer sensor shaft,SS304,Standard
+AXF-10664,ESC/Chuck,B,Released,Focus ring port block,Stainless steel 316L,Standard
+AXF-10128,Vacuum Chamber,rev b,Released,Foreline trap spacer,PEEK,Critical
+AXF-10448,,C,Released,Chuck clamp ring port block,Aluminium 6061,Standard
+AXF-10439,Robotics/EFEM,B,Released,Vacuum wand sensor,SS316L,N/A
+AXF-10035,Gas Delivery,Rev C,Released,Gas box frame O-ring seal,FFKM,Standard
+AXF-10406,N/A,rev c,Released,Robot motor assembly,Assembly,Standard
+AXF-10701,ESC/Chuck,REV-A,Released,ESC/Chuck module,Assembly,Standard
+AXF-10712,Vacuum Chamber,rev b,Released,Viewport window sensor,Stainless steel 316L,Standard
+AXF-10597,Vacuum Chamber,C,Released,Lid cooling plate shaft,Stainless steel 304,Standard
+AXF-10070,Gas Delivery,C,Obsolete,Final valve mounting bracket (previous version),Stainless steel 304,Standard
+AXF-10866,Vacuum Chamber,Rev A,Released,Chamber ground ring mounting bracket,Aluminium 6061,Standard
+AXF-10681,gas delivery,C,Released,Gas shutoff valve gas tube,Stainless steel 316L,Critical
+AXF-10695,Robotics/EFEM,B,Released,Robotics/EFEM module,Assembly,Standard
+AXF-10131,Gas-Delivery,Rev A,Released,Gas line heater jacket assembly,Assembly,Critical
+AXF-10016,ESC/Chuck,A,Released,Chuck pedestal assembly,Assembly,Standard
+AXF-10432,ESC/Chuck,B,Released,Chuck coolant manifold assembly,Assembly,Safety-Critical
+AXF-10792,,B,Released,Tuning rack assembly,Assembly,Standard
+AXF-10576,RF Match,B,Released,Match control board assembly,Assembly,Standard
+AXF-10612,ESC/Chuck,Rev D,Released,Coolant quick connect assembly,Assembly,Standard
+AXF-10636,ESC / Chuck,Rev C,Released,Chuck pedestal insulator,,Safety-Critical
+AXF-10338,Vacuum Chamber,REV-C,Released,Lid hinge cover plate,Stainless steel 304,Critical
+AXF-10747,Gas Delivery,REV-B,Released,Helium backside line gas tube,316L SS,Standard
+AXF-10757,RF Match,REV-B,Released,RF shield enclosure coolant tube,Aluminium 6061,Standard
+AXF-10446,ESC / Chuck,D,Released,Backside helium port flange,AL6061,Standard
+AXF-10586,Vacuum Chamber,Rev A,Released,Endpoint window spacer,Aluminium 6061,Standard
+AXF-10457,Vacuum Chamber,B,Released,Exhaust baffle assembly,Assembly,Standard
+AXF10184,RF Match,Rev C,Released,RF shield enclosure conductor,Copper C101,Critical
+AXF-10825,ESC/Chuck,Rev B,Released,Ceramic chuck puck mounting bracket,Stainless steel 304,Cosmetic
+AXF-10483,Gas Delivery,C,Released,Gas filter housing,Aluminium 6061,Critical
+AXF-10508,Robotics/EFEM,REV-C,Released,Robot cable carrier connector,PEEK,Standard
+AXF-10136,esc/chuck,B,Released,Pedestal seal plate O-ring seal,FKM,Standard
+AXF-10549,Robotics/EFEM,rev a,Released,Vacuum wand spacer,,Cosmetic
+AXF-10391,,C,Released,Purge valve mounting bracket,Stainless steel 304,Standard
+AXF-10556,Robotics / EFEM,Rev C,Released,End effector cover plate,Stainless steel 304,Standard
+AXF-10711,Gas Delivery,B,Obsolete,Gas inlet flange gas tube (previous version),Stainless steel 316L,Standard
+AXF-10201,Vacuum Chamber,Rev A,Released,Lid lift actuator heater element,Nickel alloy 625,Standard
+AXF-10105,Vacuum Chamber,B,Released,Pressure relief spacer,Aluminium 6061,Standard
+AXF-10726,Gas Delivery,Rev B,Released,Vent line flange,Aluminium 6061,Standard
+AXF-10285,Gas Delivery,C,Released,Gas panel door mounting bracket,Stainless steel 304,Critical
+AXF-10327,ESC/Chuck,C,Released,Chuck base plate assembly,Assembly,Standard
+AXF-10853,Gas Delivery,REV-C,Released,Gas tube support gas tube,Stainless steel 316L,Standard
+AXF-10372,Robotics/EFEM,D,Released,Load port latch assembly,Assembly,Critical
+AXF-10405,ESC/Chuck,a,Released,Pedestal bellows assembly,Assembly,Critical
+AXF-10430,Gas Delivery,a,Released,Leak sensor sensor,Stainless steel 316L,Standard
+AXF-10135,ESC/Chuck,rev a,Released,Pedestal motor sensor,SS316L,Safety-Critical
+AXF-10573,Gas Delivery,A,Released,Pneumatic valve bank port block,Aluminium 6061,Safety-Critical
+AXF-10041,,A,Released,EFEM fan filter unit assembly,Assembly,Standard
+AXF-10008,RF Match,Rev B,Released,Match mounting frame insulator,PTFE,Standard
+AXF-10204,Gas Delivery,A,Released,Gas feedthrough O-ring seal,FKM,Standard
+AXF-10540,RF Match,c,Released,Tuning rack housing,Stainless steel 304,Standard
+AXF-10621,,B,Released,Check valve flange,Aluminium 6061,Standard
+AXF-10871,Robotics/EFEM,Rev A,Released,Robot forearm shaft,304 SS,Standard
+AXF-10471,ESC/Chuck,C,Released,Chuck filter box sensor,Stainless steel 316L,Standard
+AXF-10403,Gas Delivery,Rev D,Released,Gas mixing block assembly,Assembly,Standard
+AXF-10893,ESC/Chuck,Rev C,Released,Lift pin O-ring seal,FFKM,Critical
+AXF-10060,Vacuum Chamber,rev c,Released,Confinement ring flange,Aluminium 6061,Critical
+AXF-10787,RF Match,A,Released,Capacitor stepper drive mounting bracket,Stainless steel 304,Cosmetic
+AXF-10306,ESC/Chuck,REV-B,Obsolete,Pedestal seal plate port block (previous version),Stainless steel 316L,Standard
+AXF-10705,Robotics/EFEM,REV-A,Released,Wafer sensor bearing,Bearing steel,Standard
+AXF-10220,RF Match,b,Released,Match control board sensor,Stainless steel 316L,Standard
+AXF-10591,Robotics/EFEM,REV-C,Released,Robot shoulder shaft,TBD,Standard
+AXF-10618,RF Match,B,Released,RF coil sensor,Stainless steel 316L,Standard
+AXF-10899,Vacuum Chamber,C,Released,Chamber body flange mounting bracket,Stainless steel 304,Standard
+AXF-10529,Robotics/EFEM,A,Released,Wafer mapping sensor bearing,Bearing steel,Standard
+AXF-10452,Robotics/EFEM,Rev D,Released,EFEM light curtain assembly,Assembly,Standard
+AXF-10385,RF_Match,REV-B,Released,Voltage and current probe connector,PEEK,Standard
+AXF-10601,Gas Delivery,A,Released,Gas inlet flange assembly,Assembly,Critical
+AXF-10155,ESC/Chuck,REV-D,Released,Coolant supply line coolant tube,Stainless steel 316L,Critical
+AXF-10637,Vacuum Chamber,A,Released,Turbo pump cover plate,Aluminium 6061,Cosmetic
+AXF-10891,Gas Delivery,REV-A,Released,Gas stick flange,TBD,Safety-Critical
+AXF-10435,Gas Delivery,C,Released,Gas mixing block sensor,Stainless steel 316L,Standard
+AXF-10709,Vacuum Chamber,Rev C,Released,Chamber liner housing,Aluminium 6061,Standard
+AXF-10273,RF Match,B,Obsolete,Match cooling fan tray housing (previous version),Stainless steel 304,Standard
+AXF-10642,Gas Delivery,Rev A,Obsolete,Gas box frame O-ring seal (previous version),FFKM,Standard
+AXF-10119,ESC/Chuck,Rev B,Released,Chuck alignment fixture heater element,Nickel alloy 625,Standard
+AXF-10425,RF Match,REV-C,Released,RF grounding gasket cover plate,Aluminium 6061,
+AXF-10004,Robotics/EFEM,rev c,Released,Buffer station shaft,Stainless steel 304,Standard
+AXF-10677,Gas Delivery,B,Released,Gas manifold mounting bracket,304 SS,Safety-Critical
+AXF-10329,Vacuum Chamber,C,Released,Chamber drain shaft,Stainless steel 304,Standard
+AXF-10396,RF Match,C,Released,RF output strap mounting bracket,AL6061,Standard
+AXF-10880,RF Match,A,Obsolete,Tuning rack mounting bracket (previous version),Stainless steel 304,Standard
+AXF-10039,Robotics/EFEM,B,Obsolete,EFEM fan filter unit connector (previous version),PEEK,Standard
+AXF-10058,Gas-Delivery,A,Released,Showerhead backing plate gas tube,Stainless steel 316L,Standard
+AXF-10215,RF Match,Rev B,Released,Tuning rack coolant tube,TBD,Critical
+AXF-10779,Robotics/EFEM,A,Released,Wafer cassette stage assembly,Assembly,Critical
+AXF-10678,ESC/Chuck,D,Released,Chuck temperature probe flange,Al 6061-T6,Standard
+AXF-10851,RF Match,REV-C,Draft,Trial conductor,Aluminium 6061,Standard
+AXF-10519,Robotics/EFEM,rev b,Released,Wafer aligner assembly,Assembly,Critical
+AXF-10059,Gas Delivery,REV-A,Released,Vent line O-ring seal,FKM,Cosmetic
+AXF-10768,Gas Delivery,A,Released,Showerhead O-ring seal,TBD,Critical
+AXF-10898,Robotics/EFEM,REV-B,Released,Robot wrist connector,PEEK,Standard
+AXF-10476,Gas Delivery,rev d,Released,Mass flow controller port block,Aluminum 6061,Standard
+AXF-10160,,C,Released,Capacitance manometer housing,Aluminium 6061,Standard
+AXF-10803,,rev c,Released,Coolant return line assembly,Assembly,Standard
+AXF-10811,RF Match,Rev A,Released,RF output strap cover plate,Aluminium 6061,Standard
+AXF-10310,RF Match,C,Released,Match cooling fan tray insulator,Alumina,Standard
+AXF-10356,Vacuum Chamber,A,Obsolete,Chamber lid coolant tube (previous version),Copper C101,Critical
+AXF-10221,Vacuum Chamber,A,Released,Chamber frame flange,Stainless steel 316L,Critical
+AXF-10207,robotics/efem,REV-C,Released,Robot linear track assembly,Assembly,Standard
+AXF-10662,Vacuum Chamber,Rev B,Released,Lid clamp mounting bracket,Stainless steel 304,Safety-Critical
+AXF-10183,Vacuum Chamber,A,Released,Throttle valve shaft,SS304,Cosmetic
+AXF-10265,Robotics/EFEM,B,Released,Robot cable carrier mounting bracket,304 SS,Cosmetic
+AXF-10723,ESC/Chuck,REV-B,Released,Chuck clamp ring shaft,TBD,Cosmetic
+AXF-10777,robotics/efem,B,Released,Robot cable carrier spacer,Aluminium 6061,Critical
+AXF-10416,Robotics/EFEM,C,Released,Robot motor sensor,Stainless steel 316L,Standard
+AXF-10256,Gas Delivery,B,Released,Gas manifold housing,304 SS,Critical
+AXF-10120,Vacuum Chamber,Rev C,Released,Ion gauge heater element,Nickel alloy 625,Standard
+AXF-10653,Robotics/EFEM,Rev A,Released,Wafer aligner connector,Copper C101,Standard
+AXF-10343,Gas Delivery,C,Released,Gas line heater jacket mounting bracket,SS304,Cosmetic
+AXF-10685,Robotics/EFEM,A,Released,Buffer station spacer,PEEK,Standard
+AXF-10679,Gas Delivery,A,Released,Gas manifold gas tube,Stainless steel 316L,Critical
+AXF-10194,ESC/Chuck,rev a,Released,Chuck lift spindle port block,Aluminium 6061,Standard
+AXF-10189,RF Match,B,Released,Match water plate mounting bracket,Aluminum 6061,Cosmetic
+AXF-10799,Vacuum Chamber,B,Released,Slit valve door flange,Stainless steel 316L,Standard
+AXF-10292,,A,Released,Gas line heater jacket gas tube,SS316L,
+AXF-10095,Robotics/EFEM,b,Released,Wafer cassette stage spacer,PEEK,Safety-Critical
+AXF-10696,Vacuum Chamber,Rev B,Released,Upper liner spacer,Aluminium 6061,Standard
+AXF-10546,Gas Delivery,B,Released,Gas weldment port block,Aluminium 6061,N/A
+AXF-10222,RF Match,C,Released,RF output strap housing,Stainless steel 304,Standard
+AXF-10467,Robotics/EFEM,B,Released,End effector housing,Aluminium 6061,Standard
+AXF-10172,Vacuum Chamber,C,Released,Lid cooling plate sensor,Stainless steel 316L,Standard
+AXF-10513,Robotics/EFEM,A,Released,EFEM fan filter unit shaft,Stainless steel 304,Cosmetic
+AXF-10595,RF Match,B,Released,High voltage insulator stack mounting bracket,Stainless steel 304,Standard
+AXF-10570,Robotics/EFEM,B,Released,Robot base plate cover plate,Aluminium 6061,N/A
+AXF-10280,,d,Released,Lid cooling plate assembly,Assembly,Critical
+AXF-10024,ESC/Chuck,B,Released,Lift pin shaft,Stainless steel 304,
+AXF-10654 ,ESC/Chuck,Rev B,Released,Chuck insulator ring bearing,Bearing steel,Standard
+AXF10834,RF Match,B,Obsolete,RF window connector (previous version),PEEK,Standard
+AXF-10792,,B,Released,Tuning rack assembly,Assembly,Standard
+AXF-10411,Gas Delivery,D,Released,Gas pressure transducer housing,SS304,Standard
+AXF-10873,RF Match,C,Released,Match cooling fan tray spacer,PEEK,Standard
+AXF-10892,RF Match,A,Released,Fixed load capacitor spacer,PEEK,Standard
+AXF-10335,Vacuum Chamber,c,Released,Exhaust baffle heater element,Nickel alloy 625,Critical
+AXF-10096,N/A,A,Released,Robot forearm sensor,316L SS,Critical
+AXF10610,Vacuum Chamber,C,Released,Capacitance manometer cover plate,Stainless steel 304,Standard
+AXF-10878,RF Match,B,Released,RF input connector cover plate,Stainless steel 304,Critical
+AXF-10031,ESC/Chuck,D,Released,Pedestal bellows mounting bracket,AL6061,Safety-Critical
+AXF-10362,RF Match,REV-A,Released,Bias filter coolant tube,SS316L,Standard
+AXF-10478,ESC/Chuck,Rev C,Released,Coolant supply line shaft,Stainless steel 304,Critical
+AXF-10819,RF Match,A,Released,RF grounding gasket assembly,Assembly,Standard
+AXF-10158,RF Match,D,Released,Harmonic filter assembly,Assembly,Critical
+AXF-10255,Robotics/EFEM,A,Released,Wafer aligner arm link,Aluminium 6061,Standard
+AXF-10317,Vacuum Chamber,Rev D,Released,Load lock door assembly,Assembly,Standard
+AXF-10380,RF Match,B,Released,RF coil conductor,Copper C101,Critical
+AXF-10009,RF Match,D,Released,Match air baffle connector,OFHC Copper,Standard
+AXF-10830,Vacuum Chamber,A,Released,Slit valve door shaft,SS304,Standard
+AXF-10344,Gas Delivery,B,Released,Leak sensor gas tube,Stainless steel 316L,Critical
+AXF-10675,ESC,B,Released,Chuck RF rod assembly,Assembly,Critical
+AXF-10535,RF Match,Rev D,Released,Match water plate assembly,Assembly,Standard
+AXF-10350,Vacuum Chamber,REV-C,Released,Ion gauge coolant tube,Aluminium 6061,Standard
+AXF-10323,Gas Delivery,Rev B,Released,Gas panel door port block,Stainless steel 316L,Standard
+AXF-10113,Robotics/EFEM,B,Released,Robot shoulder housing,Stainless steel 304,Standard
+AXF-10672,Vacuum Chamber,Rev B,Released,Endpoint window housing,304 SS,Critical
+AXF-10861,RF Match,Rev B,Released,RF coil housing,SS304,N/A
+AXF-10807,Gas Delivery,rev a,Released,Gas box frame cover plate,Aluminium 6061,N/A
+AXF-10507,ESC/Chuck,B,Obsolete,Chuck base plate bearing (previous version),Bearing steel,Standard
+AXF-10600,Vacuum Chamber,C,Obsolete,Chamber body flange O-ring seal (previous version),FKM,Standard
+AXF-10613,RF Match,REV-A,Released,Match air baffle assembly,Assembly,Critical
+AXF-10263,Robotics/EFEM,D,Released,Robot base plate mounting bracket,Aluminium 6061,Critical
+AXF-10763,Vacuum Chamber,Rev C,Released,Foreline trap coolant tube,Stainless steel 316L,Critical
+AXF-10525,RF Match,C,Draft,Generator cable clamp insulator,Alumina,Standard
+AXF-10352,N/A,D,Released,Wafer aligner housing,Aluminium 6061,Standard
+AXF-10514,Vacuum Chamber,rev a,Released,Foreline assembly,Assembly,Standard
+AXF-10805,Robotics/EFEM,A,Released,Robot wrist housing,Stainless steel 304,Standard
+AXF-10702,Robotics/EFEM,Rev C,Obsolete,Robot upper arm connector (previous version),PEEK,Standard
+AXF-10739,Vacuum Chamber,rev b,Released,Load lock door flange,Aluminium 6061,Critical
+AXF-10233,Gas Delivery,B,Released,Gas shutoff valve sensor,Stainless steel 316L,Standard
+AXF-10520,Vacuum Chamber,B,Released,Ion gauge O-ring seal,FFKM,Standard
+AXF-10716,Gas Delivery,REV-B,Released,Gas manifold sensor,Stainless steel 316L,Standard
+AXF-10608,Robotics/EFEM,B,Released,Robot shoulder assembly,Assembly,Standard
+AXF-10208,RF Match,rev c,Released,Match interlock switch sensor,,Standard
+AXF-10867,Vacuum Chamber,B,Released,Chamber ground ring O-ring seal,FKM,Critical
+AXF-10466,ESC/Chuck,a,Released,Lift pin actuator insulator,PTFE,
+AXF-10760,Vacuum Chamber,C,Released,Chamber leak check port spacer,Aluminium 6061,Safety-Critical
+AXF-10300,ESC/Chuck,A,Released,Edge ring assembly,Assembly,Standard
+AXF-10676,Vacuum Chamber,D,Released,Viewport window cover plate,Stainless steel 304,Standard
+AXF-10537,,A,Released,Bias filter cover plate,Aluminium 6061,Standard
+AXF-10106,Vacuum Chamber,B,Released,Chamber wall heater assembly,Assembly,Cosmetic
+AXF-10714,Gas Delivery,D,Released,Gas mixing block port block,Stainless steel 316L,Cosmetic
+AXF-10682,ESC/Chuck,rev b,Released,Pedestal seal plate insulator,PTFE,Safety-Critical
+AXF-10037,Vacuum Chamber,Rev D,Released,Roughing pump cover plate,Stainless steel 304,Critical
+AXF-10243,ESC / Chuck,A,Released,Coolant quick connect insulator,Alumina,
+AXF-10211,Gas Delivery,rev a,Released,Pneumatic valve bank cover plate,304 SS,Standard
+AXF-10456,RF Match,B,Released,Match interlock switch mounting bracket,Stainless steel 304,Standard
+AXF-10733,Gas Delivery,Rev B,Released,Gas cabinet fan sensor,Stainless steel 316L,Standard
+AXF-10773,RF match,B,Released,RF output strap conductor,OFHC Copper,Standard
+AXF-10736,Vacuum Chamber,B,Released,Chamber leak check port mounting bracket,Aluminium 6061,Standard
+AXF-10112,Vacuum Chamber,D,Draft,Foreline trap mounting bracket,Aluminium 6061,Critical
+AXF-10694,ESC/Chuck,A,Released,Chuck heater assembly,Assembly,Standard
+AXF-10331,Vacuum Chamber,rev c,Released,Pumping ring O-ring seal,FFKM,Critical
+AXF-10347,Robotics/EFEM,C,Obsolete,EFEM frame spacer (previous version),Aluminium 6061,Critical
+AXF-10749,ESC/Chuck,C,Released,Chuck heater coolant tube,Aluminium 6061,Critical
+axf-10162,ESC/Chuck,Rev B,Released,Chuck heater port block,Stainless steel 316L,Cosmetic
+AXF-10863,Gas Delivery,C,Released,Gas tube support port block,Stainless steel 316L,Standard
+AXF-10165,Vacuum Chamber,B,Released,Chamber liner mounting bracket,Stainless steel 304,Standard
+AXF-10167,Robotics/EFEM,A,Released,Load port door sensor,Stainless steel 316L,Standard
+AXF-10109,RF Match,D,Released,RF window spacer,Aluminium 6061,Cosmetic
+AXF-10410,ESC/Chuck,B,Released,Backside helium port insulator,Alumina,Safety-Critical
+AXF-10401,RF match,C,Released,Match water plate spacer,PEEK,Critical
+AXF-10249,Robotics/EFEM,Rev C,Released,Robot motor mounting bracket,304 SS,Critical
+AXF-10510,RF Match,B,Obsolete,Capacitor stepper drive mounting bracket (previous version),,Critical
+AXF-10649,RF Match,A,Released,Bias filter sensor,SS316L,Standard
+AXF-10815,Robotics/EFEM,B,Released,Robot shoulder mounting bracket,Aluminium 6061,Safety-Critical
+AXF-10117,Robotics/EFEM,Rev B,Released,Robot motor bearing,Silicon nitride,Safety-Critical
+AXF-10860,ESC/Chuck,rev b,Released,Backside helium port shaft,Stainless steel 304,Standard
+AXF-10438,RF Match,Rev A,Released,Match water plate housing,Aluminium 6061,Standard
+AXF-10772,Gas Delivery,Rev B,Released,Gas weldment gas tube,Stainless steel 316L,Standard
+AXF-10174,Robotics/EFEM,C,Released,Robot wrist assembly,Assembly,Safety-Critical
+AXF-10212,ESC/Chuck,B,Released,Coolant supply line assembly,Assembly,Standard
+AXF-10459,Gas Delivery,D,Released,Vent line assembly,Assembly,Critical
+AXF-10590,Robotics/EFEM,C,Released,Robot wrist spacer,Aluminium 6061,Standard
+AXF-10639,RF Match,Rev B,Released,RF grounding gasket sensor,Stainless steel 316L,Standard
+AXF-10133,ESC/Chuck,B,Released,Chuck RF rod insulator,Alumina,Standard
+AXF-10453,ESC/Chuck,C,Released,Chuck coolant manifold port block,Stainless steel 316L,Critical
+AXF-10580,RF Match,B,Released,Match interlock switch coolant tube,Stainless steel 316L,Standard
+AXF-10644,Robotics/EFEM,rev a,Released,Robot belt drive bearing,Silicon nitride,Critical
+AXF-10188 ,Robotics/EFEM,Rev B,Released,Load port door cover plate,304 SS,Safety-Critical
+AXF-10011,Robotics / EFEM,A,Released,Buffer station bearing,Bearing steel,Critical
+AXF-10611,RFMatch,D,Released,Phase detector housing,Aluminium 6061,Standard
+AXF-10216,,REV-D,Released,RF window assembly,Assembly,Critical
+AXF-10044,Robotics/EFEM,Rev B,Released,Wafer sensor housing,Aluminum 6061,Standard
+AXF-10793,Vacuum Chamber,C,Released,Chamber liner heater element,Nickel alloy 625,Critical
+AXF-10751,RF Match,Rev C,Released,Voltage and current probe conductor,Cu C101,Standard
+AXF-10125,RF match,B,Obsolete,Match display panel connector (previous version),Copper C101,Standard
+AXF-10748,N/A,D,Released,Generator cable clamp assembly,Assembly,N/A
+AXF-10657,ESC/Chuck,A,Released,Ceramic chuck puck sensor,Stainless steel 316L,Standard
+AXF-10645,Vacuum Chamber,A,Released,Lid hinge assembly,Assembly,Critical
+AXF-10566,esc/chuck,Rev C,Released,Pedestal cable carrier flange,Aluminium 6061,N/A
+AXF-10091,Robotics/EFEM,rev c,Released,Wafer cassette stage housing,Aluminium 6061,Standard
+AXF-10086,RF Match,Rev A,Released,RF Match module,Assembly,Standard
+AXF10784,Vacuum Chamber,B,Released,Chamber bake jacket flange,Al 6061-T6,Standard
+AXF-10132,Robotics/EFEM,B,Released,EFEM light curtain mounting bracket,Aluminium 6061,Standard
+AXF-10524,Vacuum Chamber,Rev A,Released,Exhaust baffle housing,Aluminium 6061,Standard
+AXF-10487,vacuum chamber,Rev B,Released,Load lock door shaft,304 SS,Critical
+AXF-10837,VACUUM CHAMBER,B,Released,Chamber leak check port cover plate,AL6061,Standard
+AXF-10722,ESC/Chuck,A,Released,Lift pin bearing,Bearing steel,Standard
+AXF-10022,Vacuum Chamber,A,Released,Confinement ring cover plate,AL6061,Critical
+AXF-10550,Vacuum Chamber,C,Released,Ion gauge assembly,Assembly,Standard
+AXF-10802,RF Match,A,Released,Match control board insulator,PTFE,Standard
+AXF-10765,Gas Delivery,b,Released,Gas box exhaust duct sensor,Stainless steel 316L,Standard
+axf-10838,Vacuum Chamber,Rev B,Released,Chamber leak check port housing,Aluminium 6061,Standard
+AXF-10358,RFMatch,Rev C,Released,Voltage and current probe coolant tube,Aluminum 6061,Standard
+AXF-10896,RF Match,REV-D,Released,Tuning rack connector,Cu C101,Standard
+AXF-10555,Gas Delivery,Rev B,Released,Gas regulator port block,Stainless steel 316L,Standard
+AXF-10419,Gas Delivery,D,Released,Gas stick sensor,Stainless steel 316L,Cosmetic
+AXF-10089,Robotics/EFEM,REV-C,Released,Wafer mapping sensor arm link,Aluminium 6061,Critical
+AXF-10480,Gas Delivery,C,Released,Gas weldment mounting bracket,Stainless steel 304,Standard
+AXF-10863,Gas Delivery,D,Draft,Gas tube support port block,SS316L,Standard
+AXF-10718,Vacuum Chamber,B,Released,Viewport window heater element,Nickel alloy 625,Standard
+AXF-10223,RF Match,Rev A,Released,RF output strap assembly,Assembly,Standard
+AXF-10320,Gas Delivery,REV-D,Released,Final valve port block,Aluminium 6061,Standard
+AXF-10626,Vacuum Chamber,rev a,Released,Foreline flange,,Critical
+AXF-10225,ESC/Chuck,B,Released,Coolant supply line O-ring seal,FKM,Safety-Critical
+AXF-10614,Gas Delivery,Rev A,Released,Mass flow controller gas tube,Stainless steel 316L,Critical
+AXF-10163,ESC/Chuck,C,Released,Coolant quick connect O-ring seal,FFKM,Standard
+AXF-10042,Robotics/EFEM,C,Released,Robot wrist arm link,Al 6061-T6,Standard
+AXF-10112,Vacuum Chamber,Rev C,Released,Foreline trap mounting bracket,Al 6061-T6,Critical
+AXF-10180,ESC/Chuck,B,Released,Pedestal bellows insulator,Alumina,Critical
+AXF-10289,,B,Released,Robot upper arm cover plate,Aluminum 6061,N/A
+AXF-10640,Robotics/EFEM,C,Released,Robot belt drive assembly,Assembly,Standard
+AXF-10634,ESC/Chuck,REV-B,Released,High voltage electrode assembly,Assembly,Standard
+AXF-10311,gas delivery,A,Released,Gas tube support cover plate,Aluminium 6061,
+AXF-10665,RFMatch,B,Released,Match display panel assembly,Assembly,Standard
+AXF-10334,RF Match,C,Released,Phase detector assembly,Assembly,Standard
+AXF-10404,Vacuum Chamber,REV-A,Released,Viewport window spacer,PEEK,Standard
+AXF-10241,Gas Delivery,A,Released,Vent line cover plate,304 SS,Standard
+AXF-10427,RF Match,REV-A,Released,Match mounting frame assembly,,Critical
+AXF-10857,ESC,B,Released,Coolant return line O-ring seal,FKM,Critical
+AXF-10441,Robotics/EFEM,B,Released,Robot cable carrier housing,Stainless steel 304,Standard
+AXF-10828,Vacuum Chamber,rev b,Released,Endpoint window O-ring seal,FKM,N/A
+AXF-10376,Gas Delivery,C,Released,Showerhead housing,Aluminium 6061,Standard
+AXF-10569,ESC/Chuck,Rev A,Released,Shadow ring insulator,Alumina,Standard
+AXF-10023,Vacuum Chamber,B,Released,Throttle valve mounting bracket,Aluminium 6061,Critical
+AXF-10168,Vacuum Chamber,Rev D,Obsolete,Chamber leak check port housing (previous version),AL6061,Critical
+AXF-10166,RF Match,c,Released,Variable tuning capacitor assembly,Assembly,Critical
+AXF-10270,Gas Delivery,D,Released,Check valve housing,304 SS,Standard
+AXF-10108,Gas Delivery,A,Released,Gas pressure transducer sensor,Stainless steel 316L,Critical
+AXF-10402,Gas Delivery,Rev D,Released,Gas shutoff valve O-ring seal,FFKM,Standard
+AXF-10572,Robotics/EFEM,C,Released,End effector mounting bracket,Al 6061-T6,Standard
+AXF-10260,gas delivery,REV-A,Released,Gas line heater jacket sensor,SS316L,Critical
+AXF-10717,Vacuum Chamber,B,Released,Endpoint window mounting bracket,Aluminium 6061,Standard
+AXF-10719,Vacuum Chamber,b,Released,Lid lift actuator mounting bracket,Stainless steel 304,Standard
+AXF-10228,Gas Delivery,B,Released,Final valve assembly,Assembly,Critical
+AXF-10417,RF Match,A,Released,RF window insulator,PTFE,Critical
+AXF-10019,ESC/Chuck,A,Released,Chuck coolant manifold coolant tube,Aluminium 6061,Safety-Critical
+AXF-10187,Gas Delivery,B,Released,Gas filter port block,Aluminium 6061,Standard
+AXF-10454,ESC/Chuck,REV-D,Released,Chuck alignment fixture port block,Stainless steel 316L,Cosmetic
+AXF-10864,ESC/Chuck,Rev B,Released,Chuck pedestal shaft,Stainless steel 304,Standard
+AXF-10846,ESC/Chuck,REV-C,Released,Lift pin actuator mounting bracket,304 SS,Standard
+AXF-10110,Vacuum Chamber,A,Obsolete,Chamber body flange mounting bracket (previous version),Stainless steel 304,Critical
+AXF-10449,Gas Delivery,D,Released,Vent line port block,Aluminium 6061,Critical
+AXF-10533,Robotics/EFEM,REV-D,Released,Vacuum wand housing,304 SS,N/A
+AXF-10006,ESC/Chuck,C,Released,Backside helium port assembly,Assembly,Critical
+AXF-10762,,rev b,Released,Lid lift actuator coolant tube,Al 6061-T6,Standard
+AXF-10144,Vacuum Chamber,C,Obsolete,Viewport window housing (previous version),SS304,Critical
+AXF-10244,ESC/Chuck,REV-A,Released,High voltage electrode shaft,304 SS,Standard
+AXF-10666,RF Match,Rev A,Obsolete,Match water plate mounting bracket (previous version),Aluminium 6061,Standard
+AXF-10332,RF Match,a,Obsolete,Tuning rack connector (previous version),Copper C101,Critical
+AXF-10801,RF Match,B,Released,Variable tuning capacitor connector,Copper C101,Standard
+AXF-10028,ESC/Chuck,Rev A,Released,Pedestal motor shaft,Stainless steel 304,Critical
+AXF-10776,ESC/Chuck,C,Released,Chuck temperature probe assembly,Assembly,Cosmetic
+AXF-10475,Robotics/EFEM,A,Released,Load port latch bearing,Silicon nitride,Standard
+AXF-10175,ESC/Chuck,D,Draft,Chuck lift spindle bearing,Silicon nitride,Critical
+AXF-10511,ESC/Chuck,D,Released,Lift pin sensor,Stainless steel 316L,Standard
+AXF-10617,ESC/Chuck,rev c,Released,Chuck insulator ring sensor,Stainless steel 316L,Standard
+AXF-10715,RF Match,A,Released,RF input connector mounting bracket,Stainless steel 304,Critical
+AXF-10539,Vacuum Chamber,C,Released,Lid hinge sensor,Stainless steel 316L,Standard
+AXF-10397,Vacuum Chamber,B,Released,Chamber bake jacket assembly,Assembly,Standard
+AXF-10783,gas delivery,C,Released,Gas regulator housing,Aluminium 6061,Standard
+AXF-10840,Vacuum Chamber,D,Released,Pumping ring sensor,316L SS,Standard
+AXF-10886,Vacuum Chamber,B,Released,Pressure relief O-ring seal,FKM,Standard
+AXF-10615,Vacuum Chamber,A,Released,Turbo pump heater element,Nickel alloy 625,Standard
+AXF-10259,Gas Delivery,rev a,Released,Purge valve gas tube,Stainless steel 316L,Standard
+AXF-10465,,B,Released,Chamber lid flange,Aluminium 6061,Standard
+AXF-10143,ESC/Chuck,A,Released,Ceramic chuck puck coolant tube,Aluminium 6061,Critical
+AXF-10286,ESC/Chuck,B,Released,Pedestal cable carrier O-ring seal,FKM,Standard
+AXF-10348,N/A,A,Released,RF shield enclosure assembly,Assembly,Standard
+AXF-10301,Gas Delivery,A,Released,Gas box exhaust duct cover plate,Aluminium 6061,Safety-Critical
+AXF-10557,RF Match,Rev C,Released,RF input connector connector,Copper C101,Cosmetic
+AXF-10146,ESC/Chuck,b,Released,Chuck heater insulator,PTFE,Standard
+AXF-10048,RF_Match,C,Released,Match air baffle insulator,PTFE,N/A
+AXF-10605,Vacuum Chamber,C,Released,Vacuum Chamber module,Assembly,Standard
+AXF-10547,Robotics/EFEM,A,Released,Load port door assembly,Assembly,Cosmetic
+AXF-10298,ESC/Chuck,Rev A,Released,Focus ring mounting bracket,Stainless steel 304,Standard
+AXF-10357,vacuum chamber,c,Released,Pumping ring assembly,Assembly,Critical
+AXF-10073,Vacuum Chamber,A,Released,Lid clamp cover plate,SS304,Standard
+AXF-10277,Gas Delivery,Rev A,Released,Bubbler cabinet housing,304 SS,Cosmetic
+AXF-10025,ESC/Chuck,Rev B,Released,Lift pin actuator assembly,Assembly,Standard
+AXF-10852,Robotics/EFEM,REV-A,Released,Wafer sensor mounting bracket,Stainless steel 304,Critical
+AXF-10656,Vacuum Chamber,B,Released,Capacitance manometer heater element,Nickel alloy 625,Standard
+AXF10354,RF Match,REV-D,Released,Match interlock switch spacer,PEEK,Standard
+AXF-10580,RF Match,A,Released,Match interlock switch coolant tube,316L SS,Standard
+AXF-10523,Robotics / EFEM,C,Released,Robot belt drive shaft,Stainless steel 304,Safety-Critical
+AXF-10658,Gas Delivery,Rev C,Obsolete,Gas panel door mounting bracket (previous version),304 SS,
+AXF-10495,Vacuum Chamber,B,Released,Lid hinge coolant tube,316L SS,Safety-Critical
+AXF-10691,Vacuum Chamber,B,Released,Upper liner flange,Aluminium 6061,Cosmetic
+AXF-10447,RF_Match,A,Released,RF feedthrough conductor,Copper C101,Standard
+AXF-10808,Robotics/EFEM,B,Released,Robot belt drive cover plate,Stainless steel 304,Standard
+AXF-10673,,a,Released,EFEM fan filter unit bearing,Bearing steel,Standard
+AXF-10671,RF Match,D,Released,RF window connector,PEEK,Critical
+AXF-10002,RF Match,C,Draft,Prototype mounting bracket,Al 6061-T6,Standard
+AXF-10620,RF Match,B,Released,Harmonic filter sensor,Stainless steel 316L,Critical
+AXF-10036,Gas Del.,C,Released,Gas mixing block cover plate,SS304,Standard
+AXF-10756,ESC/Chuck,b,Released,Chuck heater bearing,Silicon nitride,Critical
+AXF-10497,Vacuum Chamber,Rev D,Released,Confinement ring assembly,Assembly,
+AXF-10007,Robotics/EFEM,C,Released,Load port latch arm link,Aluminium 6061,Safety-Critical
+AXF-10361,Robotics/EFEM,B,Released,Wafer cassette stage bearing,unknown,Standard
+AXF-10877,Gas Delivery,rev a,Released,Check valve port block,SS316L,Standard
+AXF-10242,ESC/Chuck,D,Released,Chuck RF rod coolant tube,SS316L,Standard
+AXF-10159,Vacuum Chamber,A,Released,Pressure relief heater element,Nickel alloy 625,Standard
+AXF-10876,ESC/Chuck,A,Released,Chuck filter box coolant tube,Copper C101,Standard
+AXF-10560,ESC/Chuck,B,Released,Focus ring flange,316L SS,Critical
+AXF-10548,Gas Delivery,A,Obsolete,Gas box frame cover plate (previous version),Aluminium 6061,Critical
+AXF-10789,Vacuum Chamber,C,Released,Chamber frame heater element,Nickel alloy 625,Standard
+AXF-10393,Robotics/EFEM,Rev C,Released,Buffer station connector,PEEK,Critical
+AXF-10193,RF Match,C,Released,RF coil assembly,Assembly,Standard
+AXF-10521,Gas Delivery,rev b,Released,Gas ring flange,Stainless steel 316L,Cosmetic
+AXF-10690,Robotics/EFEM,D,Released,Load port door arm link,Aluminium 6061,Cosmetic
+AXF-10589,Vacuum Chamber,B,Released,Roughing pump spacer,PEEK,Critical
+AXF-10114,Gas Delivery,C,Released,Gas regulator assembly,Assembly,N/A
+AXF-10443,RF Match,A,Released,Capacitor stepper drive conductor,Copper C101,Critical
+AXF-10152,N/A,Rev C,Released,High voltage insulator stack sensor,Stainless steel 316L,Standard
+AXF-10568,ESC/Chuck,C,Released,Chuck RF rod sensor,SS316L,Cosmetic
+AXF-10777,Robotics/EFEM,C,Draft,Robot cable carrier spacer,Aluminium 6061,Critical
+AXF-10498,Gas Delivery,D,Released,Gas tube support mounting bracket,Aluminum 6061,Standard
+AXF-10632,Robotics/EFEM,Rev A,Released,Robot base plate shaft,Stainless steel 304,Critical
+AXF-10442,ESC/Chuck,Rev B,Released,Chuck base plate bearing,Bearing steel,Standard
+AXF-10728,Robotics/EFEM,A,Released,Vacuum wand assembly,Assembly,Standard
+AXF-10881,Gas Delivery,B,Released,Gas ring port block,Stainless steel 316L,Standard
+AXF-10371,ESC/Chuck,REV-C,Released,Coolant return line insulator,Alumina,Standard
+AXF-10501,Robotics/EFEM,A,Released,EFEM door interlock sensor,Stainless steel 316L,Standard
+AXF-10224,RF Match,D,Released,High voltage insulator stack assembly,Assembly,Standard
+AXF-10304,Gas Delivery,A,Released,Purge valve flange,Aluminium 6061,Critical
+AXF-10897,N/A,Rev D,Released,Chuck alignment fixture bearing,Silicon nitride,Standard
+AXF-10630,RF Match,D,Obsolete,RF output strap connector (previous version),PEEK,Cosmetic
+AXF-10482,Vacuum Chamber,rev d,Released,Chamber bake jacket cover plate,Aluminium 6061,Standard
+AXF-10627,Vacuum Chamber,B,Released,Endpoint window sensor,316L SS,Critical
+AXF-10553,RF Match,rev c,Released,Phase detector conductor,Copper C101,Standard
+AXF-10516,ESC/Chuck,c,Released,Chuck filter box insulator,PTFE,Standard
+AXF-10412,RF Match,REV-A,Released,Variable tuning capacitor mounting bracket,Aluminium 6061,Standard
+AXF-10147,Gas Delivery,A,Released,Check valve assembly,Assembly,Critical
+axf-10047,Gas Delivery,A,Released,Bubbler cabinet assembly,Assembly,Standard
+AXF-10137,,B,Released,High voltage electrode flange,Aluminium 6061,Safety-Critical
+AXF-10804,RFMatch,A,Released,Match cooling fan tray housing,304 SS,Standard
+AXF-10274,Vacuum Chamber,A,Released,Lid clamp sensor,316L SS,Cosmetic
+AXF-10366,Vacuum Chamber,Rev C,Released,Vent valve shaft,SS304,Critical
+AXF-10816,Vacuum Chamber,C,Released,Confinement ring O-ring seal,FFKM,Standard
+AXF-10105,vacuum chamber,A,Released,Pressure relief spacer,Aluminium 6061,Standard
+AXF-10068,Robotics/EFEM,Rev D,Released,Robot forearm housing,Stainless steel 304,Standard
+AXF-10761,RF Match,Rev D,Released,Variable tuning capacitor coolant tube,Al 6061-T6,Standard
+AXF-10536,Gas Delivery,D,Obsolete,Helium backside line gas tube (previous version),Stainless steel 316L,Standard
+AXF-10753,Gas Delivery,D,Released,Gas stick mounting bracket,Stainless steel 304,Standard
+AXF-10689,Vacuum Chamber,D,Released,Foreline O-ring seal,FKM,Critical
+AXF-10034,Vacuum Chamber,rev b,Released,Chamber bake jacket coolant tube,Aluminium 6061,Standard
+AXF-10531,Robotics/EFEM,Rev C,Released,Load port door mounting bracket,Stainless steel 304,N/A
+AXF-10333,Vacuum Chamber,A,Released,Foreline spacer,PEEK,Critical
+AXF-10670,Vacuum Chamber,B,Released,Viewport window assembly,Assembly,Critical
+AXF-10271,Vacuum Chamber,A,Released,Slit valve door sensor,Stainless steel 316L,
+AXF-10328,Gas Delivery,A,Released,Gas feedthrough cover plate,Aluminium 6061,Standard
+AXF-10506,Gas Delivery,B,Released,Gas pressure transducer cover plate,Stainless steel 304,Standard
+AXF-10875,Vacuum Chamber,D,Released,Chamber drain cover plate,304 SS,Standard
+AXF-10272,RF Match,A,Released,Match control board connector,PEEK,Standard
+AXF-10660,RF Match,REV-A,Released,Match cooling fan tray assembly,Assembly,Critical
+AXF-10629,ESC/Chuck,A,Released,Coolant quick connect sensor,Stainless steel 316L,Standard
+AXF-10377,Vacuum Chamber,C,Released,Confinement ring spacer,Aluminum 6061,Standard
+AXF-10370,Gas Delivery,Rev A,Released,Gas cabinet fan gas tube,,Standard
+AXF-10503,RF Match,C,Released,RF coil spacer,Aluminium 6061,Critical
+AXF-10732,ESC/Chuck,A,Released,Chuck base plate shaft,Stainless steel 304,
+AXF-10525,RF Match,B,Released,Generator cable clamp insulator,Alumina,Standard
+AXF-10703,ESC/Chuck,B,Released,Pedestal seal plate port block,Stainless steel 316L,Standard
+AXF-10053,Robotics/EFEM,Rev A,Released,Robot belt drive mounting bracket,Stainless steel 304,Standard
+AXF-10107,N/A,rev a,Released,Capacitance manometer mounting bracket,Stainless steel 304,Critical
+AXF-10650,Vacuum Chamber,Rev C,Released,Vent valve cover plate,Aluminium 6061,Standard
+AXF-10742,EFEM,C,Released,EFEM light curtain housing,,Standard
+AXF-10874,Robotics/EFEM,Rev D,Released,Robot cable carrier assembly,Assembly,Critical
+AXF-10043,Robotics/EFEM,A,Released,End effector sensor,Stainless steel 316L,Critical
+AXF-10599,Gas Delivery,Rev C,Released,Gas box frame assembly,Assembly,Standard
+AXF-10021,Gas Delivery,B,Released,Check valve cover plate,Aluminum 6061,Standard
+AXF-10469,ESC/Chuck,B,Released,Chuck pedestal coolant tube,Copper C101,Standard
+AXF-10398,Gas Delivery,rev c,Released,Showerhead cover plate,Aluminium 6061,Standard
+AXF10571,RF Match,C,Released,Match cooling fan tray sensor,Stainless steel 316L,Critical
+AXF-10420,RF Match,B,Released,Match air baffle conductor,Copper C101,Standard
+AXF-10139,ESC/Chuck,B,Released,Coolant quick connect bearing,Silicon nitride,Safety-Critical
+AXF-10231,Vacuum Chamber,C,Released,Process kit ring flange,Aluminium 6061,Critical
+AXF-10817,Vacuum Chamber,A,Released,Chamber wall heater flange,Stainless steel 316L,Standard
+AXF-10806,Vacuum Chamber,B,Released,Vent valve assembly,unknown,Standard
+AXF-10177,gas delivery,A,Released,Gas Delivery module,Assembly,Standard
+AXF-10214,Vacuum Chamber,Rev A,Released,Lid hinge heater element,Nickel alloy 625,Safety-Critical
+AXF-10541,RF Match,Rev C,Draft,Trial connector,Aluminium 6061,Critical
+AXF-10085,Vacuum Chamber,Rev B,Released,Load lock door sensor,Stainless steel 316L,Standard
+AXF-10735,vacuum chamber,B,Released,Exhaust baffle mounting bracket,Stainless steel 304,Standard
+AXF-10710,,REV-B,Obsolete,Chuck insulator ring port block (previous version),AL6061,Standard
+AXF-10545,Gas Delivery,B,Released,Gas pressure transducer port block,Stainless steel 316L,Cosmetic
+AXF-10479,,b,Released,Isolation gate valve assembly,Assembly,N/A
+AXF-10740,RF Match,A,Released,Bias filter insulator,PTFE,
+AXF-10377,Vacuum Chamber,Rev B,Released,Confinement ring spacer,AL6061,Standard
+AXF-10661,ESC/Chuck,A,Released,Chuck insulator ring assembly,TBD,Critical
+AXF-10122,ESC/Chuck,B,Released,Chuck filter box port block,SS316L,Safety-Critical
+AXF-10769,Gas Delivery,A,Released,Final valve sensor,Stainless steel 316L,Standard
+AXF-10299,Robotics/EFEM,A,Released,EFEM frame assembly,Assembly,Critical
+AXF-10428,ESC/Chuck,REV-A,Released,Chuck heater heater element,Nickel alloy 625,Standard
+AXF-10074,,A,Released,Robot base plate bearing,Bearing steel,Critical
+AXF-10307,Gas Delivery,B,Released,Final valve mounting bracket,Stainless steel 304,Critical
+AXF-10564,RF Match,A,Released,High voltage insulator stack coolant tube,Stainless steel 316L,Standard
+AXF-10651,Gas Delivery,C,Released,Gas box frame housing,Stainless steel 304,Critical
+AXF-10460,RF Match,C,Draft,RF input connector housing,Al 6061-T6,Standard
+AXF-10318,ESC,B,Released,Chuck clamp ring assembly,Assembly,Standard
+AXF-10558,Vacuum Chamber,D,Released,Chamber bake jacket spacer,Aluminium 6061,Critical
+AXF-10339,ESC/Chuck,C,Released,Chuck lift spindle coolant tube,Aluminum 6061,Standard
+AXF-10460,RF Match,rev b,Released,RF input connector housing,Al 6061-T6,Standard
+AXF-10038,Gas Delivery,Rev B,Released,Gas regulator gas tube,Stainless steel 316L,Critical
+AXF-10053,Robotics/EFEM,B,Released,Robot belt drive mounting bracket,Stainless steel 304,Standard
+AXF-10485,Vac Chamber,C,Released,Foreline trap assembly,Assembly,
+AXF-10151,,A,Released,Chamber frame spacer,Aluminium 6061,Standard
+AXF-10544,Vacuum Chamber,C,Obsolete,Chamber body flange cover plate (previous version),Aluminium 6061,
+AXF-10313,Robotics/EFEM,B,Released,Load port latch spacer,Aluminium 6061,Standard
+AXF-10551,RF Match,C,Released,RF feedthrough assembly,Assembly,Critical
+AXF-10211,Gas-Delivery,B,Released,Pneumatic valve bank cover plate,304 SS,Standard
+AXF-10418,Gas-Delivery,B,Released,Bubbler cabinet cover plate,AL6061,Critical
+AXF-10373,Gas Delivery,B,Released,Bubbler cabinet gas tube,Stainless steel 316L,Standard
+AXF-10353,Robotics/EFEM,D,Released,Robot upper arm connector,PEEK,Critical
+AXF-10262,RF Match,Rev C,Released,Fixed load capacitor connector,PEEK,Cosmetic
+AXF-10583,RF Match,B,Released,Match display panel housing,Stainless steel 304,Standard
+AXF-10729,ESC/Chuck,A,Released,Chuck insulator ring port block,Aluminium 6061,Safety-Critical
+AXF-10045,ESC/Chuck,B,Released,Coolant supply line bearing,Bearing steel,Cosmetic
+AXF-10684,Robotics/EFEM,B,Released,Robot linear track bearing,Silicon nitride,Standard
+AXF-10854,Robotics/EFEM,Rev B,Released,Wafer mapping sensor shaft,Stainless steel 304,Standard
+AXF-10488,Vacuum Chamber,Rev C,Released,Lid clamp assembly,Assembly,Standard
+AXF-10116,ESC/Chuck,A,Released,Shadow ring coolant tube,Copper C101,Standard
+AXF-10033,Gas Delivery,Rev A,Released,Gas box frame port block,Aluminium 6061,Critical
+AXF-10823,Gas Delivery,D,Released,Gas panel door flange,316L SS,Standard
+AXF-10632,Robotics/EFEM,B,Released,Robot base plate shaft,Stainless steel 304,Critical
+AXF-10234,Robotics/EFEM,B,Released,EFEM light curtain spacer,PEEK,Standard
+AXF-10381,Vacuum Chamber,REV-A,Released,Exhaust baffle spacer,PEEK,Standard
+AXF-10282,Robotics/EFEM,Rev B,Released,Robot cable carrier arm link,Aluminium 6061,Cosmetic
+AXF-10814,Vacuum Chamber,C,Released,Chamber wall heater coolant tube,Cu C101,Critical
+AXF-10817,Vacuum Chamber,Rev B,Released,Chamber wall heater flange,Stainless steel 316L,Standard
+AXF-10895,Gas Delivery,A,Released,Gas filter assembly,Assembly,Standard
+AXF-10624,Vacuum Chamber,rev b,Released,Chamber drain assembly,Assembly,Standard
+AXF-10750,Gas Delivery,Rev A,Released,Gas feedthrough housing,Aluminium 6061,Standard
+axf-10693,ESC/Chuck,Rev C,Obsolete,Coolant return line O-ring seal (previous version),FKM,Standard
+AXF-10844,RF Match,A,Released,Voltage and current probe assembly,Assembly,Standard
+AXF-10082,ESC/Chuck,A,Released,Edge ring coolant tube,Aluminium 6061,Critical
+AXF-10156,ESC/Chuck,B,Released,Edge ring sensor,Stainless steel 316L,Critical
+AXF-10713,RF Match,B,Released,Trial conductor,Aluminium 6061,Standard
+AXF-10001,Gas Delivery,b,Released,Helium backside line mounting bracket,Aluminium 6061,Critical
+AXF-10593,Gas Delivery,A,Obsolete,Gas tube support port block (previous version),Stainless steel 316L,Standard
+AXF-10134,Vacuum Chamber,A,Obsolete,Endpoint window spacer (previous version),Aluminium 6061,Standard
+AXF-10142,Gas Delivery,B,Released,Gas stick gas tube,Stainless steel 316L,Critical
+AXF-10267,Gas Delivery,Rev A,Released,Gas ring cover plate,Aluminium 6061,Standard
+AXF-10822,Gas Delivery,A,Released,Mass flow controller sensor,Stainless steel 316L,Critical
+AXF-10013,Robotics/EFEM,Rev C,Released,Robot upper arm housing,Stainless steel 304,Critical
+AXF-10351,RF Match,B,Released,Match interlock switch assembly,Assembly,Standard
+AXF-10848,Gas Delivery,Rev A,Released,Purge valve O-ring seal,FFKM,Standard
+AXF-10511,ESC/Chuck,E,Draft,Lift pin sensor,Stainless steel 316L,Standard
+AXF-10054,Vacuum Chamber,D,Released,Viewport window housing,Stainless steel 304,Standard
+AXF-10750,Gas Delivery,Rev A,Released,Gas feedthrough housing,Aluminium 6061,Standard
+AXF-10217,N/A,C,Released,Coolant return line coolant tube,Stainless steel 316L,Cosmetic
+AXF-10121,Gas Delivery,A,Released,Gas filter gas tube,Stainless steel 316L,Safety-Critical
+AXF-10026,Gas Delivery,rev b,Obsolete,Gas box exhaust duct O-ring seal (previous version),FFKM,Standard
+AXF-10206,,C,Released,Chamber liner coolant tube,Copper C101,Safety-Critical
+AXF-10178,N/A,B,Released,Capacitor stepper drive coolant tube,Stainless steel 316L,Standard
+AXF-10463,ESC/Chuck,D,Released,Chuck alignment fixture shaft,304 SS,Standard
+AXF-10619,ESC/Chuck,a,Released,Lift pin actuator flange,316L SS,Critical
+AXF-10480,Gas Delivery,D,Released,Gas weldment mounting bracket,SS304,Standard
+AXF-10388,Gas Delivery,b,Released,Gas ring assembly,Assembly,Standard
+AXF-10342,,B,Released,Robot upper arm mounting bracket,Stainless steel 304,Critical
+AXF-10141,ESC/Chuck,A,Released,Pedestal seal plate heater element,Nickel alloy 625,Standard
+AXF-10562,Robotics/EFEM,REV-C,Released,Load port door housing,304 SS,Critical
+AXF-10461,Gas Delivery,REV-B,Released,Pneumatic valve bank O-ring seal,FKM,Standard
+AXF-10365,Gas Delivery,rev b,Released,Helium backside line cover plate,Aluminum 6061,Standard
+AXF-10077,Vacuum Chamber,A,Released,Vent valve coolant tube,Stainless steel 316L,Standard
+AXF-10083,Vacuum Chamber,Rev C,Released,Upper liner shaft,Stainless steel 304,Standard
+AXF-10069,ESC/Chuck,B,Released,Coolant quick connect coolant tube,Aluminium 6061,Critical
+AXF-10218,,C,Released,Chamber frame assembly,Assembly,Critical
+AXF-10754,Gas Delivery,D,Released,Purge valve assembly,Assembly,Critical
+AXF10496,Gas Delivery,Rev B,Released,Showerhead backing plate assembly,Assembly,Standard
+AXF-10253,Vacuum Chamber,D,Released,Lid clamp heater element,Nickel alloy 625,Standard
+AXF-10079,Robotics/EFEM,B,Released,Robot forearm assembly,Assembly,Standard
+AXF-10499,Gas Delivery,A,Released,Pneumatic valve bank sensor,Stainless steel 316L,Standard
+AXF-10284,ESC/Chuck,C,Released,Shadow ring flange,Al 6061-T6,Critical
+AXF-10538,Gas Delivery,B,Released,Leak sensor assembly,Assembly,Standard
+AXF-10382,RF Match,C,Released,RF window housing,Stainless steel 304,Cosmetic
+AXF-10841,Robotics/EFEM,A,Released,EFEM door interlock assembly,,Standard
+AXF-10887,ESC/Chuck,Rev B,Released,Coolant supply line heater element,Nickel alloy 625,Cosmetic
+AXF-10652,RF Match,Rev B,Released,Match mounting frame sensor,Stainless steel 316L,Critical
+AXF-10071,Vacuum Chamber,B,Released,Lid clamp O-ring seal,FKM,Standard
+AXF-10502,ESC/Chuck,Rev B,Released,Chuck clamp ring mounting bracket,Stainless steel 304,Standard
+AXF-10687,RF Match,B,Released,RF shield enclosure cover plate,Aluminium 6061,Cosmetic
+AXF-10195,Vacuum Chamber,B,Released,Upper liner coolant tube,316L SS,Standard
+AXF-10067,Gas Delivery,rev b,Obsolete,Gas shutoff valve O-ring seal (previous version),,Standard
+AXF-10759,Gas Delivery,d,Released,Gas cabinet fan mounting bracket,Stainless steel 304,Standard
+AXF-10400,,REV-A,Released,EFEM light curtain shaft,Stainless steel 304,Cosmetic
+AXF-10090,RF Match,Rev B,Released,RF input connector coolant tube,Copper C101,Critical
+AXF-10743,Vacuum Chamber,B,Released,Chamber drain heater element,Nickel alloy 625,Standard
+AXF-10616,ESC/Chuck,C,Draft,Trial heater element,Aluminium 6061,Critical
+AXF-10200,Gas Delivery,D,Released,Gas weldment housing,Stainless steel 304,Critical
+AXF-10481,Vac Chamber,C,Released,Pumping ring spacer,unknown,Standard
+AXF-10490,Gas Delivery,A,Released,Showerhead backing plate O-ring seal,FFKM,Standard
+AXF-10301,Gas Delivery,A,Released,Gas box exhaust duct cover plate,Aluminium 6061,Safety-Critical
+AXF-10436,ESC/Chuck,A,Draft,Trial insulator,Al 6061-T6,Standard
+AXF-10718,Vacuum Chamber,Rev C,Draft,Viewport window heater element,Nickel alloy 625,Standard
+AXF-10254,ESC/Chuck,D,Released,Pedestal seal plate assembly,Assembly,Cosmetic
+AXF-10534,RF match,Rev B,Released,High voltage insulator stack spacer,PEEK,Standard
+AXF-10081,Vacuum Chamber,A,Released,Chamber frame housing,Stainless steel 304,Standard
+AXF-10395,Robotics/EFEM,Rev B,Released,Buffer station assembly,Assembly,Standard
+AXF-10826,Robotics/EFEM,REV-B,Released,EFEM door interlock arm link,Aluminum 6061,Standard
+AXF-10500,ESC/Chuck,B,Released,Chuck temperature probe coolant tube,Stainless steel 316L,Critical
+AXF-10368,Gas Delivery,C,Released,Gas stick port block,SS316L,Critical
+AXF-10330,Vacuum Chamber,B,Released,Chamber frame O-ring seal,FFKM,Standard
+AXF-10647,Vacuum Chamber,C,Released,Slit valve door O-ring seal,FKM,Cosmetic
+AXF-10038,Gas Delivery,Rev C,Draft,Gas regulator gas tube,Stainless steel 316L,Critical
+AXF-10057,Gas Delivery,A,Released,Gas inlet flange mounting bracket,Stainless steel 304,Standard
+AXF-10631,,B,Released,Gas shutoff valve mounting bracket,Aluminium 6061,Critical
+AXF-10012,esc/chuck,Rev D,Released,Chuck base plate mounting bracket,304 SS,Critical
+AXF-10669,RF Match,Rev D,Released,Capacitor stepper drive assembly,Assembly,Critical
+AXF-10032,Robotics/EFEM,B,Released,Robot motor cover plate,Stainless steel 304,Standard
+AXF-10603,,rev b,Released,Edge ring shaft,Stainless steel 304,Standard
+AXF-10639,RF Match,A,Released,RF grounding gasket sensor,Stainless steel 316L,Standard
+AXF-10129,ESC/Chuck,B,Released,High voltage electrode bearing,Silicon nitride,Standard
+AXF-10314,RF Match,REV-D,Released,Generator cable clamp housing,Aluminium 6061,Cosmetic
+AXF-10197 ,Vacuum Chamber,rev b,Released,Roughing pump heater element,Nickel alloy 625,Safety-Critical
+AXF-10883,Robotics/EFEM,C,Released,EFEM frame shaft,SS304,Standard
+AXF-10567,Vacuum Chamber,A,Released,Roughing pump flange,Aluminium 6061,Standard
+AXF-10000,ESC/Chuck,a,Draft,Prototype port block,Aluminum 6061,Standard
+AXF-10767,Vacuum Chamber,rev d,Released,Foreline coolant tube,Stainless steel 316L,Safety-Critical
+AXF-10406,N/A,rev c,Released,Robot motor assembly,Assembly,Standard
+AXF-10424,Robotics/EFEM,B,Released,EFEM frame cover plate,304 SS,Safety-Critical
+AXF-10102,Vacuum Chamber,c,Released,Chamber lid sensor,Stainless steel 316L,Critical
+AXF-10324,Vacuum Chamber,A,Released,Chamber lid coolant tube,Cu C101,Critical
+AXF-10646,ESC/Chuck,B,Released,Chuck base plate O-ring seal,FFKM,Critical
+AXF-10084,Vac Chamber,B,Released,Process kit ring spacer,PEEK,Standard
+AXF-10683,RF Match,C,Released,Match interlock switch housing,Stainless steel 304,Critical
+AXF-10889,RF_Match,B,Released,RF grounding gasket housing,AL6061,Standard
+AXF-10829,Gas Delivery,D,Released,Bubbler cabinet flange,SS316L,Critical
+AXF-10821,Vacuum Chamber,a,Released,Process kit ring assembly,Assembly,Standard
+AXF-10565,Gas Delivery,B,Released,Showerhead backing plate cover plate,Al 6061-T6,Standard
+AXF-10470,RF match,C,Released,Variable tuning capacitor conductor,Copper C101,Safety-Critical
+AXF-10422,Vacuum Chamber,B,Released,Chamber lid mounting bracket,unknown,Cosmetic
+AXF-10667,Robotics/EFEM,B,Released,Robot linear track arm link,Aluminium 6061,Critical
+AXF-10635,ESC/Chuck,B,Released,Ceramic chuck puck O-ring seal,FFKM,Standard
+AXF-10587,Gas Delivery,REV-D,Released,Gas regulator cover plate,Aluminium 6061,Cosmetic
+AXF-10633,Vacuum Chamber,C,Released,Turbo pump coolant tube,Aluminium 6061,Cosmetic
+AXF-10088,Gas Delivery,rev d,Released,Leak sensor cover plate,Stainless steel 304,Standard
+AXF-10295,Vacuum Chamber,Rev D,Released,Upper liner mounting bracket,AL6061,Critical
+AXF-10305,RF Match,B,Draft,Trial conductor,Al 6061-T6,Standard
+AXF-10326,Gas Delivery,B,Released,Pneumatic valve bank assembly,Assembly,Standard
+AXF10522,Gas Delivery,B,Released,Gas box exhaust duct O-ring seal,FFKM,Standard
+AXF-10532,Robotics/EFEM,B,Released,Vacuum wand mounting bracket,Stainless steel 304,Cosmetic
+AXF-10192,Vacuum Chamber,REV-C,Released,Lid lift actuator O-ring seal,FFKM,Standard
+AXF-10870,Robotics/EFEM,Rev C,Released,Wafer aligner bearing,Silicon nitride,Safety-Critical
+AXF-10835,RF_Match,A,Released,Match control board cover plate,Aluminum 6061,Standard
+AXF-10367,ESC/Chuck,B,Released,Pedestal seal plate coolant tube,OFHC Copper,Standard
+AXF-10697,ESC/Chuck,B,Released,Pedestal cable carrier heater element,Nickel alloy 625,Standard
+AXF-10287,Vacuum Chamber,A,Released,Ion gauge spacer,PEEK,Critical
+AXF-10230,ESC/Chuck,C,Released,Chuck coolant manifold shaft,Stainless steel 304,Standard
+AXF-10257,Gas Delivery,a,Obsolete,Mass flow controller port block (previous version),Aluminium 6061,Critical
+AXF-10643,Gas Delivery,C,Obsolete,Gas mixing block gas tube (previous version),Stainless steel 316L,Standard
+AXF-10374,Gas Delivery,B,Released,Gas cabinet fan assembly,Assembly,Standard
+AXF-10486,Gas Delivery,REV-A,Released,Helium backside line housing,Stainless steel 304,Standard
+AXF-10092,Robotics/EFEM,C,Released,Robot upper arm shaft,304 SS,Standard
+AXF-10444 ,Gas Delivery,Rev A,Released,Pneumatic valve bank mounting bracket,Aluminium 6061,Standard
+axf-10855,Gas Delivery,A,Released,Gas box exhaust duct mounting bracket,Stainless steel 304,Safety-Critical
+AXF-10882,ESC/Chuck,A,Released,Pedestal bellows sensor,SS316L,Safety-Critical
+AXF-10423,Vacuum Chamber,B,Released,Turbo pump sensor,Stainless steel 316L,Critical
+AXF-10336,Gas Delivery,A,Released,Gas inlet flange gas tube,SS316L,Safety-Critical
+AXF-10648,Robotics/EFEM,A,Released,Wafer cassette stage sensor,Stainless steel 316L,Cosmetic
+AXF-10239,Gas Delivery,rev a,Released,Showerhead backing plate port block,Aluminum 6061,Standard
+AXF-10445,Vacuum Chamber,Rev A,Obsolete,Chamber wall heater coolant tube (previous version),Copper C101,Standard
+AXF-10725,RF match,B,Released,Generator cable clamp conductor,Copper C101,Critical
+AXF-10845,RF Match,Rev C,Released,RF grounding gasket mounting bracket,Stainless steel 304,Standard
+AXF-10281,ESC/Chuck,A,Obsolete,Pedestal cable carrier O-ring seal (previous version),FKM,Standard
+AXF-10345,ESC/Chuck,D,Released,Chuck lift spindle shaft,Stainless steel 304,Critical
+AXF-10154,Vacuum Chamber,c,Released,Throttle valve O-ring seal,FFKM,Safety-Critical
+AXF-10437,,A,Released,Chamber ground ring housing,Aluminium 6061,Standard
+AXF-10182,,REV-B,Released,Helium backside line O-ring seal,FFKM,Standard
+AXF-10579,Vacuum Chamber,Rev B,Released,Viewport window mounting bracket,AL6061,Standard
+AXF-10179,Robotics/EFEM,Rev A,Released,Wafer mapping sensor connector,PEEK,Standard
+AXF-10066,N/A,A,Released,Foreline trap cover plate,AL6061,Standard
+AXF-10698,ESC/Chuck,A,Released,Chuck alignment fixture assembly,Assembly,Standard
+AXF-10394 ,RFMatch,b,Released,RF shield enclosure spacer,PEEK,Standard
+AXF-10831,ESC/Chuck,B,Released,Chuck filter box flange,Stainless steel 316L,N/A
+AXF-10020,,Rev A,Released,Leak sensor housing,Stainless steel 304,Cosmetic
+AXF-10085,Vacuum Chamber,Rev B,Released,Load lock door sensor,Stainless steel 316L,Standard
+AXF-10833,,B,Released,RF grounding gasket conductor,Copper C101,Critical
+AXF-10444 ,Gas Delivery,Rev A,Released,Pneumatic valve bank mounting bracket,Aluminium 6061,Standard
+AXF-10308,RF Match,C,Released,Match mounting frame mounting bracket,Aluminium 6061,Standard
+AXF-10504,ESC/Chuck,D,Released,Chuck lift spindle assembly,unknown,Critical
+AXF-10164,,Rev B,Released,Phase detector insulator,Alumina,Standard
+AXF-10842,RF Match,C,Released,RF window mounting bracket,Stainless steel 304,Standard
+AXF-10324,Vacuum Chamber,Rev B,Released,Chamber lid coolant tube,OFHC Copper,Critical
+AXF-10279,Vacuum Chamber,REV-B,Obsolete,Chamber ground ring housing (previous version),Aluminium 6061,Standard
+AXF-10622,ESC/Chuck,Rev B,Released,Shadow ring mounting bracket,SS304,Standard
+AXF-10433,RF Match,REV-C,Released,Match display panel mounting bracket,304 SS,Safety-Critical
+AXF-10629,ESC,Rev B,Released,Coolant quick connect sensor,Stainless steel 316L,Standard
+AXF-10245,Robotics/EFEM,C,Obsolete,Robot base plate shaft (previous version),Stainless steel 304,Standard
+AXF-10186,Robotics/EFEM,B,Released,Robot wrist shaft,Stainless steel 304,Standard
+AXF-10530,Vacuum Chamber,A,Released,Chamber ground ring coolant tube,unknown,Standard
+AXF-10290,ESC/Chuck,C,Released,Chuck base plate port block,Stainless steel 316L,Standard
+AXF-10097,robotics/efem,REV-B,Released,EFEM fan filter unit connector,PEEK,Standard
+AXF-10288,,rev b,Released,Focus ring bearing,Silicon nitride,Critical
+AXF-10015,Vacuum Chamber,REV-A,Released,Capacitance manometer assembly,Assembly,Standard
+AXF-10087,Vacuum Chamber,Rev B,Released,Isolation gate valve housing,Stainless steel 304,Cosmetic
+AXF-10409,ESC,B,Released,Pedestal cable carrier assembly,Assembly,Standard
+AXF-10775,ESC/Chuck,Rev B,Released,Spare port block,Aluminium 6061,Critical
+AXF-10349,Gas Delivery,C,Obsolete,Gas ring cover plate (previous version),Aluminium 6061,Safety-Critical
+AXF-10061,RF Match,C,Released,Match water plate cover plate,SS304,Standard
+AXF-10378,ESC/Chuck,B,Released,Chuck insulator ring heater element,Nickel alloy 625,Critical
+axf-10408,RF Match,a,Released,Tuning rack spacer,Aluminium 6061,Standard
+AXF-10118,Vacuum Chamber,Rev D,Released,Chamber body flange assembly,Assembly,Standard
+AXF-10686,vacuum chamber,B,Released,Roughing pump assembly,Assembly,
+AXF-10890,Robotics/EFEM,Rev A,Released,End effector assembly,Assembly,Cosmetic
+AXF-10250,RF match,C,Released,Fixed load capacitor sensor,SS316L,Standard
+AXF-10266,Vacuum Chamber,rev b,Released,Isolation gate valve flange,Aluminium 6061,Safety-Critical
+AXF-10707,RF Match,B,Released,Phase detector cover plate,304 SS,Critical
+AXF-10063,ESC/Chuck,A,Released,Lift pin actuator O-ring seal,FFKM,Standard
+AXF-10148,ESC,A,Released,High voltage electrode mounting bracket,Stainless steel 304,Standard
+AXF-10181,Vacuum Chamber,A,Released,Chamber lid assembly,Assembly,Cosmetic
+AXF-10390,Gas Delivery,B,Obsolete,Gas pressure transducer port block (previous version),Stainless steel 316L,Standard
+AXF-10659,Robotics/EFEM,B,Released,Wafer mapping sensor assembly,Assembly,Standard
+AXF-10744,ESC/Chuck,A,Released,Pedestal motor port block,Aluminium 6061,Standard
+AXF-10434,,B,Released,Lid hinge shaft,Stainless steel 304,Standard
+AXF-10236,Robotics/EFEM,rev b,Released,Robot linear track shaft,Stainless steel 304,Standard
+AXF-10858,RF Match,Rev B,Released,Voltage and current probe insulator,PTFE,Standard
+AXF-10640,Robotics/EFEM,C,Released,Robot belt drive assembly,Assembly,Standard
+AXF-10868,ESC/Chuck,A,Obsolete,Chuck pedestal shaft (previous version),Stainless steel 304,Critical
+AXF-10517,RF Match,B,Released,Match mounting frame coolant tube,Stainless steel 316L,Standard
+AXF-10262,RF Match,D,Released,Fixed load capacitor connector,PEEK,Cosmetic
+AXF-10849,Gas Delivery,B,Released,Gas manifold assembly,Assembly,Standard
+AXF-10758,Vacuum Chamber,C,Released,Vent valve housing,Stainless steel 304,Cosmetic
+AXF-10153,Vacuum Chamber,C,Released,Chamber leak check port heater element,Nickel alloy 625,Critical
+AXF-10809,Gas Delivery,d,Released,Gas tube support sensor,316L SS,Cosmetic
+AXF-10888,Gas Delivery,B,Released,Gas panel door cover plate,Aluminium 6061,Standard
+AXF-10528,N/A,Rev A,Released,Chuck RF rod O-ring seal,FFKM,Standard
+AXF-10431,Vacuum Chamber,B,Released,Chamber liner cover plate,,Standard
+AXF-10699,RF Match,B,Released,RF input connector sensor,Stainless steel 316L,
+AXF-10149,Robotics/EFEM,Rev B,Released,EFEM door interlock spacer,PEEK,Standard
+AXF-10839,Gas Delivery,REV-C,Released,Gas manifold cover plate,Stainless steel 304,Standard
+AXF-10554,RF Match,C,Released,RF feedthrough cover plate,Al 6061-T6,N/A
+AXF-10264,ESC/Chuck,C,Released,Prototype sensor,Aluminium 6061,Standard
+AXF-10322,Vacuum Chamber,A,Released,Chamber wall heater O-ring seal,FFKM,Standard
+AXF-10592,Robotics/EFEM,REV-A,Released,EFEM frame spacer,Aluminium 6061,Standard
+AXF-10789,Vacuum Chamber,D,Draft,Chamber frame heater element,Nickel alloy 625,Standard
+AXF-10219,Vacuum Chamber,rev a,Released,Chamber body flange spacer,Aluminium 6061,Standard
+AXF-10286,ESC/Chuck,C,Released,Pedestal cable carrier O-ring seal,FKM,Standard
+AXF-10770,Robotics/EFEM,rev d,Released,Robot shoulder spacer,Aluminium 6061,Critical
+AXF-10493,Robotics/EFEM,Rev D,Released,Wafer sensor assembly,Assembly,Standard
+AXF-10291,RF Match,Rev C,Released,Bias filter spacer,PEEK,Standard
+AXF-10692,RFMatch,rev a,Released,Harmonic filter cover plate,unknown,Standard
+AXF-10111,Gas Delivery,B,Released,Purge valve cover plate,Aluminium 6061,
+AXF-10462,RF Match,REV-A,Released,Match interlock switch insulator,PTFE,Standard
+AXF-10046,RF Match,C,Released,Match control board conductor,Cu C101,Standard
+AXF10542,Vacuum Chamber,C,Released,Lid cooling plate coolant tube,Stainless steel 316L,Standard
+AXF-10104,RF Match,rev b,Released,Match air baffle mounting bracket,AL6061,Standard
+AXF10668,Gas Delivery,B,Released,Gas pressure transducer assembly,Assembly,Safety-Critical
+AXF-10785,RF Match,Rev B,Released,RF output strap spacer,Aluminium 6061,Standard
+AXF-10474,Gas Delivery,Rev D,Released,Gas stick cover plate,Stainless steel 304,Critical
+AXF-10788,Robotics/EFEM,Rev A,Draft,Prototype mounting bracket,Aluminium 6061,Cosmetic
+AXF-10622,ESC/Chuck,C,Draft,Shadow ring mounting bracket,304 SS,Standard
+AXF-10369,ESC/Chuck,A,Released,Chuck pedestal heater element,Nickel alloy 625,Standard
+AXF-10731,N/A,Rev B,Released,Gas manifold flange,Stainless steel 316L,Standard
+AXF-10526,RF Match,D,Released,Match display panel coolant tube,Aluminium 6061,
+AXF-10123,N/A,A,Released,Pumping ring flange,SS316L,Standard
+AXF-10641,ESC/Chuck,b,Released,Edge ring bearing,Silicon nitride,Standard
+AXF-10872,Gas Delivery,rev b,Released,Gas shutoff valve cover plate,,Critical
+AXF-10820 ,RF match,Rev C,Released,RF coil insulator,Alumina,Standard
+AXF-10561,RF Match,D,Released,Capacitor stepper drive connector,PEEK,Standard
+AXF-10793,Vacuum Chamber,Rev D,Draft,Chamber liner heater element,Nickel alloy 625,Critical
+AXF-10027,ESC,B,Released,Chuck temperature probe sensor,Stainless steel 316L,Standard
+AXF-10771,Gas Delivery,Rev A,Released,Gas feedthrough sensor,Stainless steel 316L,Standard
+AXF-10278,Gas Delivery,rev d,Released,Helium backside line assembly,Assembly,Standard
+AXF-10850,RF Match,C,Released,RF input connector assembly,Assembly,Standard
+AXF-10246,Vacuum Chamber,rev b,Released,Chamber ground ring assembly,Assembly,Cosmetic
+AXF-10468,Robotics/EFEM,Rev A,Released,Robot base plate assembly,Assembly,Standard
+AXF-10609,RF Match,C,Obsolete,RF shield enclosure coolant tube (previous version),Al 6061-T6,Critical
+AXF-10766,Vacuum Chamber,B,Released,Slit valve door assembly,Assembly,Standard
+AXF-10491,Robotics/EFEM,rev c,Released,EFEM frame bearing,Bearing steel,Standard
+AXF-10604,ESC/Chuck,Rev C,Released,Chuck clamp ring insulator,PTFE,Cosmetic
+AXF-10730,gas delivery,C,Released,Gas panel door assembly,Assembly,Standard
+AXF-10145,Vacuum Chamber,rev d,Released,Roughing pump mounting bracket,Stainless steel 304,Safety-Critical
+AXF-10869,ESC / Chuck,C,Released,Pedestal seal plate flange,SS316L,Standard
+AXF-10360,ESC/Chuck,A,Released,Chuck pedestal mounting bracket,Stainless steel 304,Standard
+AXF-10458,,Rev C,Released,Coolant return line mounting bracket,Al 6061-T6,Standard
+AXF-10724,ESC/Chuck,rev b,Released,Shadow ring assembly,Assembly,Critical
+AXF-10248,Gas Delivery,rev b,Released,Helium backside line port block,Aluminium 6061,Standard
+AXF-10623,ESC,B,Released,Lift pin actuator heater element,Nickel alloy 625,Critical
+AXF-10795,Vacuum Chamber,rev b,Released,Throttle valve assembly,Assembly,Standard
+AXF-10236,Robotics/EFEM,rev b,Released,Robot linear track shaft,Stainless steel 304,Standard
+AXF-10786,ESC/Chuck,B,Released,High voltage electrode O-ring seal,FKM,Standard
+AXF-10203,Gas Delivery,Rev C,Released,Final valve cover plate,AL6061,Critical
+AXF-10171,ESC/Chuck,B,Released,Pedestal motor insulator,,Standard
+AXF10455,RF match,b,Released,Harmonic filter coolant tube,Stainless steel 316L,Cosmetic
+AXF-10791,Robotics/EFEM,D,Released,Wafer cassette stage arm link,Aluminum 6061,Cosmetic
+AXF-10800,ESC/Chuck,B,Released,Chuck temperature probe O-ring seal,FKM,Critical
+AXF-10170,RF match,B,Draft,Spare mounting bracket,Aluminium 6061,Standard
+AXF-10217,ESC/Chuck,Rev B,Released,Coolant return line coolant tube,Stainless steel 316L,Cosmetic
+AXF-10100,,d,Released,Lid lift actuator spacer,Aluminium 6061,Standard
+AXF-10721,Vacuum Chamber,B,Released,Lid cooling plate mounting bracket,Stainless steel 304,Standard
+AXF-10269,Gas Delivery,C,Released,Gas inlet flange sensor,Stainless steel 316L,Standard
+AXF-10509,Robotics/EFEM,Rev A,Released,EFEM fan filter unit cover plate,Stainless steel 304,Standard
+AXF-10827,Vacuum Chamber,rev d,Released,Vent valve spacer,PEEK,Standard
+AXF-10080,Gas Delivery,C,Released,Pneumatic valve bank gas tube,SS316L,Standard
+AXF-10451,RF Match,C,Released,Variable tuning capacitor sensor,Stainless steel 316L,Standard
+AXF-10505,Gas Delivery,c,Released,Gas weldment O-ring seal,FKM,Cosmetic
+AXF-10606,N/A,B,Released,Chamber drain O-ring seal,FKM,Standard
+AXF-10140,Vacuum Chamber,C,Released,Pressure relief shaft,Stainless steel 304,Standard
+AXF-10363,Vacuum Chamber,B,Released,Isolation gate valve mounting bracket,Aluminium 6061,Safety-Critical
+AXF-10183,Vacuum Chamber,B,Released,Throttle valve shaft,SS304,Cosmetic
+AXF-10737,Gas Delivery,Rev C,Released,Gas feedthrough gas tube,Stainless steel 316L,Standard
+AXF-10796,Gas Delivery,B,Released,Gas line heater jacket housing,Aluminium 6061,Standard
+AXF-10226,Gas-Delivery,C,Released,Showerhead assembly,Assembly,Standard
+AXF-10150,Vacuum Chamber,A,Released,Lid cooling plate O-ring seal,FFKM,Critical
+AXF-10384,Vacuum Chamber,Rev B,Released,Load lock door coolant tube,OFHC Copper,Standard
+AXF-10782,Robotics/EFEM,A,Released,Wafer sensor connector,PEEK,Standard
+AXF-10213,ESC/Chuck,Rev B,Released,Pedestal cable carrier sensor,Stainless steel 316L,Critical
+AXF-10564,RF Match,B,Released,High voltage insulator stack coolant tube,Stainless steel 316L,Standard
+AXF-10780,Robotics/EFEM,rev a,Released,Load port latch mounting bracket,Aluminium 6061,Standard
+AXF-10240,Gas Delivery,REV-B,Released,Gas feedthrough assembly,Assembly,Critical
+AXF-10191,Robotics/EFEM,D,Released,EFEM door interlock housing,Aluminium 6061,Standard
+AXF-10293,RF Match,D,Released,Tuning rack mounting bracket,Stainless steel 304,Standard
+AXF-10165,Vacuum Chamber,Rev A,Released,Chamber liner mounting bracket,Stainless steel 304,Standard
+AXF-10770,Robotics/EFEM,C,Released,Robot shoulder spacer,Aluminium 6061,Critical
+AXF-10309,Gas Delivery,Rev B,Obsolete,Showerhead O-ring seal (previous version),FKM,Standard
+AXF-10473,Vacuum Chamber,B,Released,Chamber lid O-ring seal,FKM,Standard
+AXF-10407,Vacuum Chamber,C,Released,Chamber body flange O-ring seal,FKM,Standard
+AXF-10413,ESC/Chuck,C,Obsolete,Chuck insulator ring insulator (previous version),Alumina,Standard
+AXF-10680,Vacuum Chamber,Rev B,Released,Load lock door O-ring seal,FFKM,Critical
+AXF-10383,RF Match,B,Released,RF shield enclosure insulator,PTFE,Standard
+AXF-10375,Gas Delivery,b,Released,Showerhead backing plate mounting bracket,Aluminum 6061,Standard
+AXF-10275,Vacuum Chamber,A,Released,Throttle valve flange,Stainless steel 316L,Standard
+AXF-10209,Vacuum Chamber,Rev C,Released,Upper liner assembly,Assembly,Standard
+AXF-10708,RF Match,Rev B,Released,Capacitor stepper drive cover plate,Aluminium 6061,Standard
+AXF-10798,Gas Delivery,Rev A,Released,Purge valve housing,TBD,
+AXF-10205,Vacuum Chamber,Rev B,Released,Lid lift actuator assembly,Assembly,Standard
+AXF-10202,RF Match,B,Released,RF feedthrough connector,Copper C101,Cosmetic
+AXF-10029,Vacuum Chamber,Rev A,Released,Chamber body flange housing,Aluminium 6061,Critical
+AXF-10337,ESC/Chuck,B,Released,Chuck insulator ring insulator,Alumina,Standard
+AXF-10399,Gas Delivery,B,Released,Gas ring O-ring seal,FKM,Standard
+AXF-10414,Robotics/EFEM,c,Obsolete,Robot base plate cover plate (previous version),AL6061,Standard
+AXF-10199,Robotics/EFEM,B,Released,Robot linear track connector,OFHC Copper,Standard
+AXF-10588,Robotics/EFEM,C,Released,Robot forearm mounting bracket,Al 6061-T6,Safety-Critical
+AXF-10316,Vacuum Chamber,A,Released,Process kit ring cover plate,AL6061,Critical
+AXF-10847,RF Match,D,Released,Fixed load capacitor mounting bracket,Aluminum 6061,Cosmetic
+AXF-10674,ESC / Chuck,REV-A,Released,Chuck filter box assembly,Assembly,Standard
+AXF-10781,ESC/Chuck,Rev C,Released,Backside helium port port block,316L SS,Standard
+AXF-10700,ESC/Chuck,A,Released,Pedestal motor assembly,Assembly,Standard
+AXF-10130,Robotics/EFEM,REV-B,Released,Wafer cassette stage shaft,Stainless steel 304,Standard
+AXF-10688,ESC/Chuck,D,Released,Chuck temperature probe heater element,Nickel alloy 625,Standard
+AXF-10786,ESC/Chuck,A,Released,High voltage electrode O-ring seal,FKM,Standard
+AXF-10865,RF Match,B,Released,Variable tuning capacitor housing,Stainless steel 304,Critical
+AXF-10235,Gas Delivery,Rev A,Released,Gas box exhaust duct assembly,Assembly,Critical
+AXF-10574,Vacuum Chamber,A,Released,Chamber wall heater housing,Aluminium 6061,Standard
+AXF-10885,Robotics/EFEM,C,Released,Load port door connector,PEEK,Critical
+AXF-10489,Robotics/EFEM,C,Obsolete,Load port latch bearing (previous version),Silicon nitride,N/A
+AXF-10010,ESC/Chuck,Rev A,Released,Chuck base plate coolant tube,Stainless steel 316L,Standard

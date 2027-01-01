@@ -1,0 +1,89 @@
+AXIOMFAB SYSTEMS
+MODULE INTERFACE CONTROL DOCUMENT
+
+Document No.   : ICD-ENG-014
+Revision       : Q2-2024
+Effective Date : 01 April 2024
+Owner          : Systems Engineering
+Applies To     : RF Match, Vacuum Chamber, Gas Delivery, ESC/Chuck, Robotics/EFEM
+Review Cycle   : Quarterly
+Read With      : STD-ENG-030 DFx Virtual Review Standard, Design Review Edition
+
+
+1. PURPOSE
+
+1.1 This document defines the rules for parts that connect to each other, within a module or across two modules.
+1.2 An interface is any connection through which force, signal, power, gas, coolant or vacuum passes between two assemblies.
+
+
+2. RELATIONSHIP TYPES
+
+2.1 The product structure uses five relationship types:
+
+    parent_of             The source assembly contains the target part.
+    mates_with            The two parts are in physical contact through a joint. The order has no meaning.
+    interfaces_with       The two parts exchange load, signal, power or a medium. The order has no meaning.
+    supersedes            The source part replaces the target part.
+    shares_coolant_with   The two parts are wetted by the same coolant loop. The order has no meaning.
+
+2.2 Some older records use child_of and superseded_by. These state the relationship from the other side. Reverse the two parts when converting them to parent_of and supersedes.
+2.3 For a relationship whose order has no meaning, A to B and B to A are the same record.
+2.4 A part cannot have a relationship with itself.
+
+
+3. MATING TOLERANCES AND FASTENER TORQUE
+
+3.1 Gap limits by joint type are given in STD-ENG-030 Section 3.6.
+3.2 Tightening torque for bolted joints:
+
+    Fastener    Minimum     Maximum
+    M4          2.5 Nm      3.3 Nm
+    M5          5.0 Nm      6.5 Nm
+    M6          8.5 Nm      11.0 Nm
+    M8          20.0 Nm     27.0 Nm
+    M10         40.0 Nm     53.0 Nm
+
+3.3 Torque is compared in newton metres, with 1 Nm = 8.8507 in-lb. Gaps are compared in millimetres, with 1,000 um = 1 mm. A number with no unit is already in Nm or mm.
+3.4 After a conversion, a difference from a limit of 0.05 or less is rounding and is not an issue.
+
+
+4. MEDIUM AND PRESSURE LIMITS
+
+4.1 The pressure recorded on an interface must not exceed these limits:
+
+    Medium            Maximum working pressure
+    Coolant           6.0 bar
+    Process gas       7.0 bar
+    Compressed air    8.0 bar
+
+4.2 Mechanical, Signal, RF power and Vacuum interfaces do not carry a pressure value.
+4.3 A pressure above the limit is a confirmed interface issue.
+
+
+5. COOLANT LOOP MATERIALS
+
+5.1 Aluminium and copper must not be wetted by the same coolant loop, because the two metals corrode each other through the coolant.
+5.2 Stainless steel may share a loop with either metal.
+5.3 Two parts linked by shares_coolant_with, one of aluminium and the other of copper, are a confirmed interface issue. If either material is blank, the check needs human review.
+
+
+6. GAS AND VACUUM INTERFACES
+
+6.1 Parts wetted by process gas are made of stainless steel 316L unless Process Engineering has accepted another material in writing.
+6.2 A new or modified vacuum joint needs a helium leak check. The maximum leak rate is 1 x 10^-9 mbar litre per second.
+6.3 An O-ring is replaced, not reused, whenever its joint is opened.
+
+
+7. CHANGES THAT CROSS A MODULE BOUNDARY
+
+7.1 A change affects an interface when it alters a part on either side of it.
+7.2 When affected parts belong to two or more modules, the owners of all those modules must review the change.
+7.3 The review lists each crossing by relationship ID, with the module on each side and the medium.
+
+
+8. REVISION HISTORY
+
+    Q4-2023   Rule on aluminium and copper in one coolant loop added (5.1).
+    Q2-2024   Torque range for M10 fasteners corrected.
+
+End of ICD-ENG-014

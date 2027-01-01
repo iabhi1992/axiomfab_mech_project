@@ -1,0 +1,621 @@
+﻿ecn_number,title,change_class,safety_related,platform,status,opened_date,released_date,effectivity,implement_by,affected_parts,related_spec,spec_revision,responsible_site
+ECN-23-0001,Change material of heater jacket,Class I,No,CMP-3,Released,2023-07-03,2023-07-11,Serial M1562 onward,2023-08-10,"AXF-10354, AXF-10672, AXF-10426",SPEC-1056,C,US-AUS
+ECN-23-0002,Replace cable harness,Class I,No,Depo-9,Released,2023-07-03,2023-07-13,Serial D4279 onward,2023-08-12,"AXF-10355, AXF-10758",SPEC-1024,A,IN-BLR
+ECN-23-0003,Change material of heater jacket,Class I,No,Etch-X,Released,2023-07-04,2023-07-17,Serial C3793 onward,2023-08-16,AXF-10567,SPEC-1046,B,IN-BLR
+ECN-23-0004,Add locating pin to heater jacket,Class II,No,Depo-9,Released,2023-07-04,2023-07-19,Date 2023-08-18,2023-09-17,AXF-10129,SPEC-1079,C,IN-BLR
+ECN-23-0005,Update assembly note for robot arm cover,Class III,No,Etch-X,Released,2023-07-04,2023-07-12,Immediate,2023-07-27,AXF-10227,SPEC-1172,C,SG
+ECN-23-0006,Replace robot arm cover,Class I,No,Depo-9,Cancelled,2023-07-06,,,,AXF-10298,SPEC-1131,F,IN-BLR
+ECN-23-0007,Change surface finish of pressure regulator,Class II,No,Etch-X,Released,2023-07-06,2023-07-12,Date 2023-08-11,2023-09-10,AXF-10455,SPEC-1035,D,IN-BLR
+ECN-23-0008,Change supplier of RF connector,Class II,No,Metro-7,Released,2023-07-07,2023-07-20,Date 2023-08-03,2023-09-18,"AXF-10758, AXF-10352",SPEC-1178,G,US-AUS
+ECN-23-0009,Change surface finish of chamber lid,Class II,No,Etch-X,Released,2023-07-07,2023-07-19,Date 2023-08-18,2023-09-17,"AXF-10264, AXF-10108, AXF-10345",SPEC-1050,D,IN-BLR
+ECN-23-0010,Add locating pin to gas line fitting,Class II,No,Etch-X,Released,2023-07-07,2023-07-19,Date 2023-09-02,2023-09-17,AXF-10863,SPEC-1056,D,SG
+ECN-23-0011,Replace gas filter,Class I,No,Metro-7,Released,2023-07-10,2023-07-20,Serial M2812 onward,2023-08-19,"AXF-10344, AXF-10123",SPEC-1077,F,US-AUS
+ECN-23-0012,Add locating pin to pump mount,Class II,No,Depo-9,Released,2023-07-10,2023-07-17,Date 2023-08-31,2023-09-15,AXF-10526,SPEC-1123,F,SG
+ECN-23-0013,Change material of gas filter,Class I,No,Etch-X,Released,2023-07-10,2023-07-17,Serial D4347 onward,2023-08-16,"AXF-10370, AXF-10301",SPEC-1055,E,US-AUS
+ECN-23-0014,Replace safety relay,Class I,Yes,Etch-X,Released,2023-07-10,2023-07-24,Immediate,2023-08-23,"AXF-10429, AXF-10468, AXF-10342",SPEC-1125,E,IN-BLR
+ECN-23-0015,Add locating pin to cable harness,Class II,No,Etch-X,Released,2023-07-10,2023-07-19,Date 2023-08-18,2023-09-17,AXF-10326,SPEC-1096,E,IN-BLR
+ECN-23-0016,Correct drawing of throttle valve,Class III,No,CMP-3,Released,2023-07-11,2023-07-27,Immediate,2023-08-11,"AXF-10820, AXF-10822",SPEC-1143,G,US-AUS
+ECN-23-0017,Update assembly note for chamber lid,Class III,No,CMP-3,Released,2023-07-11,2023-07-24,Immediate,2023-08-08,"AXF-10270, AXF-10270, AXF-10532",SPEC-1109,E,SG
+ECN-23-0018,Redesign gas filter,Class I,No,CMP-3,Released,2023-07-12,2023-07-28,Serial D1452 onward,2023-08-27,"AXF-10327, AXF-10701, AXF-10378",SPEC-1123,E,SG
+ECN-23-0019,Change material of lift pin,Class I,No,Metro-7,Released,2023-07-12,2023-07-25,Serial E4280 onward,2023-08-24,"AXF-10357, AXF-10861, AXF-10070",SPEC-1047,F,US-AUS
+ECN-23-0020,Add locating pin to throttle valve,Class II,No,Metro-7,Released,2023-07-12,2023-07-21,Date 2023-08-20,2023-09-19,AXF-10741,SPEC-1164,G,US-AUS
+ECN-23-0021,Update assembly note for lift pin,Class III,No,Depo-9,Released,2023-07-12,2023-07-19,Immediate,2023-08-03,AXF-10331,SPEC-1105,A,US-AUS
+ECN-23-0022,Add locating pin to robot arm cover,Class II,No,Depo-9,Released,2023-07-12,2023-07-18,Date 2023-09-01,2023-09-16,"AXF-10843, AXF-10821",SPEC-1026,A,US-AUS
+ECN-23-0023,Change surface finish of throttle valve,Class II,No,Metro-7,Released,2023-07-12,2023-07-24,Date 2023-09-07,2023-09-22,"AXF-10618, AXF-10855",SPEC-1136,A,US-AUS
+ECN-23-0024,Change supplier of gas filter,Class II,No,Depo-9,Released,2023-07-13,2023-07-27,Date 2023-09-10,2023-09-25,AXF-10589,SPEC-1133,F,IN-BLR
+ECN-23-0025,Change supplier of pressure regulator,Class II,No,Depo-9,Released,2023-07-13,2023-07-27,Date 2023-09-10,2023-09-25,"AXF-10494, AXF-10887",SPEC-1079,F,IN-BLR
+ECN-23-0026,Correct part description of O-ring seal,Class III,No,Depo-9,Released,2023-07-13,2023-07-20,Immediate,2023-08-04,AXF-10604,SPEC-1053,G,IN-BLR
+ECN-23-0027,Replace throttle valve,Class I,No,CMP-3,Released,2023-07-14,2023-07-20,Serial C3692 onward,2023-08-19,"AXF-10317, AXF-10629, AXF-10578",SPEC-1088,B,US-AUS
+ECN-23-0028,Update assembly note for robot arm cover,Class III,No,Depo-9,Released,2023-07-14,2023-07-20,Immediate,2023-08-04,AXF-10435,SPEC-1113,F,IN-BLR
+ECN-23-0029,Change surface finish of pressure regulator,Class II,No,CMP-3,Released,2023-07-14,2023-08-01,Date 2023-08-31,2023-09-30,AXF-10605,SPEC-1045,G,US-AUS
+ECN-23-0030,Add locating pin to gas line fitting,Class II,No,Metro-7,Cancelled,2023-07-14,,,,AXF-10397,SPEC-1174,A,IN-BLR
+ECN-23-0031,Add locating pin to pump mount,Class II,No,CMP-3,Released,2023-07-17,2023-07-28,Date 2023-09-11,2023-09-26,AXF-10758,SPEC-1041,E,IN-BLR
+ECN-23-0032,Redesign heater jacket,Class I,No,CMP-3,Released,2023-07-17,2023-08-01,Serial E4064 onward,2023-08-31,AXF-10528,SPEC-1178,G,IN-BLR
+ECN-23-0033,Redesign RF connector,Class I,No,Etch-X,Released,2023-07-17,2023-07-24,Serial D3969 onward,2023-08-23,"AXF-10440, AXF-10078, AXF-10296",SPEC-1147,D,IN-BLR
+ECN-23-0034,Redesign O-ring seal,Class I,No,Metro-7,Released,2023-07-17,2023-07-28,Serial D2252 onward,2023-08-27,AXF-10682,SPEC-1162,E,IN-BLR
+ECN-23-0035,Replace pump mount,Class I,No,Etch-X,Released,2023-07-18,2023-08-01,Serial D1791 onward,2023-08-31,"AXF-10452, AXF-10714",SPEC-1002,B,IN-BLR
+ECN-23-0036,Change fastener on mounting bracket,Class II,No,Depo-9,Released,2023-07-18,2023-07-24,Date 2023-09-07,2023-09-22,"AXF-10026, AXF-10729",SPEC-1085,E,US-AUS
+ECN-23-0037,Correct drawing of gas filter,Class III,No,CMP-3,Released,2023-07-20,2023-07-28,Immediate,2023-08-12,"AXF-10307, AXF-10518",SPEC-1041,F,US-AUS
+ECN-23-0038,Change supplier of cable harness,Class II,No,Etch-X,Released,2023-07-20,2023-08-03,Date 2023-08-17,2023-10-02,AXF-10127,SPEC-1004,B,SG
+ECN-23-0039,Add locating pin to RF connector,Class II,No,CMP-3,Released,2023-07-21,2023-08-03,Date 2023-09-17,2023-10-02,AXF-10897,SPEC-1164,B,SG
+ECN-23-0040,Correct part description of throttle valve,Class III,No,CMP-3,Released,2023-07-21,2023-07-31,Immediate,2023-08-15,"AXF-10850, AXF-10621",SPEC-1160,F,IN-BLR
+ECN-23-0041,Change supplier of gas line fitting,Class II,No,Etch-X,Released,2023-07-24,2023-08-07,Date 2023-08-21,2023-10-06,"AXF-10345, AXF-10761",SPEC-1144,A,IN-BLR
+ECN-23-0042,Correct drawing of lift pin,Class III,No,Etch-X,Released,2023-07-24,2023-08-07,Immediate,2023-08-22,"AXF-10311, AXF-10662",SPEC-1067,B,IN-BLR
+ECN-23-0043,Change material of lift pin,Class I,No,CMP-3,Released,2023-07-24,2023-08-01,Serial D2030 onward,2023-08-31,"AXF-10182, AXF-10060, AXF-10857",SPEC-1018,G,SG
+ECN-23-0044,Change surface finish of RF connector,Class II,No,Metro-7,Released,2023-07-24,2023-08-07,Date 2023-09-21,2023-10-06,AXF-10858,SPEC-1070,C,IN-BLR
+ECN-23-0045,Redesign gas filter,Class I,No,Depo-9,Released,2023-07-24,2023-08-04,Serial M4518 onward,2023-09-03,"AXF-10841, AXF-10352",SPEC-1023,D,IN-BLR
+ECN-23-0046,Change surface finish of robot arm cover,Class II,No,Etch-X,Released,2023-07-24,2023-08-03,Date 2023-09-17,2023-10-02,"AXF-10277, AXF-10691, AXF-10833",SPEC-1136,E,US-AUS
+ECN-23-0047,Add locating pin to pump mount,Class II,No,Etch-X,Released,2023-07-26,2023-08-09,Date 2023-09-08,2023-10-08,"AXF-10597, AXF-10555",SPEC-1021,A,US-AUS
+ECN-23-0048,Add locating pin to door latch,Class II,No,Metro-7,Released,2023-07-26,2023-08-03,Date 2023-09-17,2023-10-02,"AXF-10514, AXF-10228",SPEC-1138,F,IN-BLR
+ECN-23-0049,Change surface finish of pressure regulator,Class II,No,Metro-7,Released,2023-07-26,2023-08-03,Date 2023-09-17,2023-10-02,AXF-10011,SPEC-1101,C,IN-BLR
+ECN-23-0050,Correct part description of lift pin,Class III,No,Depo-9,Released,2023-07-26,2023-08-07,Immediate,2023-08-22,AXF-10646,SPEC-1137,C,SG
+ECN-23-0051,Change material of pump mount,Class I,No,Metro-7,Released,2023-07-27,2023-08-10,Serial D4154 onward,2023-09-09,AXF-10153,SPEC-1075,G,IN-BLR
+ECN-23-0052,Replace pressure regulator,Class I,No,Depo-9,Released,2023-07-28,2023-08-08,Serial C1577 onward,2023-09-07,"AXF-10679, AXF-10550, AXF-10656",SPEC-1150,A,US-AUS
+ECN-23-0053,Change fastener on RF connector,Class II,No,Metro-7,Released,2023-07-31,2023-08-14,Date 2023-09-13,2023-10-13,"AXF-10007, AXF-10759",SPEC-1009,F,SG
+ECN-23-0054,Correct drawing of coolant hose,Class III,No,Etch-X,Released,2023-07-31,2023-08-15,Immediate,2023-08-30,"AXF-10780, AXF-10646",SPEC-1088,B,IN-BLR
+ECN-23-0055,Add locating pin to door latch,Class II,No,Etch-X,Released,2023-07-31,2023-08-04,Date 2023-09-18,2023-10-03,AXF-10573,SPEC-1073,A,IN-BLR
+ECN-23-0056,Change surface finish of pressure regulator,Class II,No,CMP-3,Cancelled,2023-08-04,,,,AXF-10308,SPEC-1020,E,IN-BLR
+ECN-23-0057,Change fastener on vacuum gauge,Class II,No,Etch-X,Released,2023-08-07,2023-08-14,Date 2023-09-13,2023-10-13,AXF-10351,SPEC-1125,E,IN-BLR
+ECN-23-0058,Correct drawing of safety relay,Class III,No,Depo-9,Cancelled,2023-08-07,,,,"AXF-10624, AXF-10291",SPEC-1163,E,US-AUS
+ECN-23-0059,Add locating pin to RF connector,Class II,No,Metro-7,Released,2023-08-07,2023-08-18,Date 2023-09-01,2023-10-17,AXF-10673,SPEC-1013,D,US-AUS
+ECN-23-0060,Change surface finish of heater jacket,Class II,No,Depo-9,Released,2023-08-08,2023-08-22,Date 2023-09-05,2023-10-21,AXF-10391,SPEC-1045,A,IN-BLR
+ECN-23-0061,Change material of power supply,Class I,No,Etch-X,Cancelled,2023-08-08,,,,AXF-10439,SPEC-1054,B,IN-BLR
+ECN-23-0062,Correct drawing of power supply,Class III,No,Metro-7,Released,2023-08-09,2023-08-18,Immediate,2023-09-02,AXF-10789,SPEC-1119,A,IN-BLR
+ECN-23-0063,Change fastener on heater jacket,Class II,No,Etch-X,Released,2023-08-10,2023-08-21,Date 2023-09-04,2023-10-20,"AXF-10200, AXF-10245, AXF-10354",SPEC-1072,D,IN-BLR
+ECN-23-0064,Add locating pin to throttle valve,Class II,No,Depo-9,Released,2023-08-10,2023-08-17,Date 2023-10-01,2023-10-16,AXF-10507,SPEC-1032,C,IN-BLR
+ECN-23-0065,Increase strength of chamber lid,Class I,No,CMP-3,Released,2023-08-10,2023-08-21,Serial D4766 onward,2023-09-20,AXF-10003,SPEC-1146,E,IN-BLR
+ECN-23-0066,Redesign gas line fitting,Class I,No,Depo-9,Released,2023-08-10,2023-08-24,Serial E3760 onward,2023-09-23,"AXF-10012, AXF-10060, AXF-10221",SPEC-1059,B,SG
+ECN-23-0067,Increase strength of lift pin,Class I,No,Etch-X,Released,2023-08-11,2023-08-22,Serial M3157 onward,2023-09-21,AXF-10101,SPEC-1049,A,IN-BLR
+ECN-23-0068,Change supplier of pump mount,Class II,No,Etch-X,Released,2023-08-14,2023-08-24,Date 2023-10-08,2023-10-23,"AXF-10545, AXF-10625",SPEC-1046,G,SG
+ECN-23-0069,Change supplier of cable harness,Class II,No,Depo-9,Released,2023-08-14,2023-08-23,Date 2023-10-07,2023-10-22,AXF-10541,SPEC-1006,E,SG
+ECN-23-0070,Change material of mounting bracket,Class I,No,Metro-7,Released,2023-08-14,2023-08-30,Serial C2818 onward,2023-09-29,AXF-10265,SPEC-1160,A,US-AUS
+ECN-23-0071,Correct drawing of throttle valve,Class III,No,Depo-9,Released,2023-08-15,2023-08-28,Immediate,2023-09-12,"AXF-10744, AXF-10224, AXF-10774",SPEC-1036,E,IN-BLR
+ECN-23-0072,Change fastener on door latch,Class II,No,Metro-7,Released,2023-08-16,2023-08-25,Date 2023-09-24,2023-10-24,"AXF-10874, AXF-10337, AXF-10743",SPEC-1137,E,US-AUS
+ECN-23-0073,Change supplier of vacuum gauge,Class II,No,Metro-7,Released,2023-08-18,2023-09-05,Date 2023-10-05,2023-11-04,AXF-10852,SPEC-1114,D,IN-BLR
+ECN-23-0074,Redesign gas line fitting,Class I,No,Metro-7,Released,2023-08-21,2023-09-04,Serial D3574 onward,2023-10-04,"AXF-10134, AXF-10274, AXF-10795",SPEC-1175,B,IN-BLR
+ECN-23-0075,Correct part description of mounting bracket,Class III,No,Etch-X,Released,2023-08-21,2023-09-04,Immediate,2023-09-19,AXF-10402,SPEC-1089,E,IN-BLR
+ECN-23-0076,Correct drawing of gas filter,Class III,No,Depo-9,Released,2023-08-21,2023-08-29,Immediate,2023-09-13,AXF-10622,SPEC-1094,C,SG
+ECN-23-0077,Change supplier of door latch,Class II,No,Depo-9,Released,2023-08-22,2023-09-05,Date 2023-10-05,2023-11-04,AXF-10510,SPEC-1069,G,US-AUS
+ECN-23-0078,Add locating pin to cooling plate,Class II,No,Metro-7,Released,2023-08-22,2023-08-30,Date 2023-10-14,2023-10-29,AXF-10709,SPEC-1013,A,SG
+ECN-23-0079,Correct drawing of gas line fitting,Class III,No,CMP-3,Released,2023-08-23,2023-08-31,Immediate,2023-09-15,"AXF-10422, AXF-10324, AXF-10008",SPEC-1069,E,US-AUS
+ECN-23-0080,Correct part description of power supply,Class III,No,CMP-3,Released,2023-08-23,2023-08-31,Immediate,2023-09-15,"AXF-10615, AXF-10762, AXF-10174",SPEC-1035,B,IN-BLR
+ECN-23-0081,Correct part description of gas filter,Class III,No,Depo-9,Released,2023-08-23,2023-08-30,Immediate,2023-09-14,AXF-10754,SPEC-1030,F,IN-BLR
+ECN-23-0082,Update assembly note for gas line fitting,Class III,No,Metro-7,Released,2023-08-28,2023-09-04,Immediate,2023-09-19,AXF-10863,SPEC-1103,G,US-AUS
+ECN-23-0083,Add locating pin to cable harness,Class II,No,CMP-3,Released,2023-08-28,2023-09-05,Date 2023-10-20,2023-11-04,AXF-10202,SPEC-1154,B,IN-BLR
+ECN-23-0084,Change surface finish of vacuum gauge,Class II,No,Depo-9,Released,2023-08-28,2023-09-08,Date 2023-10-23,2023-11-07,"AXF-10749, AXF-10552",SPEC-1156,D,SG
+ECN-23-0085,Change surface finish of pump mount,Class II,No,Etch-X,Released,2023-08-28,2023-09-05,Date 2023-10-20,2023-11-04,"AXF-10807, AXF-10492, AXF-10086",SPEC-1041,E,US-AUS
+ECN-23-0086,Add locating pin to mounting bracket,Class II,No,Etch-X,Released,2023-08-28,2023-09-07,Date 2023-10-07,2023-11-06,AXF-10840,SPEC-1061,G,IN-BLR
+ECN-23-0087,Increase strength of mounting bracket,Class I,No,Etch-X,Released,2023-08-28,2023-09-11,Serial E2000 onward,2023-10-11,"AXF-10492, AXF-10251, AXF-10350",SPEC-1017,C,SG
+ECN-23-0088,Change fastener on pressure regulator,Class II,No,CMP-3,Released,2023-08-29,2023-09-11,Date 2023-09-25,2023-11-10,AXF-10481,SPEC-1015,A,IN-BLR
+ECN-23-0089,Update assembly note for safety relay,Class III,No,CMP-3,Released,2023-08-29,2023-09-06,Immediate,2023-09-21,"AXF-10452, AXF-10494, AXF-10637",SPEC-1027,C,US-AUS
+ECN-23-0090,Change surface finish of robot arm cover,Class II,No,Depo-9,Released,2023-08-30,2023-09-14,Date 2023-10-29,2023-11-13,"AXF-10286, AXF-10364",SPEC-1031,A,IN-BLR
+ECN-23-0091,Add locating pin to vacuum gauge,Class II,No,Depo-9,Released,2023-08-31,2023-09-18,Date 2023-10-02,2023-11-17,AXF-10886,SPEC-1161,F,IN-BLR
+ECN-23-0092,Change fastener on throttle valve,Class II,No,Etch-X,Released,2023-08-31,2023-09-14,Date 2023-10-14,2023-11-13,"AXF-10510, AXF-10171",SPEC-1027,C,US-AUS
+ECN-23-0093,Correct part description of pump mount,Class III,No,Depo-9,Released,2023-09-01,2023-09-11,Immediate,2023-09-26,"AXF-10648, AXF-10312, AXF-10037",SPEC-1002,A,IN-BLR
+ECN-23-0094,Increase strength of cooling plate,Class I,No,Depo-9,Released,2023-09-01,2023-09-14,Serial M2299 onward,2023-10-14,AXF-10253,SPEC-1010,E,SG
+ECN-23-0095,Add locating pin to safety relay,Class II,No,Etch-X,Released,2023-09-04,2023-09-13,Date 2023-10-28,2023-11-12,AXF-10837,SPEC-1027,C,SG
+ECN-23-0096,Change surface finish of pump mount,Class II,No,Etch-X,Released,2023-09-04,2023-09-18,Date 2023-10-18,2023-11-17,AXF-10633,SPEC-1154,D,US-AUS
+ECN-23-0097,Add locating pin to power supply,Class II,No,Depo-9,Released,2023-09-04,2023-09-15,Date 2023-10-15,2023-11-14,AXF-10670,SPEC-1173,B,US-AUS
+ECN-23-0098,Correct drawing of wafer sensor,Class III,No,Etch-X,Released,2023-09-04,2023-09-19,Immediate,2023-10-04,AXF-10809,SPEC-1025,E,SG
+ECN-23-0099,Increase strength of power supply,Class I,No,Etch-X,Released,2023-09-04,2023-09-15,Serial E4562 onward,2023-10-15,AXF-10215,SPEC-1179,A,IN-BLR
+ECN-23-0100,Update assembly note for mounting bracket,Class III,No,Etch-X,Released,2023-09-04,2023-09-15,Immediate,2023-09-30,"AXF-10254, AXF-10759, AXF-10897",SPEC-1125,B,SG
+ECN-23-0101,Add locating pin to safety relay,Class II,No,Depo-9,Released,2023-09-06,2023-09-18,Date 2023-10-02,2023-11-17,"AXF-10684, AXF-10547",SPEC-1004,A,IN-BLR
+ECN-23-0102,Change fastener on wafer sensor,Class II,No,CMP-3,Released,2023-09-06,2023-09-18,Date 2023-11-02,2023-11-17,AXF-10075,SPEC-1024,B,IN-BLR
+ECN-23-0103,Correct part description of RF connector,Class III,No,Depo-9,Released,2023-09-07,2023-09-18,Immediate,2023-10-03,AXF-10603,SPEC-1021,C,IN-BLR
+ECN-23-0104,Update assembly note for RF connector,Class III,No,Etch-X,Released,2023-09-08,2023-09-18,Immediate,2023-10-03,"AXF-10226, AXF-10389",SPEC-1015,D,IN-BLR
+ECN-23-0105,Add locating pin to cable harness,Class II,No,Metro-7,Cancelled,2023-09-08,,,,"AXF-10891, AXF-10335, AXF-10069",SPEC-1165,G,IN-BLR
+ECN-23-0106,Correct drawing of lift pin,Class III,No,Depo-9,Released,2023-09-11,2023-09-20,Immediate,2023-10-05,AXF-10765,SPEC-1102,G,IN-BLR
+ECN-23-0107,Add locating pin to door latch,Class II,No,Etch-X,Released,2023-09-11,2023-09-22,Date 2023-11-06,2023-11-21,AXF-10568,SPEC-1070,B,IN-BLR
+ECN-23-0108,Change fastener on pressure regulator,Class II,No,Depo-9,Released,2023-09-11,2023-09-19,Date 2023-10-03,2023-11-18,AXF-10392,SPEC-1063,E,IN-BLR
+ECN-23-0109,Change material of gas line fitting,Class I,No,Metro-7,Released,2023-09-11,2023-09-21,Serial C3193 onward,2023-10-21,AXF-10154,SPEC-1144,D,US-AUS
+ECN-23-0110,Change supplier of chamber lid,Class II,No,Depo-9,Released,2023-09-11,2023-09-20,Date 2023-10-20,2023-11-19,AXF-10529,SPEC-1149,D,IN-BLR
+ECN-23-0111,Update assembly note for door latch,Class III,No,Depo-9,Released,2023-09-11,2023-09-25,Immediate,2023-10-10,AXF-10594,SPEC-1119,C,US-AUS
+ECN-23-0112,Change fastener on door latch,Class II,No,Depo-9,Released,2023-09-11,2023-09-18,Date 2023-10-02,2023-11-17,"AXF-10574, AXF-10657, AXF-10189",SPEC-1026,F,IN-BLR
+ECN-23-0113,Update assembly note for RF connector,Class III,No,Metro-7,Released,2023-09-11,2023-09-18,Immediate,2023-10-03,AXF-10842,SPEC-1075,F,SG
+ECN-23-0114,Change surface finish of wafer sensor,Class II,No,Depo-9,Released,2023-09-12,2023-09-27,Date 2023-10-27,2023-11-26,"AXF-10127, AXF-10635, AXF-10459",SPEC-1118,G,US-AUS
+ECN-23-0115,Change surface finish of gas filter,Class II,No,Etch-X,Released,2023-09-12,2023-09-20,Date 2023-10-20,2023-11-19,"AXF-10575, AXF-10314",SPEC-1123,A,IN-BLR
+ECN-23-0116,Replace cooling plate,Class I,No,Depo-9,Released,2023-09-12,2023-09-22,Serial C1325 onward,2023-10-22,"AXF-10439, AXF-10856, AXF-10860",SPEC-1141,B,IN-BLR
+ECN-23-0117,Change fastener on chamber lid,Class II,No,CMP-3,Released,2023-09-12,2023-09-20,Date 2023-10-20,2023-11-19,"AXF-10503, AXF-10756",SPEC-1126,G,IN-BLR
+ECN-23-0118,Change fastener on vacuum gauge,Class II,No,Etch-X,Released,2023-09-13,2023-09-25,Date 2023-11-09,2023-11-24,AXF-10671,SPEC-1038,A,US-AUS
+ECN-23-0119,Add locating pin to mounting bracket,Class II,No,Etch-X,Released,2023-09-13,2023-09-21,Date 2023-10-21,2023-11-20,"AXF-10283, AXF-10193",SPEC-1130,D,US-AUS
+ECN-23-0120,Change fastener on lift pin,Class II,No,CMP-3,Released,2023-09-13,2023-09-22,Date 2023-11-06,2023-11-21,AXF-10130,SPEC-1145,D,SG
+ECN-23-0121,Add locating pin to door latch,Class II,No,Depo-9,Released,2023-09-14,2023-09-21,Date 2023-10-21,2023-11-20,"AXF-10093, AXF-10010",SPEC-1173,F,US-AUS
+ECN-23-0122,Change surface finish of robot arm cover,Class II,No,Etch-X,Released,2023-09-14,2023-09-25,Date 2023-10-09,2023-11-24,AXF-10325,SPEC-1022,A,IN-BLR
+ECN-23-0123,Correct part description of wafer sensor,Class III,No,CMP-3,Released,2023-09-18,2023-09-29,Immediate,2023-10-14,AXF-10080,SPEC-1027,D,IN-BLR
+ECN-23-0124,Update assembly note for gas filter,Class III,No,Etch-X,Released,2023-09-18,2023-09-25,Immediate,2023-10-10,"AXF-10528, AXF-10638, AXF-10442",SPEC-1158,C,IN-BLR
+ECN-23-0125,Change supplier of vacuum gauge,Class II,No,CMP-3,Released,2023-09-18,2023-09-26,Date 2023-11-10,2023-11-25,"AXF-10419, AXF-10291",SPEC-1179,D,IN-BLR
+ECN-23-0126,Correct drawing of vacuum gauge,Class III,No,Etch-X,Released,2023-09-18,2023-10-02,Immediate,2023-10-17,"AXF-10118, AXF-10449",SPEC-1078,A,US-AUS
+ECN-23-0127,Correct part description of pressure regulator,Class III,No,Etch-X,Released,2023-09-19,2023-09-28,Immediate,2023-10-13,AXF-10554,SPEC-1164,C,IN-BLR
+ECN-23-0128,Redesign RF connector,Class I,No,Metro-7,Released,2023-09-19,2023-09-27,Serial C3530 onward,2023-10-27,"AXF-10003, AXF-10689",SPEC-1023,G,SG
+ECN-23-0129,Change fastener on heater jacket,Class II,No,CMP-3,Released,2023-09-20,2023-09-29,Date 2023-11-13,2023-11-28,"AXF-10099, AXF-10348",SPEC-1119,E,IN-BLR
+ECN-23-0130,Add locating pin to door latch,Class II,No,Depo-9,Released,2023-09-20,2023-10-05,Date 2023-11-19,2023-12-04,"AXF-10089, AXF-10379, AXF-10572",SPEC-1180,F,US-AUS
+ECN-23-0131,Change surface finish of wafer sensor,Class II,No,Etch-X,Released,2023-09-20,2023-10-04,Date 2023-10-18,2023-12-03,"AXF-10177, AXF-10109, AXF-10442",SPEC-1155,C,US-AUS
+ECN-23-0132,Redesign cooling plate,Class I,No,CMP-3,Released,2023-09-21,2023-10-04,Serial M1371 onward,2023-11-03,"AXF-10857, AXF-10314",SPEC-1077,D,IN-BLR
+ECN-23-0133,Correct part description of robot arm cover,Class III,No,Etch-X,Released,2023-09-21,2023-10-06,Immediate,2023-10-21,AXF-10400,SPEC-1018,C,IN-BLR
+ECN-23-0134,Change material of vacuum gauge,Class I,No,Depo-9,Released,2023-09-21,2023-10-02,Serial M4012 onward,2023-11-01,"AXF-10344, AXF-10805",SPEC-1038,E,US-AUS
+ECN-23-0135,Correct part description of power supply,Class III,No,Depo-9,Released,2023-09-22,2023-10-06,Immediate,2023-10-21,"AXF-10792, AXF-10150",SPEC-1065,B,IN-BLR
+ECN-23-0136,Change supplier of vacuum gauge,Class II,No,Etch-X,Cancelled,2023-09-25,,,,"AXF-10561, AXF-10821, AXF-10808",SPEC-1044,E,IN-BLR
+ECN-23-0137,Replace door latch,Class I,Yes,CMP-3,Released,2023-09-25,2023-10-03,Immediate,2023-11-02,AXF-10468,SPEC-1176,E,IN-BLR
+ECN-23-0138,Change surface finish of door latch,Class II,No,Depo-9,Released,2023-09-25,2023-10-04,Date 2023-11-03,2023-12-03,"AXF-10844, AXF-10082",SPEC-1168,D,IN-BLR
+ECN-23-0139,Replace coolant hose,Class I,No,Depo-9,Released,2023-09-25,2023-10-10,Serial M3283 onward,2023-11-09,AXF-10021,SPEC-1117,C,IN-BLR
+ECN-23-0140,Correct drawing of wafer sensor,Class III,No,Etch-X,Released,2023-09-25,2023-10-02,Immediate,2023-10-17,"AXF-10560, AXF-10439, AXF-10523",SPEC-1034,E,IN-BLR
+ECN-23-0141,Update assembly note for cooling plate,Class III,No,Depo-9,Released,2023-09-25,2023-10-04,Immediate,2023-10-19,"AXF-10386, AXF-10370, AXF-10523",SPEC-1063,F,IN-BLR
+ECN-23-0142,Change supplier of cooling plate,Class II,No,Depo-9,Released,2023-09-25,2023-10-09,Date 2023-11-08,2023-12-08,AXF-10623,SPEC-1054,C,US-AUS
+ECN-23-0143,Change surface finish of cooling plate,Class II,No,Depo-9,Released,2023-09-25,2023-10-02,Date 2023-11-01,2023-12-01,"AXF-10199, AXF-10305",SPEC-1099,E,IN-BLR
+ECN-23-0144,Increase strength of mounting bracket,Class I,No,Metro-7,Released,2023-09-26,2023-10-09,Serial D1707 onward,2023-11-08,AXF-10502,SPEC-1059,D,IN-BLR
+ECN-23-0145,Change fastener on power supply,Class II,No,Etch-X,Released,2023-09-26,2023-10-05,Date 2023-11-19,2023-12-04,"AXF-10016, AXF-10314, AXF-10401",SPEC-1105,B,US-AUS
+ECN-23-0146,Update assembly note for power supply,Class III,No,Depo-9,Released,2023-09-27,2023-10-10,Immediate,2023-10-25,AXF-10446,SPEC-1039,A,IN-BLR
+ECN-23-0147,Change fastener on mounting bracket,Class II,No,CMP-3,Cancelled,2023-09-28,,,,AXF-10195,SPEC-1175,D,IN-BLR
+ECN-23-0148,Add locating pin to heater jacket,Class II,No,Depo-9,Released,2023-09-28,2023-10-04,Date 2023-11-18,2023-12-03,"AXF-10684, AXF-10729",SPEC-1009,D,SG
+ECN-23-0149,Change surface finish of safety relay,Class II,No,Depo-9,Cancelled,2023-09-29,,,,AXF-10268,SPEC-1155,D,IN-BLR
+ECN-23-0150,Change fastener on vacuum gauge,Class II,No,CMP-3,Released,2023-09-29,2023-10-11,Date 2023-11-25,2023-12-10,AXF-10414,SPEC-1007,F,SG
+ECN-23-0151,Replace heater jacket,Class I,No,Etch-X,Released,2023-10-02,2023-10-09,Serial M4151 onward,2023-11-08,AXF-10844,SPEC-1109,F,US-AUS
+ECN-23-0152,Change surface finish of robot arm cover,Class II,No,Etch-X,Released,2023-10-02,2023-10-16,Date 2023-10-30,2023-12-15,"AXF-10059, AXF-10204",SPEC-1159,B,IN-BLR
+ECN-23-0153,Add locating pin to throttle valve,Class II,No,CMP-3,Released,2023-10-02,2023-10-16,Date 2023-11-30,2023-12-15,"AXF-10772, AXF-10032, AXF-10393",SPEC-1063,E,IN-BLR
+ECN-23-0154,Change supplier of lift pin,Class II,No,Depo-9,Released,2023-10-02,2023-10-16,Date 2023-10-30,2023-12-15,"AXF-10388, AXF-10221",SPEC-1154,F,IN-BLR
+ECN-23-0155,Correct drawing of heater jacket,Class III,No,Metro-7,Released,2023-10-02,2023-10-11,Immediate,2023-10-26,"AXF-10838, AXF-10360",SPEC-1177,A,IN-BLR
+ECN-23-0156,Change material of cooling plate,Class I,No,Depo-9,Released,2023-10-02,2023-10-13,Serial C3321 onward,2023-11-12,AXF-10340,SPEC-1159,E,IN-BLR
+ECN-23-0157,Redesign chamber lid,Class I,No,CMP-3,Released,2023-10-02,2023-10-16,Serial C3983 onward,2023-11-15,AXF-10465,SPEC-1039,F,IN-BLR
+ECN-23-0158,Add locating pin to robot arm cover,Class II,No,CMP-3,Released,2023-10-03,2023-10-16,Date 2023-10-30,2023-12-15,AXF-10603,SPEC-1153,F,SG
+ECN-23-0159,Change fastener on door latch,Class II,No,CMP-3,Released,2023-10-03,2023-10-13,Date 2023-10-27,2023-12-12,AXF-10604,SPEC-1142,G,SG
+ECN-23-0160,Add locating pin to wafer sensor,Class II,No,Depo-9,Released,2023-10-04,2023-10-12,Date 2023-10-26,2023-12-11,"AXF-10395, AXF-10198",SPEC-1127,E,US-AUS
+ECN-23-0161,Redesign robot arm cover,Class I,No,Etch-X,Released,2023-10-04,2023-10-20,Serial C2526 onward,2023-11-19,"AXF-10479, AXF-10593, AXF-10420",SPEC-1141,F,IN-BLR
+ECN-23-0162,Change fastener on chamber lid,Class II,No,CMP-3,Cancelled,2023-10-05,,,,"AXF-10791, AXF-10019, AXF-10176",SPEC-1147,A,IN-BLR
+ECN-23-0163,Correct drawing of O-ring seal,Class III,No,Depo-9,Released,2023-10-06,2023-10-17,Immediate,2023-11-01,AXF-10332,SPEC-1021,D,US-AUS
+ECN-23-0164,Change fastener on pump mount,Class II,No,Depo-9,Cancelled,2023-10-06,,,,AXF-10026,SPEC-1170,E,IN-BLR
+ECN-23-0165,Increase strength of coolant hose,Class I,No,Etch-X,Released,2023-10-09,2023-10-20,Serial D4147 onward,2023-11-19,AXF-10138,SPEC-1122,E,IN-BLR
+ECN-23-0166,Correct part description of vacuum gauge,Class III,No,Metro-7,Released,2023-10-09,2023-10-18,Immediate,2023-11-02,"AXF-10828, AXF-10408",SPEC-1111,A,US-AUS
+ECN-23-0167,Update assembly note for gas filter,Class III,No,Etch-X,Released,2023-10-09,2023-10-24,Immediate,2023-11-08,"AXF-10138, AXF-10294, AXF-10861",SPEC-1013,G,IN-BLR
+ECN-23-0168,Replace lift pin,Class I,No,CMP-3,Released,2023-10-10,2023-10-23,Serial C3564 onward,2023-11-22,"AXF-10210, AXF-10360, AXF-10625",SPEC-1071,A,SG
+ECN-23-0169,Change surface finish of wafer sensor,Class II,No,Etch-X,Released,2023-10-11,2023-10-19,Date 2023-11-02,2023-12-18,"AXF-10668, AXF-10765",SPEC-1111,B,IN-BLR
+ECN-23-0170,Increase strength of throttle valve,Class I,No,Metro-7,Released,2023-10-12,2023-10-26,Serial E4127 onward,2023-11-25,"AXF-10596, AXF-10555",SPEC-1049,B,SG
+ECN-23-0171,Replace mounting bracket,Class I,No,Etch-X,Released,2023-10-16,2023-10-20,Serial D1324 onward,2023-11-19,AXF-10823,SPEC-1000,A,IN-BLR
+ECN-23-0172,Correct part description of power supply,Class III,No,CMP-3,Released,2023-10-16,2023-10-27,Immediate,2023-11-11,"AXF-10899, AXF-10556, AXF-10281",SPEC-1155,D,IN-BLR
+ECN-23-0173,Change material of safety relay,Class I,Yes,Depo-9,Released,2023-10-16,2023-10-25,Immediate,2023-11-24,AXF-10179,SPEC-1133,B,US-AUS
+ECN-23-0174,Change supplier of cooling plate,Class II,No,CMP-3,Released,2023-10-16,2023-10-25,Date 2023-11-08,2023-12-24,AXF-10084,SPEC-1021,C,US-AUS
+ECN-23-0175,Increase strength of pressure regulator,Class I,No,Metro-7,Released,2023-10-16,2023-10-26,Serial D1674 onward,2023-11-25,AXF-10397,SPEC-1017,C,IN-BLR
+ECN-23-0176,Change supplier of RF connector,Class II,No,Depo-9,Released,2023-10-20,2023-11-06,Date 2023-12-21,2024-01-05,AXF-10860,SPEC-1000,A,SG
+ECN-23-0177,Add locating pin to door latch,Class II,No,Etch-X,Released,2023-10-23,2023-11-02,Date 2023-12-02,2024-01-01,AXF-10225,SPEC-1132,D,IN-BLR
+ECN-23-0178,Change material of pressure regulator,Class I,No,Depo-9,Cancelled,2023-10-23,,,,AXF-10245,SPEC-1103,F,SG
+ECN-23-0179,Change supplier of RF connector,Class II,No,Etch-X,On Hold,2023-10-23,,,,"AXF-10501, AXF-10770",SPEC-1088,A,IN-BLR
+ECN-23-0180,Change surface finish of vacuum gauge,Class II,No,Depo-9,Released,2023-10-23,2023-10-31,Date 2023-12-15,2023-12-30,"AXF-10557, AXF-10875",SPEC-1088,G,US-AUS
+ECN-23-0181,Add locating pin to door latch,Class II,No,Metro-7,Released,2023-10-23,2023-11-07,Date 2023-12-07,2024-01-06,"AXF-10608, AXF-10505",SPEC-1080,F,SG
+ECN-23-0182,Correct part description of throttle valve,Class III,No,CMP-3,Released,2023-10-24,2023-11-03,Immediate,2023-11-18,AXF-10466,SPEC-1152,C,IN-BLR
+ECN-23-0183,Change fastener on heater jacket,Class II,No,Depo-9,Released,2023-10-24,2023-11-01,Date 2023-11-15,2023-12-31,"AXF-10581, AXF-10680",SPEC-1160,C,US-AUS
+ECN-23-0184,Increase strength of wafer sensor,Class I,No,Etch-X,Released,2023-10-25,2023-11-09,Serial C3062 onward,2023-12-09,AXF-10275,SPEC-1152,B,IN-BLR
+ECN-23-0185,Change fastener on power supply,Class II,No,CMP-3,Released,2023-10-25,2023-11-01,Date 2023-12-01,2023-12-31,AXF-10531,SPEC-1083,E,SG
+ECN-23-0186,Add locating pin to door latch,Class II,No,Depo-9,Released,2023-10-26,2023-11-09,Date 2023-12-09,2024-01-08,"AXF-10470, AXF-10854",SPEC-1036,B,US-AUS
+ECN-23-0187,Redesign pump mount,Class I,No,Metro-7,Released,2023-10-26,2023-11-03,Serial E2201 onward,2023-12-03,"AXF-10776, AXF-10778, AXF-10863",SPEC-1170,C,SG
+ECN-23-0188,Add locating pin to cable harness,Class II,No,Depo-9,Released,2023-10-30,2023-11-10,Date 2023-12-10,2024-01-09,AXF-10384,SPEC-1062,E,US-AUS
+ECN-23-0189,Change surface finish of O-ring seal,Class II,No,Depo-9,On Hold,2023-10-30,,,,"AXF-10585, AXF-10058",SPEC-1028,D,US-AUS
+ECN-23-0190,Increase strength of cooling plate,Class I,No,Depo-9,Released,2023-10-30,2023-11-10,Serial D3293 onward,2023-12-10,AXF-10413,SPEC-1084,B,SG
+ECN-23-0191,Update assembly note for chamber lid,Class III,No,Depo-9,Released,2023-10-30,2023-11-13,Immediate,2023-11-28,AXF-10187,SPEC-1046,G,IN-BLR
+ECN-23-0192,Change surface finish of cable harness,Class II,No,Etch-X,Released,2023-10-30,2023-11-13,Date 2023-12-13,2024-01-12,AXF-10206,SPEC-1054,F,SG
+ECN-23-0193,Change surface finish of pressure regulator,Class II,No,Depo-9,Released,2023-10-30,2023-11-08,Date 2023-11-22,2024-01-07,"AXF-10216, AXF-10091, AXF-10004",SPEC-1053,A,US-AUS
+ECN-23-0194,Replace pressure regulator,Class I,No,Etch-X,Released,2023-10-30,2023-11-10,Serial E4434 onward,2023-12-10,"AXF-10029, AXF-10864",SPEC-1152,A,IN-BLR
+ECN-23-0195,Change supplier of cable harness,Class II,No,Depo-9,Released,2023-10-31,2023-11-14,Date 2023-11-28,2024-01-13,"AXF-10515, AXF-10122, AXF-10596",SPEC-1005,B,US-AUS
+ECN-23-0196,Change supplier of lift pin,Class II,No,Depo-9,Released,2023-11-01,2023-11-14,Date 2023-12-14,2024-01-13,AXF-10032,SPEC-1173,E,US-AUS
+ECN-23-0197,Add locating pin to cable harness,Class II,No,Depo-9,On Hold,2023-11-01,,,,AXF-10659,SPEC-1126,C,IN-BLR
+ECN-23-0198,Change surface finish of gas filter,Class II,No,CMP-3,Released,2023-11-01,2023-11-14,Date 2023-12-29,2024-01-13,AXF-10617,SPEC-1120,B,IN-BLR
+ECN-23-0199,Increase strength of power supply,Class I,No,Depo-9,Released,2023-11-01,2023-11-15,Serial E3174 onward,2023-12-15,"AXF-10787, AXF-10284, AXF-10644",SPEC-1012,A,SG
+ECN-23-0200,Replace lift pin,Class I,No,Depo-9,Cancelled,2023-11-01,,,,"AXF-10595, AXF-10031",SPEC-1166,B,IN-BLR
+ECN-23-0201,Update assembly note for chamber lid,Class III,No,CMP-3,Released,2023-11-01,2023-11-14,Immediate,2023-11-29,"AXF-10361, AXF-10509",SPEC-1016,B,US-AUS
+ECN-23-0202,Update assembly note for pump mount,Class III,No,CMP-3,Released,2023-11-02,2023-11-15,Immediate,2023-11-30,"AXF-10739, AXF-10821, AXF-10805",SPEC-1112,B,IN-BLR
+ECN-23-0203,Correct drawing of heater jacket,Class III,No,Depo-9,Released,2023-11-02,2023-11-14,Immediate,2023-11-29,AXF-10676,SPEC-1043,D,SG
+ECN-23-0204,Correct part description of wafer sensor,Class III,No,Metro-7,Released,2023-11-02,2023-11-10,Immediate,2023-11-25,AXF-10393,SPEC-1119,F,US-AUS
+ECN-23-0205,Change fastener on door latch,Class II,No,Etch-X,Released,2023-11-06,2023-11-17,Date 2024-01-01,2024-01-16,"AXF-10426, AXF-10495, AXF-10671",SPEC-1068,D,SG
+ECN-23-0206,Update assembly note for safety relay,Class III,No,CMP-3,Released,2023-11-06,2023-11-16,Immediate,2023-12-01,"AXF-10772, AXF-10170, AXF-10532",SPEC-1095,F,IN-BLR
+ECN-23-0207,Add locating pin to power supply,Class II,No,Depo-9,Released,2023-11-06,2023-11-10,Date 2023-11-24,2024-01-09,AXF-10236,SPEC-1153,E,SG
+ECN-23-0208,Correct part description of heater jacket,Class III,No,Depo-9,Released,2023-11-06,2023-11-15,Immediate,2023-11-30,"AXF-10796, AXF-10180, AXF-10189",SPEC-1099,B,IN-BLR
+ECN-23-0209,Change fastener on power supply,Class II,No,Metro-7,Cancelled,2023-11-06,,,,"AXF-10726, AXF-10815",SPEC-1009,E,US-AUS
+ECN-23-0210,Change supplier of pump mount,Class II,No,Depo-9,Released,2023-11-07,2023-11-17,Date 2023-12-17,2024-01-16,AXF-10635,SPEC-1056,F,IN-BLR
+ECN-23-0211,Change fastener on door latch,Class II,No,Etch-X,On Hold,2023-11-08,,,,"AXF-10559, AXF-10814",SPEC-1160,A,IN-BLR
+ECN-23-0212,Update assembly note for mounting bracket,Class III,No,Etch-X,Released,2023-11-09,2023-11-22,Immediate,2023-12-07,AXF-10249,SPEC-1010,B,SG
+ECN-23-0213,Add locating pin to safety relay,Class II,No,CMP-3,Released,2023-11-09,2023-11-17,Date 2024-01-01,2024-01-16,AXF-10511,SPEC-1159,E,SG
+ECN-23-0214,Change fastener on robot arm cover,Class II,No,CMP-3,Cancelled,2023-11-09,,,,"AXF-10487, AXF-10039, AXF-10008",SPEC-1089,D,IN-BLR
+ECN-23-0215,Correct part description of door latch,Class III,No,Metro-7,Released,2023-11-09,2023-11-17,Immediate,2023-12-02,"AXF-10605, AXF-10788",SPEC-1091,D,US-AUS
+ECN-23-0216,Change fastener on power supply,Class II,No,CMP-3,Released,2023-11-10,2023-11-23,Date 2023-12-23,2024-01-22,"AXF-10596, AXF-10724, AXF-10511",SPEC-1160,A,US-AUS
+ECN-23-0217,Update assembly note for mounting bracket,Class III,No,Metro-7,Cancelled,2023-11-10,,,,AXF-10652,SPEC-1049,C,US-AUS
+ECN-23-0218,Add locating pin to pressure regulator,Class II,No,Metro-7,Released,2023-11-13,2023-11-21,Date 2023-12-05,2024-01-20,"AXF-10720, AXF-10322, AXF-10303",SPEC-1110,D,US-AUS
+ECN-23-0219,Change surface finish of pressure regulator,Class II,No,Depo-9,Released,2023-11-13,2023-11-22,Date 2024-01-06,2024-01-21,AXF-10779,SPEC-1127,E,IN-BLR
+ECN-23-0220,Correct drawing of throttle valve,Class III,No,Etch-X,Released,2023-11-13,2023-11-27,Immediate,2023-12-12,"AXF-10575, AXF-10344",SPEC-1067,G,US-AUS
+ECN-23-0221,Change supplier of throttle valve,Class II,No,Depo-9,Released,2023-11-14,2023-11-24,Date 2023-12-08,2024-01-23,AXF-10828,SPEC-1047,C,IN-BLR
+ECN-23-0222,Change fastener on lift pin,Class II,No,Etch-X,Released,2023-11-14,2023-11-21,Date 2024-01-05,2024-01-20,AXF-10678,SPEC-1109,E,IN-BLR
+ECN-23-0223,Change supplier of vacuum gauge,Class II,No,Etch-X,Released,2023-11-14,2023-11-22,Date 2024-01-06,2024-01-21,"AXF-10860, AXF-10166, AXF-10483",SPEC-1118,D,SG
+ECN-23-0224,Change fastener on pump mount,Class II,No,Depo-9,Released,2023-11-15,2023-11-27,Date 2023-12-27,2024-01-26,"AXF-10808, AXF-10113, AXF-10719",SPEC-1096,G,IN-BLR
+ECN-23-0225,Change fastener on RF connector,Class II,No,CMP-3,Released,2023-11-15,2023-11-27,Date 2024-01-11,2024-01-26,AXF-10183,SPEC-1176,E,SG
+ECN-23-0226,Change surface finish of gas line fitting,Class II,No,Metro-7,Released,2023-11-15,2023-11-29,Date 2024-01-13,2024-01-28,"AXF-10243, AXF-10572, AXF-10035",SPEC-1096,B,IN-BLR
+ECN-23-0227,Change surface finish of lift pin,Class II,No,Etch-X,Released,2023-11-16,2023-11-27,Date 2023-12-11,2024-01-26,"AXF-10757, AXF-10849, AXF-10317",SPEC-1016,F,US-AUS
+ECN-23-0228,Redesign cable harness,Class I,No,Depo-9,Released,2023-11-20,2023-11-29,Serial E1712 onward,2023-12-29,"AXF-10806, AXF-10469",SPEC-1036,G,US-AUS
+ECN-23-0229,Add locating pin to RF connector,Class II,No,Etch-X,Released,2023-11-20,2023-12-04,Date 2024-01-03,2024-02-02,AXF-10536,SPEC-1060,B,US-AUS
+ECN-23-0230,Change fastener on pressure regulator,Class II,No,Metro-7,Released,2023-11-20,2023-11-24,Date 2023-12-08,2024-01-23,"AXF-10380, AXF-10608, AXF-10513",SPEC-1095,D,IN-BLR
+ECN-23-0231,Correct part description of heater jacket,Class III,No,Depo-9,Released,2023-11-20,2023-11-30,Immediate,2023-12-15,"AXF-10660, AXF-10796, AXF-10046",SPEC-1102,A,IN-BLR
+ECN-23-0232,Add locating pin to cooling plate,Class II,No,Metro-7,Released,2023-11-20,2023-11-28,Date 2024-01-12,2024-01-27,AXF-10684,SPEC-1046,B,US-AUS
+ECN-23-0233,Update assembly note for RF connector,Class III,No,Etch-X,Released,2023-11-20,2023-12-04,Immediate,2023-12-19,"AXF-10421, AXF-10173, AXF-10654",SPEC-1046,G,US-AUS
+ECN-23-0234,Add locating pin to RF connector,Class II,No,Metro-7,Released,2023-11-20,2023-12-04,Date 2024-01-03,2024-02-02,AXF-10645,SPEC-1082,F,IN-BLR
+ECN-23-0235,Correct part description of vacuum gauge,Class III,No,Depo-9,Released,2023-11-22,2023-12-06,Immediate,2023-12-21,"AXF-10571, AXF-10127",SPEC-1108,D,SG
+ECN-23-0236,Change material of power supply,Class I,No,Depo-9,Released,2023-11-22,2023-12-01,Serial C2864 onward,2023-12-31,"AXF-10763, AXF-10845, AXF-10506",SPEC-1043,D,IN-BLR
+ECN-23-0237,Correct part description of pressure regulator,Class III,No,Depo-9,Cancelled,2023-11-22,,,,"AXF-10623, AXF-10839, AXF-10573",SPEC-1000,A,IN-BLR
+ECN-23-0238,Change fastener on cable harness,Class II,No,Etch-X,Released,2023-11-22,2023-12-07,Date 2024-01-21,2024-02-05,"AXF-10787, AXF-10832, AXF-10385",SPEC-1076,C,SG
+ECN-23-0239,Replace vacuum gauge,Class I,No,Etch-X,Released,2023-11-23,2023-11-30,Serial E1864 onward,2023-12-30,"AXF-10765, AXF-10656, AXF-10775",SPEC-1028,F,IN-BLR
+ECN-23-0240,Correct drawing of cooling plate,Class III,No,CMP-3,Released,2023-11-23,2023-12-01,Immediate,2023-12-16,"AXF-10746, AXF-10361, AXF-10664",SPEC-1001,B,IN-BLR
+ECN-23-0241,Redesign O-ring seal,Class I,No,Etch-X,Released,2023-11-23,2023-12-05,Serial D3889 onward,2024-01-04,"AXF-10052, AXF-10211",SPEC-1172,G,US-AUS
+ECN-23-0242,Change fastener on gas line fitting,Class II,No,Depo-9,Released,2023-11-27,2023-12-11,Date 2024-01-10,2024-02-09,"AXF-10137, AXF-10524, AXF-10877",SPEC-1095,A,IN-BLR
+ECN-23-0243,Correct part description of safety relay,Class III,No,Etch-X,Released,2023-11-27,2023-12-12,Immediate,2023-12-27,"AXF-10838, AXF-10159",SPEC-1081,B,IN-BLR
+ECN-23-0244,Change fastener on power supply,Class II,No,Metro-7,Released,2023-11-28,2023-12-13,Date 2023-12-27,2024-02-11,AXF-10173,SPEC-1118,F,IN-BLR
+ECN-23-0245,Change fastener on power supply,Class II,No,Etch-X,Released,2023-11-28,2023-12-07,Date 2024-01-21,2024-02-05,AXF-10858,SPEC-1020,F,IN-BLR
+ECN-23-0246,Change surface finish of lift pin,Class II,No,Etch-X,On Hold,2023-11-28,,,,"AXF-10522, AXF-10660",SPEC-1120,B,IN-BLR
+ECN-23-0247,Add locating pin to gas line fitting,Class II,No,CMP-3,Released,2023-11-28,2023-12-12,Date 2023-12-26,2024-02-10,"AXF-10120, AXF-10411",SPEC-1171,C,IN-BLR
+ECN-23-0248,Correct part description of lift pin,Class III,No,Etch-X,Released,2023-11-28,2023-12-08,Immediate,2023-12-23,AXF-10646,SPEC-1008,G,SG
+ECN-23-0249,Replace RF connector,Class I,No,Depo-9,Cancelled,2023-11-29,,,,AXF-10326,SPEC-1088,G,IN-BLR
+ECN-23-0250,Change supplier of power supply,Class II,No,Etch-X,Released,2023-11-30,2023-12-13,Date 2023-12-27,2024-02-11,AXF-10312,SPEC-1023,B,IN-BLR
+ECN-23-0251,Increase strength of vacuum gauge,Class I,No,Etch-X,Cancelled,2023-11-30,,,,"AXF-10426, AXF-10682",SPEC-1174,A,SG
+ECN-23-0252,Change surface finish of safety relay,Class II,No,Depo-9,Released,2023-11-30,2023-12-11,Date 2024-01-25,2024-02-09,AXF-10627,SPEC-1047,A,US-AUS
+ECN-23-0253,Correct drawing of coolant hose,Class III,No,Etch-X,Released,2023-11-30,2023-12-08,Immediate,2023-12-23,AXF-10041,SPEC-1109,D,US-AUS
+ECN-23-0254,Redesign heater jacket,Class I,No,CMP-3,Released,2023-12-04,2023-12-19,Serial M4237 onward,2024-01-18,AXF-10755,SPEC-1084,F,IN-BLR
+ECN-23-0255,Change surface finish of door latch,Class II,No,Depo-9,Released,2023-12-04,2023-12-08,Date 2024-01-22,2024-02-06,AXF-10224,SPEC-1099,E,IN-BLR
+ECN-23-0256,Correct part description of robot arm cover,Class III,No,Etch-X,Released,2023-12-04,2023-12-12,Immediate,2023-12-27,"AXF-10302, AXF-10082, AXF-10469",SPEC-1063,B,SG
+ECN-23-0257,Add locating pin to wafer sensor,Class II,No,Etch-X,Released,2023-12-04,2023-12-15,Date 2024-01-14,2024-02-13,AXF-10771,SPEC-1088,E,SG
+ECN-23-0258,Redesign safety relay,Class I,Yes,Depo-9,Released,2023-12-05,2023-12-19,Immediate,2024-01-18,"AXF-10096, AXF-10244, AXF-10220",SPEC-1139,E,US-AUS
+ECN-23-0259,Change surface finish of coolant hose,Class II,No,CMP-3,Released,2023-12-07,2023-12-15,Date 2023-12-29,2024-02-13,"AXF-10663, AXF-10210, AXF-10824",SPEC-1003,C,IN-BLR
+ECN-23-0260,Redesign heater jacket,Class I,No,Depo-9,Released,2023-12-08,2023-12-19,Serial D4223 onward,2024-01-18,AXF-10822,SPEC-1000,G,IN-BLR
+ECN-23-0261,Change fastener on wafer sensor,Class II,No,Etch-X,Released,2023-12-08,2023-12-19,Date 2024-01-02,2024-02-17,AXF-10228,SPEC-1163,F,US-AUS
+ECN-23-0262,Redesign pump mount,Class I,No,Metro-7,Released,2023-12-08,2023-12-21,Serial E3351 onward,2024-01-20,AXF-10710,SPEC-1129,D,IN-BLR
+ECN-23-0263,Replace gas filter,Class I,No,Etch-X,Released,2023-12-08,2023-12-21,Serial D1358 onward,2024-01-20,AXF-10556,SPEC-1012,A,SG
+ECN-23-0264,Change fastener on pump mount,Class II,No,Depo-9,Released,2023-12-08,2023-12-25,Date 2024-01-24,2024-02-23,"AXF-10704, AXF-10728",SPEC-1110,G,IN-BLR
+ECN-23-0265,Change surface finish of gas line fitting,Class II,No,Depo-9,Released,2023-12-08,2023-12-22,Date 2024-02-05,2024-02-20,"AXF-10629, AXF-10003, AXF-10850",SPEC-1157,A,IN-BLR
+ECN-23-0266,Change surface finish of vacuum gauge,Class II,No,Depo-9,Released,2023-12-11,2023-12-15,Date 2023-12-29,2024-02-13,"AXF-10087, AXF-10443, AXF-10504",SPEC-1122,F,IN-BLR
+ECN-23-0267,Change supplier of gas line fitting,Class II,No,Depo-9,Cancelled,2023-12-11,,,,AXF-10768,SPEC-1169,F,SG
+ECN-23-0268,Redesign coolant hose,Class I,No,CMP-3,Released,2023-12-11,2023-12-15,Serial M1564 onward,2024-01-14,AXF-10560,SPEC-1042,A,IN-BLR
+ECN-23-0269,Add locating pin to robot arm cover,Class II,No,Etch-X,Released,2023-12-11,2023-12-21,Date 2024-02-04,2024-02-19,"AXF-10244, AXF-10330, AXF-10224",SPEC-1155,A,IN-BLR
+ECN-23-0270,Replace mounting bracket,Class I,No,Etch-X,Released,2023-12-12,2023-12-22,Serial M4085 onward,2024-01-21,"AXF-10583, AXF-10865",SPEC-1112,G,SG
+ECN-23-0271,Update assembly note for robot arm cover,Class III,No,Depo-9,Released,2023-12-12,2023-12-18,Immediate,2024-01-02,AXF-10242,SPEC-1163,C,IN-BLR
+ECN-23-0272,Change surface finish of robot arm cover,Class II,No,Etch-X,Released,2023-12-12,2023-12-22,Date 2024-02-05,2024-02-20,AXF-10591,SPEC-1133,G,IN-BLR
+ECN-23-0273,Add locating pin to pump mount,Class II,No,Depo-9,Released,2023-12-13,2023-12-22,Date 2024-01-21,2024-02-20,"AXF-10844, AXF-10894",SPEC-1022,A,US-AUS
+ECN-23-0274,Change fastener on pump mount,Class II,No,Etch-X,Released,2023-12-13,2023-12-22,Date 2024-02-05,2024-02-20,AXF-10523,SPEC-1153,D,US-AUS
+ECN-23-0275,Change fastener on throttle valve,Class II,No,Etch-X,Released,2023-12-13,2023-12-22,Date 2024-01-05,2024-02-20,AXF-10462,SPEC-1065,E,US-AUS
+ECN-23-0276,Redesign chamber lid,Class I,No,Depo-9,Released,2023-12-14,2023-12-27,Serial C4564 onward,2024-01-26,AXF-10138,SPEC-1130,E,US-AUS
+ECN-23-0277,Correct part description of mounting bracket,Class III,No,CMP-3,Released,2023-12-14,2023-12-22,Immediate,2024-01-06,"AXF-10455, AXF-10499",SPEC-1102,A,SG
+ECN-23-0278,Add locating pin to throttle valve,Class II,No,Etch-X,Released,2023-12-18,2023-12-25,Date 2024-01-08,2024-02-23,"AXF-10740, AXF-10690",SPEC-1068,G,IN-BLR
+ECN-23-0279,Correct part description of heater jacket,Class III,No,Etch-X,Released,2023-12-18,2024-01-01,Immediate,2024-01-16,AXF-10314,SPEC-1093,F,IN-BLR
+ECN-23-0280,Correct drawing of gas filter,Class III,No,Metro-7,Released,2023-12-19,2024-01-01,Immediate,2024-01-16,AXF-10240,SPEC-1092,B,IN-BLR
+ECN-23-0281,Add locating pin to mounting bracket,Class II,No,Etch-X,Released,2023-12-20,2024-01-03,Date 2024-02-17,2024-03-03,AXF-10808,SPEC-1011,C,IN-BLR
+ECN-23-0282,Change material of O-ring seal,Class I,No,Depo-9,Released,2023-12-20,2023-12-28,Serial D1499 onward,2024-01-27,"AXF-10073, AXF-10445",SPEC-1102,A,IN-BLR
+ECN-23-0283,Update assembly note for robot arm cover,Class III,No,CMP-3,On Hold,2023-12-20,,,,AXF-10557,SPEC-1137,F,IN-BLR
+ECN-23-0284,Correct drawing of gas line fitting,Class III,No,Depo-9,Released,2023-12-21,2023-12-28,Immediate,2024-01-12,AXF-10867,SPEC-1094,G,US-AUS
+ECN-23-0285,Change supplier of cable harness,Class II,No,Depo-9,Released,2023-12-22,2023-12-28,Date 2024-01-11,2024-02-26,AXF-10687,SPEC-1121,C,IN-BLR
+ECN-23-0286,Add locating pin to pump mount,Class II,No,Etch-X,Released,2023-12-25,2024-01-05,Date 2024-02-04,2024-03-05,AXF-10799,SPEC-1089,A,US-AUS
+ECN-23-0287,Correct part description of cooling plate,Class III,No,Depo-9,Released,2023-12-25,2024-01-04,Immediate,2024-01-19,"AXF-10028, AXF-10109, AXF-10803",SPEC-1114,A,IN-BLR
+ECN-23-0288,Correct part description of wafer sensor,Class III,No,Etch-X,Released,2023-12-25,2024-01-05,Immediate,2024-01-20,AXF-10774,SPEC-1046,F,US-AUS
+ECN-23-0289,Replace robot arm cover,Class I,No,Depo-9,Released,2023-12-25,2024-01-04,Serial D2062 onward,2024-02-03,AXF-10731,SPEC-1126,D,IN-BLR
+ECN-23-0290,Correct drawing of heater jacket,Class III,No,Metro-7,Released,2023-12-25,2024-01-04,Immediate,2024-01-19,AXF-10081,SPEC-1039,A,US-AUS
+ECN-23-0291,Change surface finish of pressure regulator,Class II,No,Depo-9,Released,2023-12-25,2024-01-03,Date 2024-02-17,2024-03-03,AXF-10232,SPEC-1164,G,IN-BLR
+ECN-23-0292,Update assembly note for coolant hose,Class III,No,Etch-X,Released,2023-12-26,2024-01-03,Immediate,2024-01-18,"AXF-10506, AXF-10105",SPEC-1082,G,IN-BLR
+ECN-23-0293,Replace mounting bracket,Class I,No,CMP-3,Released,2023-12-26,2024-01-03,Serial D4085 onward,2024-02-02,AXF-10488,SPEC-1176,G,IN-BLR
+ECN-23-0294,Change fastener on safety relay,Class II,No,Etch-X,On Hold,2023-12-27,,,,"AXF-10798, AXF-10264",SPEC-1163,B,IN-BLR
+ECN-23-0295,Change fastener on lift pin,Class II,No,CMP-3,Released,2023-12-27,2024-01-08,Date 2024-02-22,2024-03-08,AXF-10517,SPEC-1050,A,IN-BLR
+ECN-23-0296,Change surface finish of lift pin,Class II,No,Metro-7,Released,2023-12-28,2024-01-08,Date 2024-02-22,2024-03-08,AXF-10139,SPEC-1095,B,US-AUS
+ECN-24-0001,Correct part description of power supply,Class III,No,Depo-9,Released,2024-01-01,2024-01-09,Immediate,2024-01-24,"AXF-10235, AXF-10269",SPEC-1167,D,IN-BLR
+ECN-24-0002,Add locating pin to door latch,Class II,No,Etch-X,Released,2024-01-01,2024-01-12,Date 2024-01-26,2024-03-12,AXF-10075,SPEC-1168,G,IN-BLR
+ECN-24-0003,Add locating pin to power supply,Class II,No,Etch-X,Released,2024-01-01,2024-01-10,Date 2024-02-09,2024-03-10,"AXF-10052, AXF-10605, AXF-10095",SPEC-1115,F,US-AUS
+ECN-24-0004,Add locating pin to robot arm cover,Class II,No,Etch-X,Released,2024-01-01,2024-01-09,Date 2024-02-23,2024-03-09,"AXF-10661, AXF-10389",SPEC-1006,E,US-AUS
+ECN-24-0005,Add locating pin to door latch,Class II,No,Etch-X,Released,2024-01-01,2024-01-09,Date 2024-02-08,2024-03-09,"AXF-10286, AXF-10635, AXF-10539",SPEC-1081,D,US-AUS
+ECN-24-0006,Replace gas line fitting,Class I,No,Etch-X,Released,2024-01-02,2024-01-17,Serial M2613 onward,2024-02-16,AXF-10314,SPEC-1115,B,IN-BLR
+ECN-24-0007,Correct drawing of throttle valve,Class III,No,Etch-X,Released,2024-01-02,2024-01-15,Immediate,2024-01-30,AXF-10791,SPEC-1161,A,US-AUS
+ECN-24-0008,Add locating pin to cable harness,Class II,No,CMP-3,Released,2024-01-03,2024-01-11,Date 2024-02-10,2024-03-11,AXF-10020,SPEC-1062,F,IN-BLR
+ECN-24-0009,Redesign mounting bracket,Class I,No,CMP-3,Released,2024-01-05,2024-01-19,Serial C4737 onward,2024-02-18,"AXF-10489, AXF-10034, AXF-10546",SPEC-1178,G,SG
+ECN-24-0010,Correct part description of O-ring seal,Class III,No,CMP-3,Released,2024-01-05,2024-01-18,Immediate,2024-02-02,"AXF-10291, AXF-10515",SPEC-1165,C,IN-BLR
+ECN-24-0011,Add locating pin to power supply,Class II,No,Depo-9,Released,2024-01-08,2024-01-17,Date 2024-03-02,2024-03-17,AXF-10848,SPEC-1081,B,SG
+ECN-24-0012,Correct drawing of pressure regulator,Class III,No,Depo-9,Released,2024-01-08,2024-01-19,Immediate,2024-02-03,"AXF-10865, AXF-10496",SPEC-1004,A,US-AUS
+ECN-24-0013,Add locating pin to door latch,Class II,No,Depo-9,Released,2024-01-08,2024-01-17,Date 2024-03-02,2024-03-17,"AXF-10343, AXF-10715, AXF-10369",SPEC-1127,E,SG
+ECN-24-0014,Redesign cable harness,Class I,No,Etch-X,Released,2024-01-08,2024-01-22,Serial M3279 onward,2024-02-21,"AXF-10215, AXF-10464, AXF-10189",SPEC-1133,D,IN-BLR
+ECN-24-0015,Change material of O-ring seal,Class I,No,Etch-X,Released,2024-01-08,2024-01-19,Serial C3959 onward,2024-02-18,AXF-10274,SPEC-1148,A,US-AUS
+ECN-24-0016,Change fastener on robot arm cover,Class II,No,Metro-7,Released,2024-01-08,2024-01-19,Date 2024-03-04,2024-03-19,"AXF-10178, AXF-10855",SPEC-1019,F,US-AUS
+ECN-24-0017,Change supplier of pump mount,Class II,No,Depo-9,Released,2024-01-08,2024-01-15,Date 2024-01-29,2024-03-15,AXF-10839,SPEC-1060,D,US-AUS
+ECN-24-0018,Change supplier of RF connector,Class II,No,Depo-9,Released,2024-01-08,2024-01-17,Date 2024-02-16,2024-03-17,"AXF-10755, AXF-10320",SPEC-1103,G,IN-BLR
+ECN-24-0019,Change supplier of door latch,Class II,No,Etch-X,Released,2024-01-08,2024-01-18,Date 2024-02-17,2024-03-18,AXF-10388,SPEC-1131,C,IN-BLR
+ECN-24-0020,Correct drawing of heater jacket,Class III,No,Etch-X,Released,2024-01-08,2024-01-12,Immediate,2024-01-27,"AXF-10588, AXF-10227, AXF-10538",SPEC-1031,A,US-AUS
+ECN-24-0021,Correct drawing of chamber lid,Class III,No,CMP-3,Released,2024-01-08,2024-01-19,Immediate,2024-02-03,AXF-10212,SPEC-1063,E,US-AUS
+ECN-24-0022,Update assembly note for O-ring seal,Class III,No,Metro-7,Released,2024-01-09,2024-01-24,Immediate,2024-02-08,"AXF-10243, AXF-10173, AXF-10272",SPEC-1004,B,IN-BLR
+ECN-24-0023,Change supplier of O-ring seal,Class II,No,Etch-X,Released,2024-01-11,2024-01-18,Date 2024-02-17,2024-03-18,"AXF-10478, AXF-10126",SPEC-1082,B,SG
+ECN-24-0024,Replace pump mount,Class I,No,Etch-X,Released,2024-01-11,2024-01-19,Serial C3095 onward,2024-02-18,"AXF-10116, AXF-10064",SPEC-1068,A,IN-BLR
+ECN-24-0025,Change surface finish of wafer sensor,Class II,No,Metro-7,Released,2024-01-12,2024-01-26,Date 2024-02-09,2024-03-26,AXF-10515,SPEC-1178,C,US-AUS
+ECN-24-0026,Correct part description of pump mount,Class III,No,Depo-9,Released,2024-01-12,2024-01-26,Immediate,2024-02-10,"AXF-10875, AXF-10711",SPEC-1115,A,SG
+ECN-24-0027,Change material of safety relay,Class I,Yes,Depo-9,Released,2024-01-12,2024-01-25,Immediate,2024-02-24,"AXF-10191, AXF-10255, AXF-10763",SPEC-1130,D,IN-BLR
+ECN-24-0028,Increase strength of chamber lid,Class I,No,CMP-3,Released,2024-01-15,2024-01-19,Serial E1680 onward,2024-02-18,"AXF-10642, AXF-10396, AXF-10160",SPEC-1096,D,IN-BLR
+ECN-24-0029,Add locating pin to heater jacket,Class II,No,Depo-9,Released,2024-01-15,2024-01-23,Date 2024-02-06,2024-03-23,AXF-10206,SPEC-1041,B,SG
+ECN-24-0030,Change fastener on gas line fitting,Class II,No,CMP-3,Cancelled,2024-01-15,,,,AXF-10592,SPEC-1016,A,IN-BLR
+ECN-24-0031,Change material of coolant hose,Class I,No,Etch-X,Released,2024-01-15,2024-01-30,Serial C2760 onward,2024-02-29,"AXF-10704, AXF-10094",SPEC-1171,E,IN-BLR
+ECN-24-0032,Change supplier of O-ring seal,Class II,No,CMP-3,Released,2024-01-15,2024-01-26,Date 2024-02-09,2024-03-26,"AXF-10597, AXF-10689, AXF-10131",SPEC-1027,E,IN-BLR
+ECN-24-0033,Correct drawing of wafer sensor,Class III,No,Depo-9,Released,2024-01-15,2024-01-26,Immediate,2024-02-10,"AXF-10641, AXF-10814",SPEC-1015,B,IN-BLR
+ECN-24-0034,Increase strength of safety relay,Class I,Yes,Depo-9,Released,2024-01-15,2024-01-23,Immediate,2024-02-22,AXF-10305,SPEC-1016,D,US-AUS
+ECN-24-0035,Correct part description of O-ring seal,Class III,No,Etch-X,Released,2024-01-15,2024-01-19,Immediate,2024-02-03,"AXF-10055, AXF-10735, AXF-10626",SPEC-1106,A,US-AUS
+ECN-24-0036,Redesign RF connector,Class I,No,CMP-3,Released,2024-01-16,2024-01-29,Serial M2460 onward,2024-02-28,"AXF-10497, AXF-10283, AXF-10554",SPEC-1150,A,IN-BLR
+ECN-24-0037,Change material of coolant hose,Class I,No,Etch-X,Released,2024-01-17,2024-01-30,Serial D3833 onward,2024-02-29,"AXF-10000, AXF-10526, AXF-10367",SPEC-1161,D,IN-BLR
+ECN-24-0038,Correct drawing of coolant hose,Class III,No,Depo-9,Released,2024-01-18,2024-02-01,Immediate,2024-02-16,"AXF-10223, AXF-10551",SPEC-1077,A,US-AUS
+ECN-24-0039,Increase strength of RF connector,Class I,No,Etch-X,Released,2024-01-19,2024-01-30,Serial M4451 onward,2024-02-29,"AXF-10879, AXF-10775",SPEC-1056,A,IN-BLR
+ECN-24-0040,Change surface finish of robot arm cover,Class II,No,Metro-7,Cancelled,2024-01-19,,,,AXF-10741,SPEC-1062,D,IN-BLR
+ECN-24-0041,Correct drawing of coolant hose,Class III,No,CMP-3,Released,2024-01-22,2024-01-29,Immediate,2024-02-13,"AXF-10058, AXF-10743, AXF-10649",SPEC-1078,F,SG
+ECN-24-0042,Correct part description of coolant hose,Class III,No,Metro-7,Released,2024-01-22,2024-01-31,Immediate,2024-02-15,AXF-10792,SPEC-1001,D,US-AUS
+ECN-24-0043,Update assembly note for door latch,Class III,No,Etch-X,Released,2024-01-22,2024-02-01,Immediate,2024-02-16,AXF-10155,SPEC-1113,A,US-AUS
+ECN-24-0044,Change fastener on safety relay,Class II,No,Etch-X,Released,2024-01-22,2024-02-02,Date 2024-02-16,2024-04-02,"AXF-10000, AXF-10249",SPEC-1092,A,US-AUS
+ECN-24-0045,Correct drawing of cooling plate,Class III,No,Etch-X,Released,2024-01-22,2024-01-30,Immediate,2024-02-14,"AXF-10291, AXF-10101",SPEC-1111,C,US-AUS
+ECN-24-0046,Replace cable harness,Class I,No,Etch-X,Released,2024-01-22,2024-02-07,Serial D4288 onward,2024-03-08,AXF-10149,SPEC-1134,C,IN-BLR
+ECN-24-0047,Change supplier of RF connector,Class II,No,Etch-X,Released,2024-01-22,2024-01-30,Date 2024-02-13,2024-03-30,"AXF-10801, AXF-10369, AXF-10305",SPEC-1018,A,IN-BLR
+ECN-24-0048,Change supplier of vacuum gauge,Class II,No,Etch-X,Released,2024-01-22,2024-02-05,Date 2024-02-19,2024-04-05,AXF-10330,SPEC-1123,D,IN-BLR
+ECN-24-0049,Update assembly note for chamber lid,Class III,No,Depo-9,Released,2024-01-22,2024-02-05,Immediate,2024-02-20,"AXF-10897, AXF-10666",SPEC-1137,D,SG
+ECN-24-0050,Change fastener on chamber lid,Class II,No,Etch-X,Released,2024-01-22,2024-01-29,Date 2024-02-12,2024-03-29,"AXF-10299, AXF-10158, AXF-10787",SPEC-1102,C,US-AUS
+ECN-24-0051,Correct part description of cable harness,Class III,No,Depo-9,Released,2024-01-22,2024-01-31,Immediate,2024-02-15,"AXF-10624, AXF-10363, AXF-10152",SPEC-1115,A,IN-BLR
+ECN-24-0052,Add locating pin to mounting bracket,Class II,No,CMP-3,Released,2024-01-23,2024-01-31,Date 2024-03-01,2024-03-31,"AXF-10275, AXF-10100",SPEC-1098,E,IN-BLR
+ECN-24-0053,Correct drawing of coolant hose,Class III,No,CMP-3,Released,2024-01-23,2024-02-01,Immediate,2024-02-16,AXF-10362,SPEC-1105,A,IN-BLR
+ECN-24-0054,Correct drawing of chamber lid,Class III,No,Etch-X,On Hold,2024-01-23,,,,"AXF-10618, AXF-10549",SPEC-1038,F,US-AUS
+ECN-24-0055,Replace throttle valve,Class I,No,CMP-3,Released,2024-01-24,2024-02-06,Serial M1917 onward,2024-03-07,"AXF-10312, AXF-10688",SPEC-1111,F,IN-BLR
+ECN-24-0056,Add locating pin to pump mount,Class II,No,Etch-X,Released,2024-01-24,2024-02-01,Date 2024-03-17,2024-04-01,AXF-10347,SPEC-1079,A,US-AUS
+ECN-24-0057,Redesign heater jacket,Class I,No,Depo-9,Released,2024-01-26,2024-02-07,Serial E4400 onward,2024-03-08,AXF-10626,SPEC-1120,F,US-AUS
+ECN-24-0058,Add locating pin to cable harness,Class II,No,Metro-7,Released,2024-01-29,2024-02-05,Date 2024-02-19,2024-04-05,AXF-10326,SPEC-1018,A,IN-BLR
+ECN-24-0059,Change fastener on cooling plate,Class II,No,Depo-9,Released,2024-01-29,2024-02-02,Date 2024-02-16,2024-04-02,"AXF-10522, AXF-10641",SPEC-1173,D,IN-BLR
+ECN-24-0060,Correct part description of power supply,Class III,No,Etch-X,Released,2024-01-29,2024-02-07,Immediate,2024-02-22,"AXF-10166, AXF-10693, AXF-10595",SPEC-1051,B,SG
+ECN-24-0061,Correct drawing of cooling plate,Class III,No,Depo-9,Released,2024-01-29,2024-02-06,Immediate,2024-02-21,AXF-10619,SPEC-1076,F,IN-BLR
+ECN-24-0062,Redesign throttle valve,Class I,No,Etch-X,Released,2024-01-30,2024-02-13,Serial E1800 onward,2024-03-14,"AXF-10750, AXF-10850, AXF-10675",SPEC-1028,E,IN-BLR
+ECN-24-0063,Redesign lift pin,Class I,No,Metro-7,Released,2024-01-30,2024-02-09,Serial D1521 onward,2024-03-10,AXF-10526,SPEC-1107,C,US-AUS
+ECN-24-0064,Change fastener on pump mount,Class II,No,CMP-3,Released,2024-01-31,2024-02-15,Date 2024-03-31,2024-04-15,AXF-10642,SPEC-1138,D,SG
+ECN-24-0065,Correct drawing of pump mount,Class III,No,CMP-3,Released,2024-02-01,2024-02-08,Immediate,2024-02-23,AXF-10631,SPEC-1019,B,IN-BLR
+ECN-24-0066,Change material of coolant hose,Class I,No,Etch-X,Cancelled,2024-02-01,,,,"AXF-10792, AXF-10140, AXF-10060",SPEC-1139,F,US-AUS
+ECN-24-0067,Add locating pin to safety relay,Class II,No,Metro-7,Released,2024-02-01,2024-02-08,Date 2024-03-24,2024-04-08,"AXF-10512, AXF-10529",SPEC-1163,E,SG
+ECN-24-0068,Correct drawing of RF connector,Class III,No,CMP-3,Released,2024-02-02,2024-02-09,Immediate,2024-02-24,"AXF-10520, AXF-10089, AXF-10106",SPEC-1086,D,US-AUS
+ECN-24-0069,Change surface finish of safety relay,Class II,No,CMP-3,Released,2024-02-05,2024-02-12,Date 2024-03-28,2024-04-12,AXF-10318,SPEC-1083,E,SG
+ECN-24-0070,Add locating pin to power supply,Class II,No,Depo-9,Released,2024-02-05,2024-02-20,Date 2024-03-05,2024-04-20,"AXF-10768, AXF-10153, AXF-10230",SPEC-1073,F,IN-BLR
+ECN-24-0071,Change supplier of chamber lid,Class II,No,Etch-X,Released,2024-02-06,2024-02-13,Date 2024-03-29,2024-04-13,"AXF-10048, AXF-10081",SPEC-1091,A,IN-BLR
+ECN-24-0072,Change surface finish of gas line fitting,Class II,No,Etch-X,Released,2024-02-06,2024-02-15,Date 2024-03-31,2024-04-15,AXF-10130,SPEC-1031,B,IN-BLR
+ECN-24-0073,Change fastener on heater jacket,Class II,No,CMP-3,Cancelled,2024-02-06,,,,AXF-10609,SPEC-1147,D,US-AUS
+ECN-24-0074,Correct part description of heater jacket,Class III,No,CMP-3,Released,2024-02-07,2024-02-20,Immediate,2024-03-06,AXF-10238,SPEC-1004,E,IN-BLR
+ECN-24-0075,Increase strength of heater jacket,Class I,No,CMP-3,Released,2024-02-08,2024-02-26,Serial C4097 onward,2024-03-27,"AXF-10332, AXF-10614, AXF-10672",SPEC-1032,A,SG
+ECN-24-0076,Redesign safety relay,Class I,Yes,Depo-9,Released,2024-02-08,2024-02-22,Immediate,2024-03-23,"AXF-10024, AXF-10275, AXF-10184",SPEC-1007,F,IN-BLR
+ECN-24-0077,Correct drawing of pressure regulator,Class III,No,CMP-3,Cancelled,2024-02-09,,,,"AXF-10888, AXF-10022",SPEC-1140,D,SG
+ECN-24-0078,Change surface finish of cooling plate,Class II,No,Depo-9,Released,2024-02-12,2024-02-28,Date 2024-03-13,2024-04-28,"AXF-10010, AXF-10510, AXF-10155",SPEC-1119,E,SG
+ECN-24-0079,Change supplier of chamber lid,Class II,No,Depo-9,Released,2024-02-12,2024-02-20,Date 2024-04-05,2024-04-20,AXF-10895,SPEC-1087,A,US-AUS
+ECN-24-0080,Redesign safety relay,Class I,Yes,Depo-9,Released,2024-02-12,2024-02-28,Immediate,2024-03-29,AXF-10569,SPEC-1096,E,US-AUS
+ECN-24-0081,Correct drawing of pressure regulator,Class III,No,Depo-9,Cancelled,2024-02-12,,,,"AXF-10005, AXF-10258",SPEC-1122,C,US-AUS
+ECN-24-0082,Change fastener on power supply,Class II,No,CMP-3,Released,2024-02-12,2024-02-27,Date 2024-03-12,2024-04-27,AXF-10519,SPEC-1110,B,US-AUS
+ECN-24-0083,Increase strength of pump mount,Class I,No,Etch-X,Released,2024-02-12,2024-02-20,Serial D2345 onward,2024-03-21,"AXF-10536, AXF-10895",SPEC-1155,F,US-AUS
+ECN-24-0084,Change fastener on power supply,Class II,No,Depo-9,Released,2024-02-14,2024-02-22,Date 2024-03-07,2024-04-22,AXF-10134,SPEC-1132,G,IN-BLR
+ECN-24-0085,Correct drawing of power supply,Class III,No,Depo-9,Released,2024-02-14,2024-03-01,Immediate,2024-03-16,"AXF-10791, AXF-10783, AXF-10119",SPEC-1001,C,SG
+ECN-24-0086,Update assembly note for robot arm cover,Class III,No,Metro-7,Released,2024-02-15,2024-02-28,Immediate,2024-03-14,"AXF-10301, AXF-10711, AXF-10781",SPEC-1037,A,SG
+ECN-24-0087,Change fastener on robot arm cover,Class II,No,Metro-7,Released,2024-02-15,2024-02-26,Date 2024-04-11,2024-04-26,"AXF-10592, AXF-10334, AXF-10252",SPEC-1160,C,IN-BLR
+ECN-24-0088,Change supplier of vacuum gauge,Class II,No,CMP-3,Released,2024-02-15,2024-02-27,Date 2024-04-12,2024-04-27,AXF-10588,SPEC-1095,B,IN-BLR
+ECN-24-0089,Change supplier of cable harness,Class II,No,Etch-X,Released,2024-02-16,2024-02-27,Date 2024-03-28,2024-04-27,"AXF-10732, AXF-10565",SPEC-1048,G,IN-BLR
+ECN-24-0090,Add locating pin to safety relay,Class II,No,Etch-X,Released,2024-02-16,2024-02-27,Date 2024-04-12,2024-04-27,"AXF-10063, AXF-10547, AXF-10457",SPEC-1007,A,SG
+ECN-24-0091,Change surface finish of door latch,Class II,No,Depo-9,Released,2024-02-16,2024-02-27,Date 2024-04-12,2024-04-27,"AXF-10837, AXF-10727, AXF-10712",SPEC-1050,E,IN-BLR
+ECN-24-0092,Increase strength of cooling plate,Class I,No,CMP-3,Released,2024-02-16,2024-02-27,Serial C3828 onward,2024-03-28,"AXF-10309, AXF-10122",SPEC-1088,D,IN-BLR
+ECN-24-0093,Add locating pin to vacuum gauge,Class II,No,Etch-X,Released,2024-02-16,2024-02-27,Date 2024-04-12,2024-04-27,AXF-10141,SPEC-1018,E,IN-BLR
+ECN-24-0094,Update assembly note for door latch,Class III,No,Metro-7,Released,2024-02-16,2024-03-04,Immediate,2024-03-19,AXF-10602,SPEC-1003,G,US-AUS
+ECN-24-0095,Correct part description of throttle valve,Class III,No,Etch-X,Released,2024-02-16,2024-03-04,Immediate,2024-03-19,"AXF-10688, AXF-10545, AXF-10431",SPEC-1179,C,US-AUS
+ECN-24-0096,Change supplier of wafer sensor,Class II,No,CMP-3,Released,2024-02-19,2024-02-28,Date 2024-03-29,2024-04-28,"AXF-10742, AXF-10555, AXF-10547",SPEC-1074,E,SG
+ECN-24-0097,Change fastener on cooling plate,Class II,No,CMP-3,Released,2024-02-19,2024-03-05,Date 2024-04-04,2024-05-04,AXF-10414,SPEC-1036,F,IN-BLR
+ECN-24-0098,Change fastener on chamber lid,Class II,No,Etch-X,Cancelled,2024-02-19,,,,AXF-10018,SPEC-1164,A,US-AUS
+ECN-24-0099,Replace pressure regulator,Class I,No,Metro-7,Released,2024-02-19,2024-03-04,Serial E1729 onward,2024-04-03,"AXF-10121, AXF-10752, AXF-10519",SPEC-1038,D,IN-BLR
+ECN-24-0100,Change surface finish of O-ring seal,Class II,No,Depo-9,Released,2024-02-19,2024-02-27,Date 2024-04-12,2024-04-27,AXF-10150,SPEC-1048,E,US-AUS
+ECN-24-0101,Correct drawing of lift pin,Class III,No,Etch-X,Released,2024-02-22,2024-03-04,Immediate,2024-03-19,AXF-10142,SPEC-1079,G,SG
+ECN-24-0102,Update assembly note for pressure regulator,Class III,No,Metro-7,Released,2024-02-22,2024-02-28,Immediate,2024-03-14,"AXF-10332, AXF-10094",SPEC-1052,B,SG
+ECN-24-0103,Add locating pin to wafer sensor,Class II,No,Metro-7,Released,2024-02-23,2024-03-04,Date 2024-04-18,2024-05-03,AXF-10145,SPEC-1073,D,US-AUS
+ECN-24-0104,Change surface finish of lift pin,Class II,No,CMP-3,Released,2024-02-26,2024-03-08,Date 2024-03-22,2024-05-07,"AXF-10000, AXF-10600, AXF-10260",SPEC-1107,B,IN-BLR
+ECN-24-0105,Change fastener on cable harness,Class II,No,CMP-3,Released,2024-02-26,2024-03-05,Date 2024-04-19,2024-05-04,AXF-10499,SPEC-1015,D,IN-BLR
+ECN-24-0106,Change surface finish of vacuum gauge,Class II,No,Depo-9,Released,2024-02-26,2024-03-12,Date 2024-03-26,2024-05-11,"AXF-10119, AXF-10101",SPEC-1057,F,SG
+ECN-24-0107,Update assembly note for cooling plate,Class III,No,CMP-3,Released,2024-02-26,2024-03-06,Immediate,2024-03-21,AXF-10309,SPEC-1022,E,US-AUS
+ECN-24-0108,Add locating pin to chamber lid,Class II,No,Metro-7,Released,2024-02-26,2024-03-05,Date 2024-04-19,2024-05-04,AXF-10391,SPEC-1083,A,SG
+ECN-24-0109,Correct part description of pressure regulator,Class III,No,CMP-3,On Hold,2024-02-27,,,,"AXF-10260, AXF-10797, AXF-10474",SPEC-1047,B,SG
+ECN-24-0110,Correct drawing of O-ring seal,Class III,No,Etch-X,Cancelled,2024-02-27,,,,"AXF-10556, AXF-10553, AXF-10102",SPEC-1015,G,IN-BLR
+ECN-24-0111,Redesign safety relay,Class I,Yes,Depo-9,Released,2024-02-28,2024-03-08,Immediate,2024-04-07,AXF-10645,SPEC-1087,F,IN-BLR
+ECN-24-0112,Correct drawing of pressure regulator,Class III,No,CMP-3,Released,2024-02-28,2024-03-08,Immediate,2024-03-23,AXF-10460,SPEC-1000,F,SG
+ECN-24-0113,Correct part description of safety relay,Class III,No,Etch-X,Released,2024-02-28,2024-03-11,Immediate,2024-03-26,AXF-10734,SPEC-1051,A,SG
+ECN-24-0114,Add locating pin to cable harness,Class II,No,Depo-9,Released,2024-02-29,2024-03-08,Date 2024-04-07,2024-05-07,"AXF-10541, AXF-10707, AXF-10240",SPEC-1164,G,IN-BLR
+ECN-24-0115,Correct part description of cooling plate,Class III,No,Metro-7,Released,2024-03-01,2024-03-11,Immediate,2024-03-26,AXF-10558,SPEC-1094,A,US-AUS
+ECN-24-0116,Change surface finish of pump mount,Class II,No,Depo-9,Released,2024-03-04,2024-03-14,Date 2024-03-28,2024-05-13,AXF-10266,SPEC-1145,C,IN-BLR
+ECN-24-0117,Correct drawing of vacuum gauge,Class III,No,Etch-X,Released,2024-03-04,2024-03-18,Immediate,2024-04-02,"AXF-10515, AXF-10456",SPEC-1063,F,IN-BLR
+ECN-24-0118,Add locating pin to chamber lid,Class II,No,CMP-3,Released,2024-03-04,2024-03-13,Date 2024-04-27,2024-05-12,"AXF-10871, AXF-10182, AXF-10362",SPEC-1112,A,IN-BLR
+ECN-24-0119,Update assembly note for safety relay,Class III,No,Etch-X,Released,2024-03-04,2024-03-15,Immediate,2024-03-30,"AXF-10800, AXF-10895, AXF-10553",SPEC-1140,F,IN-BLR
+ECN-24-0120,Update assembly note for O-ring seal,Class III,No,Etch-X,Released,2024-03-04,2024-03-14,Immediate,2024-03-29,AXF-10106,SPEC-1157,F,IN-BLR
+ECN-24-0121,Change supplier of throttle valve,Class II,No,CMP-3,Released,2024-03-05,2024-03-12,Date 2024-04-11,2024-05-11,"AXF-10116, AXF-10386",SPEC-1021,G,SG
+ECN-24-0122,Correct part description of mounting bracket,Class III,No,CMP-3,Released,2024-03-06,2024-03-14,Immediate,2024-03-29,"AXF-10147, AXF-10194",SPEC-1036,F,US-AUS
+ECN-24-0123,Update assembly note for pump mount,Class III,No,Etch-X,Released,2024-03-06,2024-03-15,Immediate,2024-03-30,AXF-10016,SPEC-1081,D,IN-BLR
+ECN-24-0124,Change fastener on cable harness,Class II,No,Etch-X,Released,2024-03-06,2024-03-15,Date 2024-04-14,2024-05-14,"AXF-10757, AXF-10350, AXF-10819",SPEC-1130,D,US-AUS
+ECN-24-0125,Change surface finish of RF connector,Class II,No,Depo-9,Released,2024-03-07,2024-03-15,Date 2024-04-14,2024-05-14,AXF-10146,SPEC-1153,G,IN-BLR
+ECN-24-0126,Correct drawing of wafer sensor,Class III,No,CMP-3,Cancelled,2024-03-07,,,,AXF-10736,SPEC-1116,D,US-AUS
+ECN-24-0127,Add locating pin to wafer sensor,Class II,No,Etch-X,Released,2024-03-11,2024-03-21,Date 2024-05-05,2024-05-20,AXF-10717,SPEC-1094,D,IN-BLR
+ECN-24-0128,Change surface finish of chamber lid,Class II,No,CMP-3,Released,2024-03-11,2024-03-18,Date 2024-05-02,2024-05-17,"AXF-10044, AXF-10167",SPEC-1058,F,IN-BLR
+ECN-24-0129,Change supplier of mounting bracket,Class II,No,Etch-X,Cancelled,2024-03-11,,,,"AXF-10611, AXF-10638, AXF-10002",SPEC-1158,C,US-AUS
+ECN-24-0130,Change surface finish of cable harness,Class II,No,Metro-7,Released,2024-03-13,2024-03-26,Date 2024-04-09,2024-05-25,AXF-10863,SPEC-1158,F,IN-BLR
+ECN-24-0131,Replace cooling plate,Class I,No,Metro-7,Released,2024-03-13,2024-03-27,Serial C3601 onward,2024-04-26,AXF-10182,SPEC-1153,D,US-AUS
+ECN-24-0132,Correct part description of cable harness,Class III,No,Metro-7,Released,2024-03-15,2024-03-27,Immediate,2024-04-11,AXF-10393,SPEC-1105,A,IN-BLR
+ECN-24-0133,Replace gas line fitting,Class I,No,Metro-7,Released,2024-03-18,2024-04-02,Serial M3857 onward,2024-05-02,AXF-10599,SPEC-1128,E,US-AUS
+ECN-24-0134,Change surface finish of robot arm cover,Class II,No,Metro-7,Released,2024-03-18,2024-03-27,Date 2024-04-26,2024-05-26,AXF-10565,SPEC-1138,E,IN-BLR
+ECN-24-0135,Correct drawing of pump mount,Class III,No,Etch-X,Released,2024-03-18,2024-03-29,Immediate,2024-04-13,AXF-10201,SPEC-1129,F,IN-BLR
+ECN-24-0136,Change fastener on wafer sensor,Class II,No,Etch-X,On Hold,2024-03-18,,,,"AXF-10427, AXF-10191, AXF-10542",SPEC-1025,B,SG
+ECN-24-0137,Replace robot arm cover,Class I,No,Depo-9,Released,2024-03-18,2024-03-22,Serial M4315 onward,2024-04-21,AXF-10667,SPEC-1141,F,IN-BLR
+ECN-24-0138,Replace lift pin,Class I,No,Depo-9,On Hold,2024-03-19,,,,AXF-10004,SPEC-1117,C,IN-BLR
+ECN-24-0139,Update assembly note for safety relay,Class III,No,Depo-9,Released,2024-03-20,2024-03-27,Immediate,2024-04-11,"AXF-10628, AXF-10498, AXF-10466",SPEC-1046,G,SG
+ECN-24-0140,Change supplier of throttle valve,Class II,No,Depo-9,Released,2024-03-20,2024-04-03,Date 2024-05-03,2024-06-02,"AXF-10329, AXF-10146, AXF-10378",SPEC-1094,G,SG
+ECN-24-0141,Correct drawing of vacuum gauge,Class III,No,CMP-3,Released,2024-03-20,2024-03-29,Immediate,2024-04-13,AXF-10044,SPEC-1065,D,IN-BLR
+ECN-24-0142,Change surface finish of vacuum gauge,Class II,No,Etch-X,Released,2024-03-21,2024-04-05,Date 2024-04-19,2024-06-04,AXF-10702,SPEC-1068,B,IN-BLR
+ECN-24-0143,Change supplier of throttle valve,Class II,No,Metro-7,Released,2024-03-22,2024-04-01,Date 2024-05-16,2024-05-31,"AXF-10170, AXF-10463, AXF-10615",SPEC-1101,D,IN-BLR
+ECN-24-0144,Update assembly note for heater jacket,Class III,No,Depo-9,Released,2024-03-22,2024-04-08,Immediate,2024-04-23,"AXF-10337, AXF-10519, AXF-10275",SPEC-1072,D,IN-BLR
+ECN-24-0145,Change fastener on lift pin,Class II,No,Etch-X,Released,2024-03-22,2024-04-02,Date 2024-04-16,2024-06-01,AXF-10565,SPEC-1151,F,US-AUS
+ECN-24-0146,Correct drawing of lift pin,Class III,No,Depo-9,Released,2024-03-22,2024-04-02,Immediate,2024-04-17,AXF-10447,SPEC-1137,C,US-AUS
+ECN-24-0147,Change material of safety relay,Class I,Yes,CMP-3,Released,2024-03-25,2024-04-04,Immediate,2024-05-04,AXF-10092,SPEC-1018,G,US-AUS
+ECN-24-0148,Replace safety relay,Class I,Yes,Metro-7,Released,2024-03-25,2024-04-08,Immediate,2024-05-08,AXF-10809,SPEC-1123,A,US-AUS
+ECN-24-0149,Correct drawing of door latch,Class III,No,CMP-3,Released,2024-03-25,2024-04-08,Immediate,2024-04-23,"AXF-10770, AXF-10247, AXF-10660",SPEC-1079,D,SG
+ECN-24-0150,Add locating pin to heater jacket,Class II,No,Etch-X,Cancelled,2024-03-25,,,,AXF-10785,SPEC-1023,C,SG
+ECN-24-0151,Correct part description of mounting bracket,Class III,No,Etch-X,Released,2024-03-25,2024-04-10,Immediate,2024-04-25,AXF-10248,SPEC-1000,E,IN-BLR
+ECN-24-0152,Correct part description of vacuum gauge,Class III,No,CMP-3,Released,2024-03-25,2024-04-02,Immediate,2024-04-17,AXF-10554,SPEC-1020,B,IN-BLR
+ECN-24-0153,Add locating pin to mounting bracket,Class II,No,CMP-3,Released,2024-03-26,2024-04-04,Date 2024-05-19,2024-06-03,AXF-10097,SPEC-1156,A,SG
+ECN-24-0154,Change surface finish of gas filter,Class II,No,Depo-9,Released,2024-03-27,2024-04-09,Date 2024-04-23,2024-06-08,"AXF-10462, AXF-10815",SPEC-1016,D,US-AUS
+ECN-24-0155,Change supplier of safety relay,Class II,No,Etch-X,Released,2024-03-28,2024-04-08,Date 2024-04-22,2024-06-07,AXF-10100,SPEC-1014,E,SG
+ECN-24-0156,Change material of pressure regulator,Class I,No,CMP-3,Released,2024-03-29,2024-04-09,Serial M2722 onward,2024-05-09,"AXF-10098, AXF-10373",SPEC-1155,D,IN-BLR
+ECN-24-0157,Add locating pin to heater jacket,Class II,No,Metro-7,Released,2024-03-29,2024-04-10,Date 2024-04-24,2024-06-09,"AXF-10624, AXF-10655, AXF-10176",SPEC-1066,D,IN-BLR
+ECN-24-0158,Increase strength of robot arm cover,Class I,No,CMP-3,Released,2024-03-29,2024-04-08,Serial D3216 onward,2024-05-08,"AXF-10168, AXF-10215, AXF-10143",SPEC-1042,B,US-AUS
+ECN-24-0159,Correct drawing of pressure regulator,Class III,No,Etch-X,Released,2024-03-29,2024-04-08,Immediate,2024-04-23,"AXF-10889, AXF-10420, AXF-10081",SPEC-1139,F,IN-BLR
+ECN-24-0160,Correct drawing of throttle valve,Class III,No,Etch-X,Released,2024-04-01,2024-04-08,Immediate,2024-04-23,AXF-10611,SPEC-1012,E,IN-BLR
+ECN-24-0161,Redesign throttle valve,Class I,No,Depo-9,Released,2024-04-01,2024-04-11,Serial C4346 onward,2024-05-11,AXF-10270,SPEC-1008,F,US-AUS
+ECN-24-0162,Change fastener on RF connector,Class II,No,Etch-X,Released,2024-04-01,2024-04-15,Date 2024-05-15,2024-06-14,"AXF-10082, AXF-10409, AXF-10340",SPEC-1092,B,SG
+ECN-24-0163,Correct part description of throttle valve,Class III,No,Etch-X,Released,2024-04-01,2024-04-15,Immediate,2024-04-30,"AXF-10550, AXF-10540, AXF-10211",SPEC-1159,E,US-AUS
+ECN-24-0164,Replace gas filter,Class I,No,Metro-7,Released,2024-04-02,2024-04-10,Serial M4792 onward,2024-05-10,"AXF-10250, AXF-10199",SPEC-1152,C,IN-BLR
+ECN-24-0165,Add locating pin to pump mount,Class II,No,Depo-9,Released,2024-04-03,2024-04-17,Date 2024-06-01,2024-06-16,AXF-10732,SPEC-1028,F,IN-BLR
+ECN-24-0166,Correct part description of door latch,Class III,No,Metro-7,On Hold,2024-04-03,,,,"AXF-10467, AXF-10158, AXF-10247",SPEC-1071,C,SG
+ECN-24-0167,Change material of pressure regulator,Class I,No,Depo-9,Released,2024-04-04,2024-04-16,Serial E4580 onward,2024-05-16,"AXF-10476, AXF-10173",SPEC-1175,G,IN-BLR
+ECN-24-0168,Change fastener on throttle valve,Class II,No,Depo-9,Released,2024-04-04,2024-04-15,Date 2024-05-30,2024-06-14,"AXF-10076, AXF-10433",SPEC-1054,G,IN-BLR
+ECN-24-0169,Update assembly note for gas line fitting,Class III,No,Depo-9,Released,2024-04-05,2024-04-16,Immediate,2024-05-01,AXF-10573,SPEC-1006,F,US-AUS
+ECN-24-0170,Replace gas line fitting,Class I,No,Depo-9,Released,2024-04-05,2024-04-18,Serial D1820 onward,2024-05-18,AXF-10810,SPEC-1085,F,US-AUS
+ECN-24-0171,Change supplier of cable harness,Class II,No,Depo-9,Released,2024-04-08,2024-04-17,Date 2024-06-01,2024-06-16,AXF-10106,SPEC-1135,F,IN-BLR
+ECN-24-0172,Correct drawing of throttle valve,Class III,No,Etch-X,Cancelled,2024-04-08,,,,AXF-10370,SPEC-1000,G,SG
+ECN-24-0173,Correct part description of mounting bracket,Class III,No,Etch-X,Released,2024-04-08,2024-04-19,Immediate,2024-05-04,AXF-10360,SPEC-1031,B,SG
+ECN-24-0174,Correct drawing of door latch,Class III,No,Metro-7,Released,2024-04-08,2024-04-23,Immediate,2024-05-08,"AXF-10226, AXF-10670",SPEC-1002,G,IN-BLR
+ECN-24-0175,Change fastener on wafer sensor,Class II,No,Etch-X,Released,2024-04-08,2024-04-23,Date 2024-05-23,2024-06-22,"AXF-10610, AXF-10265",SPEC-1118,B,US-AUS
+ECN-24-0176,Change material of gas filter,Class I,No,Metro-7,Released,2024-04-08,2024-04-16,Serial C4020 onward,2024-05-16,"AXF-10515, AXF-10678, AXF-10079",SPEC-1086,E,IN-BLR
+ECN-24-0177,Redesign mounting bracket,Class I,No,Etch-X,Released,2024-04-09,2024-04-17,Serial M3227 onward,2024-05-17,"AXF-10643, AXF-10517",SPEC-1166,F,IN-BLR
+ECN-24-0178,Add locating pin to vacuum gauge,Class II,No,Depo-9,Released,2024-04-10,2024-04-19,Date 2024-05-19,2024-06-18,"AXF-10034, AXF-10308",SPEC-1162,G,US-AUS
+ECN-24-0179,Increase strength of pump mount,Class I,No,Etch-X,Released,2024-04-10,2024-04-18,Serial E3412 onward,2024-05-18,AXF-10461,SPEC-1056,F,US-AUS
+ECN-24-0180,Redesign throttle valve,Class I,No,Etch-X,On Hold,2024-04-11,,,,"AXF-10083, AXF-10201",SPEC-1081,E,SG
+ECN-24-0181,Change fastener on gas line fitting,Class II,No,CMP-3,Released,2024-04-11,2024-04-25,Date 2024-06-09,2024-06-24,"AXF-10511, AXF-10340, AXF-10692",SPEC-1178,B,US-AUS
+ECN-24-0182,Add locating pin to safety relay,Class II,No,CMP-3,Released,2024-04-12,2024-04-26,Date 2024-05-26,2024-06-25,AXF-10813,SPEC-1027,D,IN-BLR
+ECN-24-0183,Change surface finish of mounting bracket,Class II,No,Etch-X,Released,2024-04-12,2024-04-22,Date 2024-05-22,2024-06-21,"AXF-10152, AXF-10805, AXF-10812",SPEC-1114,E,US-AUS
+ECN-24-0184,Change fastener on robot arm cover,Class II,No,CMP-3,Released,2024-04-15,2024-04-23,Date 2024-05-07,2024-06-22,"AXF-10373, AXF-10644",SPEC-1080,G,IN-BLR
+ECN-24-0185,Change fastener on lift pin,Class II,No,Etch-X,Released,2024-04-15,2024-04-25,Date 2024-05-25,2024-06-24,AXF-10410,SPEC-1147,G,US-AUS
+ECN-24-0186,Change fastener on door latch,Class II,No,CMP-3,Released,2024-04-15,2024-04-22,Date 2024-05-22,2024-06-21,AXF-10507,SPEC-1136,D,IN-BLR
+ECN-24-0187,Correct part description of chamber lid,Class III,No,Depo-9,Released,2024-04-15,2024-04-23,Immediate,2024-05-08,AXF-10391,SPEC-1075,C,IN-BLR
+ECN-24-0188,Correct part description of throttle valve,Class III,No,Etch-X,Released,2024-04-15,2024-04-29,Immediate,2024-05-14,"AXF-10829, AXF-10730, AXF-10865",SPEC-1111,B,IN-BLR
+ECN-24-0189,Change surface finish of mounting bracket,Class II,No,Depo-9,Released,2024-04-15,2024-04-26,Date 2024-06-10,2024-06-25,AXF-10578,SPEC-1172,D,IN-BLR
+ECN-24-0190,Change fastener on safety relay,Class II,No,Etch-X,Released,2024-04-15,2024-04-30,Date 2024-05-30,2024-06-29,AXF-10860,SPEC-1172,D,US-AUS
+ECN-24-0191,Change surface finish of lift pin,Class II,No,Depo-9,Released,2024-04-15,2024-05-01,Date 2024-06-15,2024-06-30,"AXF-10722, AXF-10267",SPEC-1021,A,US-AUS
+ECN-24-0192,Change supplier of RF connector,Class II,No,Depo-9,Released,2024-04-15,2024-04-23,Date 2024-05-07,2024-06-22,"AXF-10004, AXF-10573, AXF-10592",SPEC-1101,D,IN-BLR
+ECN-24-0193,Change supplier of coolant hose,Class II,No,Etch-X,Released,2024-04-16,2024-04-26,Date 2024-06-10,2024-06-25,AXF-10354,SPEC-1035,E,SG
+ECN-24-0194,Update assembly note for pressure regulator,Class III,No,Depo-9,Released,2024-04-16,2024-04-29,Immediate,2024-05-14,AXF-10068,SPEC-1017,F,IN-BLR
+ECN-24-0195,Change supplier of door latch,Class II,No,CMP-3,Released,2024-04-17,2024-04-26,Date 2024-05-10,2024-06-25,"AXF-10800, AXF-10705",SPEC-1092,A,US-AUS
+ECN-24-0196,Change fastener on pressure regulator,Class II,No,CMP-3,Released,2024-04-17,2024-05-01,Date 2024-05-31,2024-06-30,"AXF-10771, AXF-10004, AXF-10522",SPEC-1149,F,IN-BLR
+ECN-24-0197,Increase strength of throttle valve,Class I,No,Metro-7,Released,2024-04-17,2024-05-01,Serial D2797 onward,2024-05-31,"AXF-10091, AXF-10134",SPEC-1024,D,IN-BLR
+ECN-24-0198,Change supplier of wafer sensor,Class II,No,CMP-3,Released,2024-04-18,2024-05-01,Date 2024-05-15,2024-06-30,AXF-10131,SPEC-1110,F,SG
+ECN-24-0199,Update assembly note for wafer sensor,Class III,No,Etch-X,Released,2024-04-18,2024-05-02,Immediate,2024-05-17,AXF-10523,SPEC-1155,D,US-AUS
+ECN-24-0200,Change fastener on cooling plate,Class II,No,Etch-X,Released,2024-04-22,2024-05-01,Date 2024-06-15,2024-06-30,"AXF-10443, AXF-10503, AXF-10648",SPEC-1089,C,US-AUS
+ECN-24-0201,Change fastener on vacuum gauge,Class II,No,Etch-X,Released,2024-04-22,2024-05-02,Date 2024-05-16,2024-07-01,"AXF-10699, AXF-10708",SPEC-1011,C,SG
+ECN-24-0202,Correct drawing of wafer sensor,Class III,No,Depo-9,Released,2024-04-22,2024-05-07,Immediate,2024-05-22,AXF-10243,SPEC-1034,G,IN-BLR
+ECN-24-0203,Redesign mounting bracket,Class I,No,Metro-7,Released,2024-04-22,2024-05-07,Serial D3647 onward,2024-06-06,"AXF-10134, AXF-10180",SPEC-1087,C,IN-BLR
+ECN-24-0204,Update assembly note for throttle valve,Class III,No,Depo-9,Released,2024-04-22,2024-05-03,Immediate,2024-05-18,"AXF-10678, AXF-10899",SPEC-1011,D,IN-BLR
+ECN-24-0205,Change fastener on safety relay,Class II,No,Depo-9,Released,2024-04-22,2024-05-02,Date 2024-06-01,2024-07-01,AXF-10435,SPEC-1151,B,IN-BLR
+ECN-24-0206,Change surface finish of pump mount,Class II,No,Depo-9,Released,2024-04-22,2024-05-07,Date 2024-06-21,2024-07-06,"AXF-10871, AXF-10106",SPEC-1126,G,SG
+ECN-24-0207,Add locating pin to cable harness,Class II,No,Metro-7,Released,2024-04-22,2024-05-03,Date 2024-06-17,2024-07-02,AXF-10658,SPEC-1137,C,IN-BLR
+ECN-24-0208,Correct part description of heater jacket,Class III,No,Metro-7,Released,2024-04-23,2024-05-09,Immediate,2024-05-24,AXF-10620,SPEC-1138,D,SG
+ECN-24-0209,Add locating pin to safety relay,Class II,No,Depo-9,Released,2024-04-23,2024-05-01,Date 2024-05-15,2024-06-30,AXF-10324,SPEC-1073,F,IN-BLR
+ECN-24-0210,Add locating pin to vacuum gauge,Class II,No,CMP-3,Released,2024-04-24,2024-05-07,Date 2024-05-21,2024-07-06,AXF-10455,SPEC-1084,C,US-AUS
+ECN-24-0211,Add locating pin to RF connector,Class II,No,CMP-3,Released,2024-04-29,2024-05-14,Date 2024-06-28,2024-07-13,"AXF-10810, AXF-10534, AXF-10747",SPEC-1174,D,SG
+ECN-24-0212,Change fastener on wafer sensor,Class II,No,Metro-7,Released,2024-04-29,2024-05-10,Date 2024-05-24,2024-07-09,"AXF-10303, AXF-10628, AXF-10739",SPEC-1142,E,US-AUS
+ECN-24-0213,Add locating pin to wafer sensor,Class II,No,CMP-3,Released,2024-04-29,2024-05-09,Date 2024-05-23,2024-07-08,AXF-10235,SPEC-1156,F,IN-BLR
+ECN-24-0214,Change supplier of vacuum gauge,Class II,No,CMP-3,Released,2024-04-29,2024-05-09,Date 2024-06-08,2024-07-08,"AXF-10106, AXF-10757",SPEC-1088,F,IN-BLR
+ECN-24-0215,Change surface finish of power supply,Class II,No,Etch-X,Released,2024-04-29,2024-05-10,Date 2024-06-09,2024-07-09,"AXF-10280, AXF-10291",SPEC-1080,D,US-AUS
+ECN-24-0216,Change material of gas filter,Class I,No,Depo-9,Cancelled,2024-04-29,,,,"AXF-10006, AXF-10620",SPEC-1014,G,SG
+ECN-24-0217,Add locating pin to gas line fitting,Class II,No,Etch-X,Released,2024-04-29,2024-05-15,Date 2024-06-14,2024-07-14,AXF-10632,SPEC-1086,D,US-AUS
+ECN-24-0218,Change supplier of pump mount,Class II,No,Depo-9,Released,2024-04-29,2024-05-09,Date 2024-06-23,2024-07-08,"AXF-10589, AXF-10838",SPEC-1150,F,US-AUS
+ECN-24-0219,Change supplier of coolant hose,Class II,No,Etch-X,Released,2024-04-30,2024-05-14,Date 2024-06-28,2024-07-13,AXF-10872,SPEC-1041,G,US-AUS
+ECN-24-0220,Correct part description of gas filter,Class III,No,Depo-9,Released,2024-05-01,2024-05-13,Immediate,2024-05-28,"AXF-10600, AXF-10639",SPEC-1101,F,US-AUS
+ECN-24-0221,Redesign heater jacket,Class I,No,Depo-9,Released,2024-05-02,2024-05-10,Serial E4118 onward,2024-06-09,"AXF-10035, AXF-10155, AXF-10144",SPEC-1108,F,IN-BLR
+ECN-24-0222,Change fastener on chamber lid,Class II,No,Etch-X,Released,2024-05-02,2024-05-17,Date 2024-07-01,2024-07-16,AXF-10585,SPEC-1118,F,SG
+ECN-24-0223,Update assembly note for door latch,Class III,No,Etch-X,Released,2024-05-06,2024-05-20,Immediate,2024-06-04,"AXF-10276, AXF-10837",SPEC-1019,A,IN-BLR
+ECN-24-0224,Update assembly note for vacuum gauge,Class III,No,CMP-3,Released,2024-05-06,2024-05-14,Immediate,2024-05-29,"AXF-10758, AXF-10700, AXF-10434",SPEC-1050,D,IN-BLR
+ECN-24-0225,Correct drawing of chamber lid,Class III,No,CMP-3,Released,2024-05-06,2024-05-10,Immediate,2024-05-25,AXF-10273,SPEC-1055,A,IN-BLR
+ECN-24-0226,Change supplier of door latch,Class II,No,Depo-9,Released,2024-05-06,2024-05-16,Date 2024-05-30,2024-07-15,"AXF-10403, AXF-10277, AXF-10851",SPEC-1047,C,IN-BLR
+ECN-24-0227,Change surface finish of coolant hose,Class II,No,Etch-X,Released,2024-05-06,2024-05-15,Date 2024-06-29,2024-07-14,"AXF-10664, AXF-10361, AXF-10010",SPEC-1063,G,SG
+ECN-24-0228,Add locating pin to safety relay,Class II,No,CMP-3,Released,2024-05-07,2024-05-16,Date 2024-06-30,2024-07-15,"AXF-10699, AXF-10474, AXF-10664",SPEC-1066,C,IN-BLR
+ECN-24-0229,Add locating pin to gas line fitting,Class II,No,Etch-X,Released,2024-05-07,2024-05-15,Date 2024-06-29,2024-07-14,"AXF-10664, AXF-10667, AXF-10270",SPEC-1009,G,IN-BLR
+ECN-24-0230,Change supplier of heater jacket,Class II,No,Depo-9,Released,2024-05-07,2024-05-20,Date 2024-06-03,2024-07-19,AXF-10731,SPEC-1038,A,IN-BLR
+ECN-24-0231,Redesign power supply,Class I,No,CMP-3,Released,2024-05-07,2024-05-13,Serial C2255 onward,2024-06-12,AXF-10446,SPEC-1121,F,SG
+ECN-24-0232,Correct drawing of cable harness,Class III,No,Etch-X,Released,2024-05-08,2024-05-21,Immediate,2024-06-05,"AXF-10104, AXF-10305",SPEC-1002,E,US-AUS
+ECN-24-0233,Add locating pin to door latch,Class II,No,CMP-3,Released,2024-05-08,2024-05-24,Date 2024-06-23,2024-07-23,AXF-10636,SPEC-1048,D,IN-BLR
+ECN-24-0234,Change supplier of lift pin,Class II,No,Etch-X,Released,2024-05-10,2024-05-28,Date 2024-07-12,2024-07-27,AXF-10350,SPEC-1005,C,US-AUS
+ECN-24-0235,Add locating pin to RF connector,Class II,No,Metro-7,Released,2024-05-10,2024-05-27,Date 2024-06-10,2024-07-26,AXF-10288,SPEC-1082,B,IN-BLR
+ECN-24-0236,Correct drawing of gas filter,Class III,No,Etch-X,Released,2024-05-13,2024-05-28,Immediate,2024-06-12,AXF-10139,SPEC-1022,B,US-AUS
+ECN-24-0237,Update assembly note for O-ring seal,Class III,No,Metro-7,Released,2024-05-14,2024-05-21,Immediate,2024-06-05,"AXF-10475, AXF-10554, AXF-10682",SPEC-1126,F,SG
+ECN-24-0238,Change surface finish of robot arm cover,Class II,No,Etch-X,Released,2024-05-14,2024-05-30,Date 2024-06-13,2024-07-29,"AXF-10840, AXF-10100",SPEC-1168,C,SG
+ECN-24-0239,Change surface finish of chamber lid,Class II,No,Etch-X,Released,2024-05-14,2024-05-23,Date 2024-06-06,2024-07-22,"AXF-10261, AXF-10896",SPEC-1177,G,IN-BLR
+ECN-24-0240,Increase strength of chamber lid,Class I,No,Etch-X,Released,2024-05-17,2024-05-28,Serial E2191 onward,2024-06-27,"AXF-10553, AXF-10163, AXF-10639",SPEC-1048,F,SG
+ECN-24-0241,Add locating pin to power supply,Class II,No,CMP-3,On Hold,2024-05-20,,,,AXF-10611,SPEC-1031,G,SG
+ECN-24-0242,Add locating pin to door latch,Class II,No,Depo-9,Released,2024-05-20,2024-05-30,Date 2024-06-13,2024-07-29,"AXF-10854, AXF-10732, AXF-10794",SPEC-1079,F,IN-BLR
+ECN-24-0243,Update assembly note for door latch,Class III,No,Metro-7,Released,2024-05-20,2024-05-30,Immediate,2024-06-14,"AXF-10579, AXF-10165",SPEC-1152,G,IN-BLR
+ECN-24-0244,Redesign pressure regulator,Class I,No,CMP-3,Released,2024-05-20,2024-05-29,Serial D4078 onward,2024-06-28,"AXF-10456, AXF-10367, AXF-10584",SPEC-1147,G,IN-BLR
+ECN-24-0245,Correct part description of O-ring seal,Class III,No,Metro-7,Released,2024-05-20,2024-06-05,Immediate,2024-06-20,AXF-10283,SPEC-1110,F,SG
+ECN-24-0246,Change surface finish of power supply,Class II,No,Etch-X,Released,2024-05-21,2024-05-29,Date 2024-06-28,2024-07-28,"AXF-10362, AXF-10538, AXF-10254",SPEC-1083,E,US-AUS
+ECN-24-0247,Redesign chamber lid,Class I,No,Depo-9,Released,2024-05-22,2024-05-28,Serial M1400 onward,2024-06-27,AXF-10672,SPEC-1021,A,US-AUS
+ECN-24-0248,Add locating pin to heater jacket,Class II,No,Depo-9,On Hold,2024-05-23,,,,"AXF-10294, AXF-10084, AXF-10153",SPEC-1100,F,IN-BLR
+ECN-24-0249,Change supplier of O-ring seal,Class II,No,CMP-3,Released,2024-05-23,2024-06-05,Date 2024-07-20,2024-08-04,AXF-10542,SPEC-1144,B,IN-BLR
+ECN-24-0250,Change surface finish of O-ring seal,Class II,No,Etch-X,Released,2024-05-24,2024-06-06,Date 2024-06-20,2024-08-05,AXF-10735,SPEC-1117,C,SG
+ECN-24-0251,Correct part description of cooling plate,Class III,No,Metro-7,Released,2024-05-24,2024-06-03,Immediate,2024-06-18,AXF-10001,SPEC-1025,D,IN-BLR
+ECN-24-0252,Add locating pin to gas line fitting,Class II,No,Metro-7,Released,2024-05-24,2024-06-06,Date 2024-06-20,2024-08-05,"AXF-10666, AXF-10731, AXF-10623",SPEC-1161,A,IN-BLR
+ECN-24-0253,Change fastener on throttle valve,Class II,No,CMP-3,Released,2024-05-27,2024-06-06,Date 2024-07-06,2024-08-05,AXF-10185,SPEC-1004,D,IN-BLR
+ECN-24-0254,Change material of pump mount,Class I,No,Etch-X,Released,2024-05-27,2024-06-05,Serial D3977 onward,2024-07-05,"AXF-10705, AXF-10363, AXF-10462",SPEC-1138,A,US-AUS
+ECN-24-0255,Update assembly note for robot arm cover,Class III,No,Metro-7,Released,2024-05-27,2024-06-04,Immediate,2024-06-19,AXF-10688,SPEC-1114,E,IN-BLR
+ECN-24-0256,Correct drawing of heater jacket,Class III,No,Metro-7,Released,2024-05-27,2024-06-03,Immediate,2024-06-18,"AXF-10049, AXF-10757, AXF-10096",SPEC-1013,G,IN-BLR
+ECN-24-0257,Change fastener on mounting bracket,Class II,No,Depo-9,Released,2024-05-27,2024-06-07,Date 2024-06-21,2024-08-06,"AXF-10855, AXF-10026, AXF-10666",SPEC-1050,B,IN-BLR
+ECN-24-0258,Correct part description of door latch,Class III,No,Depo-9,Released,2024-05-27,2024-06-11,Immediate,2024-06-26,"AXF-10046, AXF-10568, AXF-10780",SPEC-1149,B,IN-BLR
+ECN-24-0259,Update assembly note for power supply,Class III,No,Depo-9,Released,2024-05-27,2024-06-12,Immediate,2024-06-27,"AXF-10569, AXF-10333, AXF-10585",SPEC-1045,E,IN-BLR
+ECN-24-0260,Redesign heater jacket,Class I,No,CMP-3,Released,2024-05-27,2024-06-10,Serial C1918 onward,2024-07-10,"AXF-10164, AXF-10811, AXF-10616",SPEC-1071,B,SG
+ECN-24-0261,Redesign chamber lid,Class I,No,Depo-9,Released,2024-05-27,2024-06-06,Serial E3802 onward,2024-07-06,"AXF-10076, AXF-10783, AXF-10151",SPEC-1050,G,IN-BLR
+ECN-24-0262,Redesign RF connector,Class I,No,Etch-X,On Hold,2024-05-28,,,,"AXF-10213, AXF-10409",SPEC-1007,A,US-AUS
+ECN-24-0263,Change material of gas line fitting,Class I,No,CMP-3,Released,2024-05-29,2024-06-12,Serial E2529 onward,2024-07-12,AXF-10780,SPEC-1012,F,US-AUS
+ECN-24-0264,Change fastener on safety relay,Class II,No,Metro-7,Released,2024-05-31,2024-06-11,Date 2024-07-11,2024-08-10,"AXF-10046, AXF-10831",SPEC-1175,E,US-AUS
+ECN-24-0265,Change fastener on wafer sensor,Class II,No,Depo-9,Released,2024-06-03,2024-06-10,Date 2024-06-24,2024-08-09,AXF-10012,SPEC-1161,C,IN-BLR
+ECN-24-0266,Add locating pin to door latch,Class II,No,CMP-3,Draft,2024-06-03,,,,AXF-10764,SPEC-1167,A,IN-BLR
+ECN-24-0267,Change surface finish of mounting bracket,Class II,No,Metro-7,Released,2024-06-03,2024-06-12,Date 2024-07-27,2024-08-11,"AXF-10157, AXF-10496",SPEC-1009,D,IN-BLR
+ECN-24-0268,Correct part description of pump mount,Class III,No,Depo-9,Released,2024-06-03,2024-06-17,Immediate,2024-07-02,"AXF-10542, AXF-10198",SPEC-1145,A,IN-BLR
+ECN-24-0269,Add locating pin to throttle valve,Class II,No,Depo-9,In Review,2024-06-03,,,,AXF-10019,SPEC-1050,C,IN-BLR
+ECN-24-0270,Change supplier of wafer sensor,Class II,No,CMP-3,Draft,2024-06-04,,,,AXF-10426,SPEC-1149,F,IN-BLR
+ECN-24-0271,Replace gas filter,Class I,No,Etch-X,Released,2024-06-06,2024-06-20,Serial D3628 onward,2024-07-20,AXF-10779,SPEC-1084,E,US-AUS
+ECN-24-0272,Change surface finish of robot arm cover,Class II,No,CMP-3,In Review,2024-06-06,,,,AXF-10450,SPEC-1151,A,IN-BLR
+ECN-24-0273,Correct part description of cable harness,Class III,No,Metro-7,In Review,2024-06-06,,,,AXF-10880,SPEC-1130,G,US-AUS
+ECN-24-0274,Update assembly note for coolant hose,Class III,No,Depo-9,In Review,2024-06-06,,,,AXF-10062,SPEC-1169,E,US-AUS
+ECN-24-0275,Change material of throttle valve,Class I,No,Depo-9,In Review,2024-06-06,,,,AXF-10080,SPEC-1153,A,IN-BLR
+ECN-24-0276,Change supplier of coolant hose,Class II,No,CMP-3,In Review,2024-06-06,,,,"AXF-10665, AXF-10716",SPEC-1015,G,IN-BLR
+ECN-24-0277,Correct drawing of gas filter,Class III,No,Metro-7,In Review,2024-06-07,,,,AXF-10843,SPEC-1173,A,SG
+ECN-24-0278,Change supplier of vacuum gauge,Class II,No,Depo-9,Draft,2024-06-10,,,,AXF-10796,SPEC-1172,G,SG
+ECN-24-0279,Add locating pin to safety relay,Class II,No,Etch-X,Released,2024-06-10,2024-06-18,Date 2024-08-02,2024-08-17,"AXF-10154, AXF-10138, AXF-10335",SPEC-1052,G,IN-BLR
+ECN-24-0280,Increase strength of safety relay,Class I,Yes,Etch-X,On Hold,2024-06-10,,,,"AXF-10267, AXF-10706, AXF-10378",SPEC-1116,E,SG
+ECN-24-0281,Change supplier of gas filter,Class II,No,CMP-3,On Hold,2024-06-10,,,,"AXF-10457, AXF-10347",SPEC-1095,D,IN-BLR
+ECN-24-0282,Correct drawing of vacuum gauge,Class III,No,Depo-9,Draft,2024-06-10,,,,"AXF-10815, AXF-10525, AXF-10184",SPEC-1035,G,US-AUS
+ECN-24-0283,Change surface finish of throttle valve,Class II,No,Depo-9,In Review,2024-06-10,,,,AXF-10794,SPEC-1178,F,IN-BLR
+ECN-24-0284,Update assembly note for power supply,Class III,No,Depo-9,In Review,2024-06-11,,,,"AXF-10261, AXF-10303",SPEC-1176,G,IN-BLR
+ECN-24-0285,Change supplier of throttle valve,Class II,No,CMP-3,Draft,2024-06-11,,,,AXF-10508,SPEC-1047,F,IN-BLR
+ECN-24-0286,Increase strength of heater jacket,Class I,No,Etch-X,Draft,2024-06-12,,,,"AXF-10589, AXF-10041",SPEC-1077,C,IN-BLR
+ECN-24-0287,Change supplier of pump mount,Class II,No,Depo-9,In Review,2024-06-12,,,,"AXF-10424, AXF-10313",SPEC-1076,A,US-AUS
+ECN-24-0288,Change surface finish of wafer sensor,Class II,No,Etch-X,In Review,2024-06-13,,,,"AXF-10671, AXF-10765",SPEC-1098,B,US-AUS
+ECN-24-0289,Change supplier of vacuum gauge,Class II,No,Depo-9,Released,2024-06-13,2024-06-21,Date 2024-07-05,2024-08-20,"AXF-10036, AXF-10565, AXF-10128",SPEC-1165,C,IN-BLR
+ECN-24-0290,Change material of gas line fitting,Class I,No,Depo-9,In Review,2024-06-13,,,,AXF-10749,SPEC-1049,A,IN-BLR
+ECN-24-0291,Correct drawing of pump mount,Class III,No,Etch-X,Draft,2024-06-14,,,,"AXF-10347, AXF-10430, AXF-10274",SPEC-1036,E,IN-BLR
+ECN-24-0292,Change surface finish of chamber lid,Class II,No,Etch-X,In Review,2024-06-14,,,,"AXF-10068, AXF-10417",SPEC-1102,G,IN-BLR
+ECN-24-0293,Change fastener on heater jacket,Class II,No,Metro-7,In Review,2024-06-14,,,,"AXF-10878, AXF-10797, AXF-10211",SPEC-1044,D,SG
+ECN-24-0294,Update assembly note for chamber lid,Class III,No,Etch-X,Released,2024-06-17,2024-06-28,Immediate,2024-07-13,AXF-10408,SPEC-1156,F,IN-BLR
+ECN-24-0295,Update assembly note for door latch,Class III,No,Etch-X,On Hold,2024-06-17,,,,AXF-10887,SPEC-1015,C,US-AUS
+ECN-24-0296,Increase strength of chamber lid,Class I,No,Etch-X,Draft,2024-06-17,,,,AXF-10779,SPEC-1011,D,IN-BLR
+ECN-24-0297,Redesign heater jacket,Class I,No,Depo-9,In Review,2024-06-17,,,,"AXF-10477, AXF-10670",SPEC-1102,B,IN-BLR
+ECN-24-0298,Correct drawing of pressure regulator,Class III,No,CMP-3,Released,2024-06-17,2024-06-28,Immediate,2024-07-13,"AXF-10300, AXF-10521",SPEC-1154,A,IN-BLR
+ECN-24-0299,Update assembly note for door latch,Class III,No,Etch-X,In Review,2024-06-17,,,,"AXF-10646, AXF-10411",SPEC-1116,C,IN-BLR
+ECN-24-0300,Correct part description of chamber lid,Class III,No,Depo-9,Released,2024-06-17,2024-06-27,Immediate,2024-07-12,AXF-10872,SPEC-1002,F,US-AUS
+ECN-24-0301,Update assembly note for cable harness,Class III,No,Etch-X,Released,2024-06-17,2024-06-24,Immediate,2024-07-09,"AXF-10622, AXF-10682",SPEC-1153,F,IN-BLR
+ECN-24-0302,Add locating pin to heater jacket,Class II,No,Etch-X,Draft,2024-06-17,,,,AXF-10260,SPEC-1120,D,IN-BLR
+ECN-24-0303,Change material of cooling plate,Class I,No,Metro-7,Draft,2024-06-18,,,,AXF-10711,SPEC-1073,F,SG
+ECN-24-0304,Change surface finish of O-ring seal,Class II,No,CMP-3,In Review,2024-06-19,,,,AXF-10808,SPEC-1012,A,US-AUS
+ECN-24-0305,Redesign throttle valve,Class I,No,Metro-7,In Review,2024-06-19,,,,"AXF-10627, AXF-10322",SPEC-1029,F,US-AUS
+ECN-24-0306,Replace throttle valve,Class I,No,Depo-9,Draft,2024-06-19,,,,"AXF-10579, AXF-10174, AXF-10789",SPEC-1043,C,IN-BLR
+ECN-24-0307,Change supplier of pump mount,Class II,No,CMP-3,In Review,2024-06-20,,,,AXF-10014,SPEC-1165,A,IN-BLR
+ECN-24-0308,Add locating pin to pressure regulator,Class II,No,Etch-X,In Review,2024-06-20,,,,"AXF-10614, AXF-10472, AXF-10320",SPEC-1058,A,IN-BLR
+ECN-24-0309,Correct drawing of chamber lid,Class III,No,Metro-7,In Review,2024-06-21,,,,AXF-10203,SPEC-1147,F,IN-BLR
+ECN-24-0310,Add locating pin to pump mount,Class II,No,Etch-X,In Review,2024-06-21,,,,AXF-10516,SPEC-1147,B,IN-BLR
+ECN-24-0311,Correct part description of robot arm cover,Class III,No,Etch-X,On Hold,2024-06-24,,,,"AXF-10776, AXF-10316",SPEC-1106,D,SG
+ECN-24-0312,Change material of door latch,Class I,Yes,Etch-X,In Review,2024-06-24,,,,AXF-10882,SPEC-1003,A,IN-BLR
+ECN-24-0313,Change supplier of RF connector,Class II,No,Depo-9,Draft,2024-06-24,,,,AXF-10672,SPEC-1108,E,US-AUS
+ECN-24-0314,Update assembly note for chamber lid,Class III,No,Etch-X,On Hold,2024-06-24,,,,AXF-10819,SPEC-1011,D,US-AUS
+ECN-24-0315,Change material of lift pin,Class I,No,CMP-3,In Review,2024-06-24,,,,AXF-10503,SPEC-1106,G,IN-BLR
+ECN-24-0316,Redesign cooling plate,Class I,No,Depo-9,Draft,2024-06-24,,,,"AXF-10645, AXF-10825, AXF-10533",SPEC-1153,F,IN-BLR
+ECN-24-0317,Update assembly note for mounting bracket,Class III,No,Metro-7,Draft,2024-06-24,,,,AXF-10245,SPEC-1123,A,US-AUS
+ECN-24-0318,Replace throttle valve,Class I,No,CMP-3,On Hold,2024-06-25,,,,"AXF-10558, AXF-10741, AXF-10868",SPEC-1064,A,IN-BLR
+ECN-24-0319,Change fastener on lift pin,Class II,No,Etch-X,In Review,2024-06-25,,,,AXF-10642,SPEC-1154,F,US-AUS
+ECN-24-0320,Change supplier of lift pin,Class II,No,CMP-3,In Review,2024-06-25,,,,"AXF-10330, AXF-10001",SPEC-1076,F,US-AUS
+ECN-24-0321,Change surface finish of cooling plate,Class II,No,Etch-X,In Review,2024-06-26,,,,AXF-10629,SPEC-1150,D,IN-BLR
+ECN-24-0322,Replace throttle valve,Class I,No,Etch-X,In Review,2024-06-27,,,,AXF-10046,SPEC-1071,E,IN-BLR
+ECN-24-0323,Add locating pin to pump mount,Class II,No,Depo-9,Draft,2024-06-27,,,,"AXF-10396, AXF-10546",SPEC-1082,A,IN-BLR
+ECN-24-0324,Redesign door latch,Class I,Yes,Etch-X,In Review,2024-06-27,,,,AXF-10572,SPEC-1009,F,SG

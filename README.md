@@ -7,8 +7,8 @@ A five-part project series set at **AxiomFab Systems**, a manufacturer of semico
 | 1 | `1_axiomfab_ecn_spec_rag_assistant/` | ECN & specification RAG assistant | Coming soon |
 | 2 | [`2_axiomfab_obsolescence_sourcing_agent/`](2_axiomfab_obsolescence_sourcing_agent/) | Obsolescence & alternate-sourcing agent (RAG + tool-calling agent + guardrails) | Available |
 | 3 | [`3_axiomfab_ecr_triage_multiagent/`](3_axiomfab_ecr_triage_multiagent/) | ECR triage & impact-assessment multi-agent system | Available |
-| 4 | `4_axiomfab_design_review_graphrag/` | Design review with GraphRAG | Coming soon |
-| 5 | `5_axiomfab_llmops_production_capstone/` | LLMOps production capstone | Coming soon |
+| 4 | [`4_axiomfab_design_review_graphrag/`](4_axiomfab_design_review_graphrag/) | NPI virtual design-review copilot (GraphRAG + drawings) | Available |
+| 5 | [`5_axiomfab_llmops_production_capstone/`](5_axiomfab_llmops_production_capstone/) | Production LLMOps for the engineering assistant (capstone) | Available |
 
 ## Part 2: Obsolescence & Alternate-Sourcing Agent
 
@@ -30,5 +30,27 @@ A five-part project series set at **AxiomFab Systems**, a manufacturer of semico
 | `axiomfab_ecr_triage_multiagent_cost_sourcing.csv` | Cost and sourcing data for each part and assembly |
 | `axiomfab_ecr_triage_multiagent_policy.txt` | Change Compliance and Impact Assessment Policy, POL-QMS-009 |
 | `axiomfab_ecr_triage_multiagent_dfx_standard.txt` | DFx Virtual Review Standard, STD-ENG-030 |
+
+## Part 4: NPI Virtual Design-Review Copilot
+
+| File | Contents |
+|---|---|
+| `axiomfab_design_review_graphrag_learnbay.ipynb` | Project notebook |
+| `axiomfab_design_review_graphrag_dataset.csv` | Parts master, about 800 parts across five modules |
+| `axiomfab_design_review_graphrag_relationships.csv` | Typed engineering relationships between parts, about 2,000 rows |
+| `drawings/` | 120 simplified assembly drawings (PNG), already unzipped |
+| `axiomfab_design_review_graphrag_drawing_captions.csv` | Metadata and a caption for each drawing |
+| `axiomfab_design_review_graphrag_policy.txt` | DFx Virtual Review Standard, STD-ENG-030 (Design Review Edition) |
+| `axiomfab_design_review_graphrag_interface_control.txt` | Module Interface Control Document, ICD-ENG-014 |
+
+## Part 5: Production LLMOps Capstone
+
+| File | Contents |
+|---|---|
+| `axiomfab_llmops_production_capstone_learnbay.ipynb` | Project notebook |
+| `axiomfab_llmops_production_capstone_dataset.csv` | Pilot request log, about 8,000 requests (20–28 Jun 2024) |
+| `axiomfab_llmops_production_capstone_ecn_register.csv` | ECN register, 620 records |
+| `axiomfab_llmops_production_capstone_policy.txt` | Engineering Change and Specification Policy, POL-ENG-012 |
+| `axiomfab_llmops_production_capstone_service_standard.txt` | LLM Service Operations Standard, STD-PLT-007 |
 
 Open each notebook from inside its own folder so it finds the data files next to it.

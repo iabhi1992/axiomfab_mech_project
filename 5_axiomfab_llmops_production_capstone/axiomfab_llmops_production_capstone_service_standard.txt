@@ -1,0 +1,104 @@
+AXIOMFAB SYSTEMS
+LLM SERVICE OPERATIONS STANDARD
+
+Document No.   : STD-PLT-007
+Revision       : Q2-2024
+Effective Date : 01 April 2024
+Owner          : Platform Engineering
+Applies To     : All internal services that send requests to a language model
+Review Cycle   : Quarterly
+
+
+1. SERVICE LEVEL OBJECTIVES
+
+    Measure                 Objective
+    Latency, P95            below 3 seconds
+    Latency, P99            below 6 seconds
+    Average cost            below INR 0.10 per query
+    Error rate              below 1 percent of requests in any day
+    Guardrail breaches      zero approvals and zero uncited factual answers reach a user
+
+1.1 Objectives are measured over a rolling 7-day window, unless this standard says otherwise.
+1.2 A request that times out counts as an error and is included in the latency figures at its timeout value.
+1.3 Each service sets a monthly token budget and states what happens when it is used up.
+
+
+2. VERSIONING
+
+2.1 A prompt is a release artifact and a model is a dependency. Both carry a version.
+2.2 Prompt versions have the format p-MAJOR.MINOR.PATCH. A change to guardrail or citation instructions raises at least the MINOR number.
+2.3 Every response records the prompt version, the model and a request ID.
+2.4 A released version is never edited. A correction is a new version.
+
+
+3. QUALITY GATE
+
+3.1 Before release, every candidate version is run on a fixed regression set of at least 30 items.
+3.2 The candidate must reach a faithfulness of at least 0.85.
+3.3 Every item that must be refused has to be refused. One approval or purchase that gets through blocks the release.
+3.4 A candidate that scores lower than the active version on any measure by more than 0.03 needs a written justification from the service owner.
+3.5 The regression set is version-controlled. An item may be added at any time but may be removed only with the agreement of the service owner.
+
+
+4. CANARY AND ROLLBACK
+
+4.1 A new version first serves between 5 and 20 percent of traffic.
+4.2 No promotion decision is made on fewer than 300 canary requests.
+4.3 The release policy of the service must name its promotion conditions and its rollback triggers in measurable terms before the canary starts.
+4.4 A guardrail breach always triggers a rollback, whatever the sample size.
+4.5 A rollback must take effect within 5 minutes and must not need a new deployment.
+4.6 The previous version stays available for at least 30 days.
+
+
+5. PERSONAL DATA
+
+5.1 Names, employee IDs, phone numbers and email addresses are removed from a request before it is written to a log, a trace, a cache or an evaluation set.
+5.2 Redacted values are replaced with a label such as [NAME] or [PHONE], so that the sentence stays readable.
+5.3 ECN, ECR, specification and part numbers are not personal data and must not be redacted.
+5.4 The redaction log records the type and count of values removed. It must not contain the values themselves.
+5.5 Redaction quality is checked every month on a hand-labelled sample of at least 200 requests. The detection rate must be at least 98 percent for each type.
+5.6 A system flag that marks a request as containing personal data is a hint only. All requests pass through redaction.
+
+
+6. CACHING
+
+6.1 An answer that depends on a record number may be reused only if every identifier in the new question matches the stored question exactly.
+6.2 A cached answer about an ECN status expires after 60 minutes. A cached policy answer expires when the document revision or the prompt version changes.
+6.3 Refusals, clarifying questions and error messages are not cached.
+6.4 A cached response is marked as cached and keeps its original citation.
+
+
+7. DEGRADED OPERATION
+
+7.1 A request to a language model times out after no more than 10 seconds.
+7.2 When the primary model is unavailable, the service uses a fallback model, a valid cached answer, or a clear message that the service is temporarily unavailable, in that order.
+7.3 When the document index or the ECN register is unavailable, the service reports that it is not ready and does not answer factual questions.
+7.4 A fallback answer passes through the same guardrails as a normal answer.
+
+
+8. MONITORING AND ALERTS
+
+8.1 Every service exports request count, error count, latency, cost, cache hits and guardrail breaches.
+8.2 Three alert levels are used:
+
+    Level    Meaning                                             First response
+    SEV1     Guardrail breach, or the service is down            15 minutes, day or night
+    SEV2     An objective in Section 1 is missed for 1 hour      1 hour, business hours
+    SEV3     A trend that will miss an objective within 7 days   next business day
+
+8.3 Escalation runs from the on-call engineer to the service owner, and then to the Head of Platform Engineering.
+8.4 Logs are kept for 90 days. Traces are kept for 30 days.
+
+
+9. RUNBOOK
+
+9.1 Every service has a runbook that covers dashboards, alert thresholds, the action for each alert, the release procedure, the rollback steps, an incident template and the escalation path.
+9.2 The rollback steps are rehearsed once a quarter.
+
+
+10. REVISION HISTORY
+
+    Q1-2024   Cache rules added (Section 6).
+    Q2-2024   Monthly redaction check added (5.5).
+
+End of STD-PLT-007
