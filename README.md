@@ -102,4 +102,4 @@ axiomfab_mech_project/
 
 ## About the Data
 
-All datasets and documents are **simulated** for learning purposes. AxiomFab Systems and its parts, platforms and policies are fictional. The data is deliberately untidy, with inconsistent labels, mixed formats, duplicates and missing values, so that cleaning it is part of each project. Each notebook's "Dataset and Policy Document Description" section lists the issues to expect. In Parts 2 to 5, treat **28 June 2024** as the current date, since the exports were taken then.
+All datasets and documents are **simulated** for learning purposes. AxiomFab Systems and its parts, platforms and policies are fictional. The data is deliberately untidy, with inconsistent labels, mixed formats, duplicates and missing values, so that cleaning it is part of each project. Each notebook's "Dataset and Policy Document Description" section lists the issues to expect. Parts 2 and 3 ask you to treat **28 June 2024**, the export date, as the current date for any date comparison.
